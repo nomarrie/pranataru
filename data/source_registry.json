@@ -1,0 +1,57 @@
+{
+  "satellite": {
+    "ndvi": {
+      "provider": "Google Earth Engine",
+      "dataset": "COPERNICUS/S2_SR_HARMONIZED",
+      "source_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_SR_HARMONIZED",
+      "status": "wired"
+    },
+    "land_cover": {
+      "provider": "Google Earth Engine",
+      "dataset": "GOOGLE/DYNAMICWORLD/V1",
+      "source_url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
+      "status": "planned"
+    },
+    "no2": {
+      "provider": "Google Earth Engine",
+      "dataset": "COPERNICUS/S5P/NRTI/L3_NO2",
+      "source_url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_NRTI_L3_NO2",
+      "status": "wired"
+    }
+  },
+  "weather": {
+    "nasa_power": {
+      "provider": "NASA POWER",
+      "source_url": "https://power.larc.nasa.gov/docs/services/api/",
+      "status": "wired"
+    }
+  },
+  "air_quality": {
+    "open_meteo": {
+      "provider": "Open-Meteo Air Quality",
+      "source_url": "https://open-meteo.com/en/docs/air-quality-api",
+      "status": "wired",
+      "note": "modelled air quality, not ground truth"
+    },
+    "openaq": {
+      "provider": "OpenAQ",
+      "source_url": "https://docs.openaq.org/",
+      "status": "wired"
+    }
+  },
+  "plants": {
+    "gbif": {
+      "provider": "GBIF",
+      "source_url": "https://techdocs.gbif.org/en/openapi/v1/species",
+      "status": "wired",
+      "note": "taxonomy and occurrence evidence, not agronomic suitability"
+    }
+  },
+  "required_manual_data": [
+    "priority labels",
+    "field photo labels",
+    "plant agronomy evidence",
+    "carbon methodology",
+    "expert validation"
+  ]
+}

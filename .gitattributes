@@ -1,0 +1,54 @@
+# Keep `git archive` / exported source bundles clean for judges and teammates.
+.gitignore export-ignore
+.gitattributes export-ignore
+.driveignore export-ignore
+.git/ export-ignore
+.agents/** export-ignore
+.codex/** export-ignore
+.commandcode/** export-ignore
+debugging/** export-ignore
+docs/pranataru_session* export-ignore
+
+**/.env export-ignore
+**/.env.local export-ignore
+**/.env.development export-ignore
+**/.env.production export-ignore
+**/.env.test export-ignore
+# pranataru-ai/service-account.json export-ignore
+# pranataru-ai/pranataru-*.json export-ignore
+# pranataru-ai/service-account.example.json -export-ignore
+
+pranataru-fe/node_modules/** export-ignore
+pranataru-server/node_modules/** export-ignore
+pranataru-ai/.venv/** export-ignore
+pranataru-ai/myenv/** export-ignore
+pranataru-ai/.cache/** export-ignore
+pranataru-ai/hf_cache/** export-ignore
+pranataru-ai/torch_cache/** export-ignore
+pranataru-ai/transformers_cache/** export-ignore
+vendor/** export-ignore
+models/** export-ignore
+
+pranataru-fe/dist/** export-ignore
+pranataru-fe/build/** export-ignore
+pranataru-server/data/*.db export-ignore
+pranataru-server/data/*.sqlite export-ignore
+pranataru-server/data/*.sqlite3 export-ignore
+pranataru-server/uploads/** export-ignore
+hardware/.env.local export-ignore
+hardware/data/*.db export-ignore
+hardware/data/*.sqlite export-ignore
+hardware/data/*.sqlite3 export-ignore
+hardware/data/*.csv export-ignore
+hardware/logs/** export-ignore
+pranataru-ai/data/*.csv export-ignore
+pranataru-ai/data/*.parquet export-ignore
+
+*.log export-ignore
+*.log.* export-ignore
+*.zip export-ignore
+*.tar export-ignore
+*.tar.gz export-ignore
+*.tgz export-ignore
+*.7z export-ignore
+*.rar export-ignore

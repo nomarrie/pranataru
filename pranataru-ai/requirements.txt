@@ -1,0 +1,14 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic>=2.13.4,<3
+pydantic-settings>=2.14.2,<3
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.2.1
+joblib==1.4.2
+python-multipart==0.0.19
+httpx==0.28.1
+Pillow==11.1.0
+earthengine-api==1.7.32
+torch>=2.3.0
+transformers>=4.45.0

@@ -1,0 +1,4202 @@
+[
+  {
+    "speciesKey": 9,
+    "scientificName": "Marchantiophyta",
+    "canonicalName": "Marchantiophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 11,
+    "scientificName": "Ginkgophyta",
+    "canonicalName": "Ginkgophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 12,
+    "scientificName": "Lycopodiophyta",
+    "canonicalName": "Lycopodiophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 13,
+    "scientificName": "Anthocerotophyta",
+    "canonicalName": "Anthocerotophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 35,
+    "scientificName": "Bryophyta",
+    "canonicalName": "Bryophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 36,
+    "scientificName": "Chlorophyta",
+    "canonicalName": "Chlorophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 37,
+    "scientificName": "Glaucophyta",
+    "canonicalName": "Glaucophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 49,
+    "scientificName": "Magnoliophyta",
+    "canonicalName": "Magnoliophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 59,
+    "scientificName": "Pteridophyta",
+    "canonicalName": "Pteridophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 60,
+    "scientificName": "Psilophyta",
+    "canonicalName": "Psilophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 61,
+    "scientificName": "Equisetophyta",
+    "canonicalName": "Equisetophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 78,
+    "scientificName": "Gnetophyta",
+    "canonicalName": "Gnetophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 103,
+    "scientificName": "Cycadophyta",
+    "canonicalName": "Cycadophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 104,
+    "scientificName": "Prasinophyta",
+    "canonicalName": "Prasinophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 106,
+    "scientificName": "Rhodophyta",
+    "canonicalName": "Rhodophyta",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 125,
+    "scientificName": "Marchantiopsida",
+    "canonicalName": "Marchantiopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 126,
+    "scientificName": "Jungermanniopsida",
+    "canonicalName": "Jungermanniopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 127,
+    "scientificName": "Haplomitriopsida",
+    "canonicalName": "Haplomitriopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 132,
+    "scientificName": "Anthocerotopsida",
+    "canonicalName": "Anthocerotopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 190,
+    "scientificName": "Sphagnopsida",
+    "canonicalName": "Sphagnopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 191,
+    "scientificName": "Bryopsidophyceae",
+    "canonicalName": "Bryopsidophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 192,
+    "scientificName": "Pedinophyceae",
+    "canonicalName": "Pedinophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 193,
+    "scientificName": "Pleurastrophyceae",
+    "canonicalName": "Pleurastrophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 194,
+    "scientificName": "Pinopsida",
+    "canonicalName": "Pinopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 195,
+    "scientificName": "Ulvophyceae",
+    "canonicalName": "Ulvophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 196,
+    "scientificName": "Liliopsida",
+    "canonicalName": "Liliopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 198,
+    "scientificName": "Bangiophyceae",
+    "canonicalName": "Bangiophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 220,
+    "scientificName": "Magnoliopsida",
+    "canonicalName": "Magnoliopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 228,
+    "scientificName": "Cycadopsida",
+    "canonicalName": "Cycadopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 241,
+    "scientificName": "Leiosporocerotopsida",
+    "canonicalName": "Leiosporocerotopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 244,
+    "scientificName": "Ginkgoopsida",
+    "canonicalName": "Ginkgoopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 245,
+    "scientificName": "Lycopodiopsida",
+    "canonicalName": "Lycopodiopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 282,
+    "scientificName": "Gnetopsida",
+    "canonicalName": "Gnetopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 326,
+    "scientificName": "Andreaeopsida",
+    "canonicalName": "Andreaeopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 327,
+    "scientificName": "Bryopsida",
+    "canonicalName": "Bryopsida",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 328,
+    "scientificName": "Charophyceae",
+    "canonicalName": "Charophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 329,
+    "scientificName": "Chlorophyceae",
+    "canonicalName": "Chlorophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 330,
+    "scientificName": "Klebsormidiophyceae",
+    "canonicalName": "Klebsormidiophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 331,
+    "scientificName": "Mesostigmatophyceae",
+    "canonicalName": "Mesostigmatophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 332,
+    "scientificName": "Trebouxiophyceae",
+    "canonicalName": "Trebouxiophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 333,
+    "scientificName": "Zygnematophyceae",
+    "canonicalName": "Zygnematophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 334,
+    "scientificName": "Cyanidiophyceae",
+    "canonicalName": "Cyanidiophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 335,
+    "scientificName": "Glaucophyceae",
+    "canonicalName": "Glaucophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 336,
+    "scientificName": "Prasinophyceae",
+    "canonicalName": "Prasinophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 340,
+    "scientificName": "Compsopogonophyceae",
+    "canonicalName": "Compsopogonophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 342,
+    "scientificName": "Florideophyceae",
+    "canonicalName": "Florideophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 343,
+    "scientificName": "Rhodellophyceae",
+    "canonicalName": "Rhodellophyceae",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 375,
+    "scientificName": "Neohodgsoniales",
+    "canonicalName": "Neohodgsoniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 376,
+    "scientificName": "Marchantiales",
+    "canonicalName": "Marchantiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 377,
+    "scientificName": "Porellales",
+    "canonicalName": "Porellales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 378,
+    "scientificName": "Pleuroziales",
+    "canonicalName": "Pleuroziales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 379,
+    "scientificName": "Pallaviciniales",
+    "canonicalName": "Pallaviciniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 380,
+    "scientificName": "Metzgeriales",
+    "canonicalName": "Metzgeriales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 381,
+    "scientificName": "Jungermanniales",
+    "canonicalName": "Jungermanniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 382,
+    "scientificName": "Leiosporocerotales",
+    "canonicalName": "Leiosporocerotales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 392,
+    "scientificName": "Polypodiales",
+    "canonicalName": "Polypodiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 393,
+    "scientificName": "Ophioglossales",
+    "canonicalName": "Ophioglossales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 394,
+    "scientificName": "Marattiales",
+    "canonicalName": "Marattiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 399,
+    "scientificName": "Ranunculales",
+    "canonicalName": "Ranunculales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 400,
+    "scientificName": "Proteales",
+    "canonicalName": "Proteales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 404,
+    "scientificName": "Piperales",
+    "canonicalName": "Piperales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 407,
+    "scientificName": "Laurales",
+    "canonicalName": "Laurales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 408,
+    "scientificName": "Lamiales",
+    "canonicalName": "Lamiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 412,
+    "scientificName": "Gentianales",
+    "canonicalName": "Gentianales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 414,
+    "scientificName": "Asterales",
+    "canonicalName": "Asterales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 418,
+    "scientificName": "Ginkgoales",
+    "canonicalName": "Ginkgoales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 420,
+    "scientificName": "Selaginellales",
+    "canonicalName": "Selaginellales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 421,
+    "scientificName": "Lycopodiales",
+    "canonicalName": "Lycopodiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 422,
+    "scientificName": "Caryophyllales",
+    "canonicalName": "Caryophyllales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 423,
+    "scientificName": "Gnetales",
+    "canonicalName": "Gnetales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 424,
+    "scientificName": "Ephedrales",
+    "canonicalName": "Ephedrales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 551,
+    "scientificName": "Alismatales",
+    "canonicalName": "Alismatales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 552,
+    "scientificName": "Arecales",
+    "canonicalName": "Arecales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 553,
+    "scientificName": "Commelinales",
+    "canonicalName": "Commelinales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 554,
+    "scientificName": "Pandanales",
+    "canonicalName": "Pandanales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 616,
+    "scientificName": "Andreaeobryales",
+    "canonicalName": "Andreaeobryales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 617,
+    "scientificName": "Hypnales",
+    "canonicalName": "Hypnales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 620,
+    "scientificName": "Polytrichales",
+    "canonicalName": "Polytrichales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 621,
+    "scientificName": "Pottiales",
+    "canonicalName": "Pottiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 623,
+    "scientificName": "Sphagnales",
+    "canonicalName": "Sphagnales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 624,
+    "scientificName": "Geraniales",
+    "canonicalName": "Geraniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 625,
+    "scientificName": "Bryopsidales",
+    "canonicalName": "Bryopsidales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 626,
+    "scientificName": "Charales",
+    "canonicalName": "Charales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 627,
+    "scientificName": "Zingiberales",
+    "canonicalName": "Zingiberales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 628,
+    "scientificName": "Garryales",
+    "canonicalName": "Garryales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 629,
+    "scientificName": "Oedogoniales",
+    "canonicalName": "Oedogoniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 630,
+    "scientificName": "Phaeophilales",
+    "canonicalName": "Phaeophilales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 631,
+    "scientificName": "Tetrasporales",
+    "canonicalName": "Tetrasporales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 632,
+    "scientificName": "Volvocales",
+    "canonicalName": "Volvocales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 633,
+    "scientificName": "Coleochaetales",
+    "canonicalName": "Coleochaetales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 634,
+    "scientificName": "Klebsormidiales",
+    "canonicalName": "Klebsormidiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 635,
+    "scientificName": "Chaetosphaeridiales",
+    "canonicalName": "Chaetosphaeridiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 636,
+    "scientificName": "Nymphaeales",
+    "canonicalName": "Nymphaeales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 638,
+    "scientificName": "Trentepohliales",
+    "canonicalName": "Trentepohliales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 640,
+    "scientificName": "Pinales",
+    "canonicalName": "Pinales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 641,
+    "scientificName": "Ulvales",
+    "canonicalName": "Ulvales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 642,
+    "scientificName": "Zygnematales",
+    "canonicalName": "Zygnematales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 660,
+    "scientificName": "Erythropeltidales",
+    "canonicalName": "Erythropeltidales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 661,
+    "scientificName": "Acrochaetiales",
+    "canonicalName": "Acrochaetiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 662,
+    "scientificName": "Ahnfeltiales",
+    "canonicalName": "Ahnfeltiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 663,
+    "scientificName": "Batrachospermales",
+    "canonicalName": "Batrachospermales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 664,
+    "scientificName": "Bonnemaisoniales",
+    "canonicalName": "Bonnemaisoniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 665,
+    "scientificName": "Ceramiales",
+    "canonicalName": "Ceramiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 670,
+    "scientificName": "Corallinales",
+    "canonicalName": "Corallinales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 671,
+    "scientificName": "Goniotrichales",
+    "canonicalName": "Goniotrichales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 672,
+    "scientificName": "Hildenbrandiales",
+    "canonicalName": "Hildenbrandiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 673,
+    "scientificName": "Nemaliales",
+    "canonicalName": "Nemaliales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 674,
+    "scientificName": "Pihiellales",
+    "canonicalName": "Pihiellales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 675,
+    "scientificName": "Rhodogorgonales",
+    "canonicalName": "Rhodogorgonales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 676,
+    "scientificName": "Rhodymeniales",
+    "canonicalName": "Rhodymeniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 677,
+    "scientificName": "Porphyridiales",
+    "canonicalName": "Porphyridiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 690,
+    "scientificName": "Myrtales",
+    "canonicalName": "Myrtales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 691,
+    "scientificName": "Rosales",
+    "canonicalName": "Rosales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 718,
+    "scientificName": "Magnoliales",
+    "canonicalName": "Magnoliales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 833,
+    "scientificName": "Microsporales",
+    "canonicalName": "Microsporales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 834,
+    "scientificName": "Cycadales",
+    "canonicalName": "Cycadales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 910,
+    "scientificName": "Sphaerocarpales",
+    "canonicalName": "Sphaerocarpales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 911,
+    "scientificName": "Lunulariales",
+    "canonicalName": "Lunulariales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 913,
+    "scientificName": "Blasiales",
+    "canonicalName": "Blasiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 914,
+    "scientificName": "Ptilidiales",
+    "canonicalName": "Ptilidiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 915,
+    "scientificName": "Pelliales",
+    "canonicalName": "Pelliales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 916,
+    "scientificName": "Fossombroniales",
+    "canonicalName": "Fossombroniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 917,
+    "scientificName": "Treubiales",
+    "canonicalName": "Treubiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 931,
+    "scientificName": "Psilotales",
+    "canonicalName": "Psilotales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 933,
+    "scientificName": "Sapindales",
+    "canonicalName": "Sapindales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 934,
+    "scientificName": "Santalales",
+    "canonicalName": "Santalales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 941,
+    "scientificName": "Malvales",
+    "canonicalName": "Malvales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 946,
+    "scientificName": "Dipsacales",
+    "canonicalName": "Dipsacales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 947,
+    "scientificName": "Dilleniales",
+    "canonicalName": "Dilleniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 949,
+    "scientificName": "Cornales",
+    "canonicalName": "Cornales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 950,
+    "scientificName": "Celastrales",
+    "canonicalName": "Celastrales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 951,
+    "scientificName": "Isoetales",
+    "canonicalName": "Isoetales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 954,
+    "scientificName": "Equisetales",
+    "canonicalName": "Equisetales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 955,
+    "scientificName": "Anthocerotales",
+    "canonicalName": "Anthocerotales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 956,
+    "scientificName": "Dendrocerotales",
+    "canonicalName": "Dendrocerotales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 957,
+    "scientificName": "Notothyladales",
+    "canonicalName": "Notothyladales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 958,
+    "scientificName": "Phymatocerotales",
+    "canonicalName": "Phymatocerotales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1168,
+    "scientificName": "Welwitschiales",
+    "canonicalName": "Welwitschiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1169,
+    "scientificName": "Asparagales",
+    "canonicalName": "Asparagales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1171,
+    "scientificName": "Dioscoreales",
+    "canonicalName": "Dioscoreales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1172,
+    "scientificName": "Liliales",
+    "canonicalName": "Liliales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1173,
+    "scientificName": "Petrosaviales",
+    "canonicalName": "Petrosaviales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1176,
+    "scientificName": "Solanales",
+    "canonicalName": "Solanales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1331,
+    "scientificName": "Andreaeales",
+    "canonicalName": "Andreaeales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1332,
+    "scientificName": "Archidiales",
+    "canonicalName": "Archidiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1333,
+    "scientificName": "Bryales",
+    "canonicalName": "Bryales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1334,
+    "scientificName": "Buxbaumiales",
+    "canonicalName": "Buxbaumiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1335,
+    "scientificName": "Dicranales",
+    "canonicalName": "Dicranales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1337,
+    "scientificName": "Grimmiales",
+    "canonicalName": "Grimmiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1338,
+    "scientificName": "Funariales",
+    "canonicalName": "Funariales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1339,
+    "scientificName": "Hookeriales",
+    "canonicalName": "Hookeriales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1341,
+    "scientificName": "Orthotrichales",
+    "canonicalName": "Orthotrichales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1344,
+    "scientificName": "Tetraphidales",
+    "canonicalName": "Tetraphidales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1345,
+    "scientificName": "Chlorococcales",
+    "canonicalName": "Chlorococcales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1346,
+    "scientificName": "Chaetopeltidales",
+    "canonicalName": "Chaetopeltidales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1347,
+    "scientificName": "Chaetophorales",
+    "canonicalName": "Chaetophorales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1349,
+    "scientificName": "Chlorocystidales",
+    "canonicalName": "Chlorocystidales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1351,
+    "scientificName": "Apiales",
+    "canonicalName": "Apiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1353,
+    "scientificName": "Ericales",
+    "canonicalName": "Ericales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1354,
+    "scientificName": "Fagales",
+    "canonicalName": "Fagales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1355,
+    "scientificName": "Prasiolales",
+    "canonicalName": "Prasiolales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1356,
+    "scientificName": "Ulotrichales",
+    "canonicalName": "Ulotrichales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1357,
+    "scientificName": "Mesostigmatales",
+    "canonicalName": "Mesostigmatales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1358,
+    "scientificName": "Pedinomonadales",
+    "canonicalName": "Pedinomonadales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1359,
+    "scientificName": "Chlorellales",
+    "canonicalName": "Chlorellales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1360,
+    "scientificName": "Microthamniales",
+    "canonicalName": "Microthamniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1361,
+    "scientificName": "Oocystales",
+    "canonicalName": "Oocystales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1362,
+    "scientificName": "Cladophorales",
+    "canonicalName": "Cladophorales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1363,
+    "scientificName": "Codiolales",
+    "canonicalName": "Codiolales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1364,
+    "scientificName": "Dasycladales",
+    "canonicalName": "Dasycladales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1365,
+    "scientificName": "Siphonocladales",
+    "canonicalName": "Siphonocladales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1367,
+    "scientificName": "Cyanidiales",
+    "canonicalName": "Cyanidiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1369,
+    "scientificName": "Poales",
+    "canonicalName": "Poales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1370,
+    "scientificName": "Fabales",
+    "canonicalName": "Fabales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1374,
+    "scientificName": "Chlorodendrales",
+    "canonicalName": "Chlorodendrales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1376,
+    "scientificName": "Mamiellales",
+    "canonicalName": "Mamiellales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1377,
+    "scientificName": "Pyramimonadales",
+    "canonicalName": "Pyramimonadales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1389,
+    "scientificName": "Bangiales",
+    "canonicalName": "Bangiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1390,
+    "scientificName": "Compsopogonales",
+    "canonicalName": "Compsopogonales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1391,
+    "scientificName": "Rhodochaetales",
+    "canonicalName": "Rhodochaetales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1392,
+    "scientificName": "Balbianiales",
+    "canonicalName": "Balbianiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1393,
+    "scientificName": "Balliales",
+    "canonicalName": "Balliales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1397,
+    "scientificName": "Colaconematales",
+    "canonicalName": "Colaconematales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1398,
+    "scientificName": "Gelidiales",
+    "canonicalName": "Gelidiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1400,
+    "scientificName": "Gigartinales",
+    "canonicalName": "Gigartinales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1401,
+    "scientificName": "Gracilariales",
+    "canonicalName": "Gracilariales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1402,
+    "scientificName": "Halymeniales",
+    "canonicalName": "Halymeniales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1403,
+    "scientificName": "Palmariales",
+    "canonicalName": "Palmariales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1404,
+    "scientificName": "Plocamiales",
+    "canonicalName": "Plocamiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1405,
+    "scientificName": "Thoreales",
+    "canonicalName": "Thoreales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1406,
+    "scientificName": "Stylonematales",
+    "canonicalName": "Stylonematales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1414,
+    "scientificName": "Malpighiales",
+    "canonicalName": "Malpighiales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1504,
+    "scientificName": "Calobryales",
+    "canonicalName": "Calobryales",
+    "family": null,
+    "genus": null
+  },
+  {
+    "speciesKey": 1909,
+    "scientificName": "Chlorangiaceae",
+    "canonicalName": "Chlorangiaceae",
+    "family": "Chlorangiellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2027,
+    "scientificName": "Pyramimonadaceae",
+    "canonicalName": "Pyramimonadaceae",
+    "family": "Pyramimonadaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2028,
+    "scientificName": "Pterosphaeridiaceae",
+    "canonicalName": "Pterosphaeridiaceae",
+    "family": "Pterosphaeridiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2029,
+    "scientificName": "Glaucocystaceae",
+    "canonicalName": "Glaucocystaceae",
+    "family": "Glaucocystaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2030,
+    "scientificName": "Schizogoniaceae",
+    "canonicalName": "Schizogoniaceae",
+    "family": "Prasiolaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2031,
+    "scientificName": "Pedinomonadaceae",
+    "canonicalName": "Pedinomonadaceae",
+    "family": "Pedinomonadaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2032,
+    "scientificName": "Protosiphonaceae",
+    "canonicalName": "Protosiphonaceae",
+    "family": "Protosiphonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2033,
+    "scientificName": "Characiochloridaceae",
+    "canonicalName": "Characiochloridaceae",
+    "family": "Characiochloridaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2034,
+    "scientificName": "Botryococcaceae",
+    "canonicalName": "Botryococcaceae",
+    "family": "Botryococcaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2035,
+    "scientificName": "Trochiliscaceae",
+    "canonicalName": "Trochiliscaceae",
+    "family": "Trochiliscaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2230,
+    "scientificName": "Muntingiaceae",
+    "canonicalName": "Muntingiaceae",
+    "family": "Muntingiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2231,
+    "scientificName": "Plocospermataceae",
+    "canonicalName": "Plocospermataceae",
+    "family": "Plocospermataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2234,
+    "scientificName": "Boryaceae",
+    "canonicalName": "Boryaceae",
+    "family": "Boryaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2257,
+    "scientificName": "Sphaerocarpaceae",
+    "canonicalName": "Sphaerocarpaceae",
+    "family": "Sphaerocarpaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2258,
+    "scientificName": "Wiesnerellaceae",
+    "canonicalName": "Wiesnerellaceae",
+    "family": "Wiesnerellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2259,
+    "scientificName": "Ricciaceae",
+    "canonicalName": "Ricciaceae",
+    "family": "Ricciaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2260,
+    "scientificName": "Monocarpaceae",
+    "canonicalName": "Monocarpaceae",
+    "family": "Monocarpaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2261,
+    "scientificName": "Cyathodiaceae",
+    "canonicalName": "Cyathodiaceae",
+    "family": "Cyathodiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2262,
+    "scientificName": "Cleveaceae",
+    "canonicalName": "Cleveaceae",
+    "family": "Cleveaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2263,
+    "scientificName": "Aytoniaceae",
+    "canonicalName": "Aytoniaceae",
+    "family": "Aytoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2264,
+    "scientificName": "Lunulariaceae",
+    "canonicalName": "Lunulariaceae",
+    "family": "Lunulariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2265,
+    "scientificName": "Neotrichocoleaceae",
+    "canonicalName": "Neotrichocoleaceae",
+    "family": "Neotrichocoleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2266,
+    "scientificName": "Radulaceae",
+    "canonicalName": "Radulaceae",
+    "family": "Radulaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2267,
+    "scientificName": "Porellaceae",
+    "canonicalName": "Porellaceae",
+    "family": "Porellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2268,
+    "scientificName": "Lepidolaenaceae",
+    "canonicalName": "Lepidolaenaceae",
+    "family": "Lepidolaenaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2269,
+    "scientificName": "Frullaniaceae",
+    "canonicalName": "Frullaniaceae",
+    "family": "Frullaniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2270,
+    "scientificName": "Pleuroziaceae",
+    "canonicalName": "Pleuroziaceae",
+    "family": "Pleuroziaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2271,
+    "scientificName": "Sandeothallaceae",
+    "canonicalName": "Sandeothallaceae",
+    "family": "Sandeothallaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2272,
+    "scientificName": "Pallaviciniaceae",
+    "canonicalName": "Pallaviciniaceae",
+    "family": "Pallaviciniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2273,
+    "scientificName": "Mizutaniaceae",
+    "canonicalName": "Mizutaniaceae",
+    "family": "Calypogeiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2274,
+    "scientificName": "Metzgeriaceae",
+    "canonicalName": "Metzgeriaceae",
+    "family": "Metzgeriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2275,
+    "scientificName": "Vetaformataceae",
+    "canonicalName": "Vetaformataceae",
+    "family": "Vetaformataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2276,
+    "scientificName": "Schistochilaceae",
+    "canonicalName": "Schistochilaceae",
+    "family": "Schistochilaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2277,
+    "scientificName": "Pseudolepicoleaceae",
+    "canonicalName": "Pseudolepicoleaceae",
+    "family": "Pseudolepicoleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2278,
+    "scientificName": "Plagiochilaceae",
+    "canonicalName": "Plagiochilaceae",
+    "family": "Plagiochilaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2279,
+    "scientificName": "Mastigophoraceae",
+    "canonicalName": "Mastigophoraceae",
+    "family": "Mastigophoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2280,
+    "scientificName": "Lepidoziaceae",
+    "canonicalName": "Lepidoziaceae",
+    "family": "Lepidoziaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2281,
+    "scientificName": "Jamesoniellaceae",
+    "canonicalName": "Jamesoniellaceae",
+    "family": "Adelanthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2282,
+    "scientificName": "Herbertaceae",
+    "canonicalName": "Herbertaceae",
+    "family": "Herbertaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2283,
+    "scientificName": "Gyrothyraceae",
+    "canonicalName": "Gyrothyraceae",
+    "family": "Gyrothyraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2284,
+    "scientificName": "Grolleaceae",
+    "canonicalName": "Grolleaceae",
+    "family": "Grolleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2285,
+    "scientificName": "Geocalycaceae",
+    "canonicalName": "Geocalycaceae",
+    "family": "Geocalycaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2286,
+    "scientificName": "Chonecoleaceae",
+    "canonicalName": "Chonecoleaceae",
+    "family": "Cephaloziellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2287,
+    "scientificName": "Cephaloziellaceae",
+    "canonicalName": "Cephaloziellaceae",
+    "family": "Cephaloziellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2288,
+    "scientificName": "Cephaloziaceae",
+    "canonicalName": "Cephaloziaceae",
+    "family": "Cephaloziaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2289,
+    "scientificName": "Calypogeiaceae",
+    "canonicalName": "Calypogeiaceae",
+    "family": "Calypogeiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2290,
+    "scientificName": "Brevianthaceae",
+    "canonicalName": "Brevianthaceae",
+    "family": "Brevianthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2291,
+    "scientificName": "Arnelliaceae",
+    "canonicalName": "Arnelliaceae",
+    "family": "Arnelliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2292,
+    "scientificName": "Anastrophyllaceae",
+    "canonicalName": "Anastrophyllaceae",
+    "family": "Anastrophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2293,
+    "scientificName": "Petalophyllaceae",
+    "canonicalName": "Petalophyllaceae",
+    "family": "Petalophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2294,
+    "scientificName": "Makinoaceae",
+    "canonicalName": "Makinoaceae",
+    "family": "Makinoaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2295,
+    "scientificName": "Treubiaceae",
+    "canonicalName": "Treubiaceae",
+    "family": "Treubiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2296,
+    "scientificName": "Leiosporocerotaceae",
+    "canonicalName": "Leiosporocerotaceae",
+    "family": "Leiosporocerotaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2365,
+    "scientificName": "Vittariaceae",
+    "canonicalName": "Vittariaceae",
+    "family": "Pteridaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2366,
+    "scientificName": "Schizaeaceae",
+    "canonicalName": "Schizaeaceae",
+    "family": "Schizaeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2367,
+    "scientificName": "Pteridaceae",
+    "canonicalName": "Pteridaceae",
+    "family": "Pteridaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2368,
+    "scientificName": "Polypodiaceae",
+    "canonicalName": "Polypodiaceae",
+    "family": "Polypodiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2369,
+    "scientificName": "Parkeriaceae",
+    "canonicalName": "Parkeriaceae",
+    "family": "Pteridaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2370,
+    "scientificName": "Osmundaceae",
+    "canonicalName": "Osmundaceae",
+    "family": "Osmundaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2371,
+    "scientificName": "Lygodiaceae",
+    "canonicalName": "Lygodiaceae",
+    "family": "Lygodiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2372,
+    "scientificName": "Hymenophyllaceae",
+    "canonicalName": "Hymenophyllaceae",
+    "family": "Hymenophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2373,
+    "scientificName": "Dryopteridaceae",
+    "canonicalName": "Dryopteridaceae",
+    "family": "Dryopteridaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2374,
+    "scientificName": "Blechnaceae",
+    "canonicalName": "Blechnaceae",
+    "family": "Blechnaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2375,
+    "scientificName": "Marsileaceae",
+    "canonicalName": "Marsileaceae",
+    "family": "Marsileaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2376,
+    "scientificName": "Azollaceae",
+    "canonicalName": "Azollaceae",
+    "family": "Azollaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2377,
+    "scientificName": "Turneraceae",
+    "canonicalName": "Turneraceae",
+    "family": "Turneraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2378,
+    "scientificName": "Passifloraceae",
+    "canonicalName": "Passifloraceae",
+    "family": "Passifloraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2379,
+    "scientificName": "Loasaceae",
+    "canonicalName": "Loasaceae",
+    "family": "Loasaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2380,
+    "scientificName": "Frankeniaceae",
+    "canonicalName": "Frankeniaceae",
+    "family": "Frankeniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2382,
+    "scientificName": "Ulmaceae",
+    "canonicalName": "Ulmaceae",
+    "family": "Ulmaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2383,
+    "scientificName": "Cecropiaceae",
+    "canonicalName": "Cecropiaceae",
+    "family": "Cecropiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2384,
+    "scientificName": "Cannabaceae",
+    "canonicalName": "Cannabaceae",
+    "family": "Cannabaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2385,
+    "scientificName": "Actinidiaceae",
+    "canonicalName": "Actinidiaceae",
+    "family": "Actinidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2386,
+    "scientificName": "Menyanthaceae",
+    "canonicalName": "Menyanthaceae",
+    "family": "Menyanthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2387,
+    "scientificName": "Hydrophyllaceae",
+    "canonicalName": "Hydrophyllaceae",
+    "family": "Hydrophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2388,
+    "scientificName": "Cuscutaceae",
+    "canonicalName": "Cuscutaceae",
+    "family": "Convolvulaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2389,
+    "scientificName": "Convolvulaceae",
+    "canonicalName": "Convolvulaceae",
+    "family": "Convolvulaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2390,
+    "scientificName": "Scrophulariaceae",
+    "canonicalName": "Scrophulariaceae",
+    "family": "Scrophulariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2391,
+    "scientificName": "Lentibulariaceae",
+    "canonicalName": "Lentibulariaceae",
+    "family": "Lentibulariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2392,
+    "scientificName": "Buddlejaceae",
+    "canonicalName": "Buddlejaceae",
+    "family": "Buddlejaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2393,
+    "scientificName": "Acanthaceae",
+    "canonicalName": "Acanthaceae",
+    "family": "Acanthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2394,
+    "scientificName": "Zygophyllaceae",
+    "canonicalName": "Zygophyllaceae",
+    "family": "Zygophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2395,
+    "scientificName": "Simaroubaceae",
+    "canonicalName": "Simaroubaceae",
+    "family": "Simaroubaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2396,
+    "scientificName": "Rutaceae",
+    "canonicalName": "Rutaceae",
+    "family": "Rutaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2397,
+    "scientificName": "Meliaceae",
+    "canonicalName": "Meliaceae",
+    "family": "Meliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2398,
+    "scientificName": "Anacardiaceae",
+    "canonicalName": "Anacardiaceae",
+    "family": "Anacardiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2399,
+    "scientificName": "Viscaceae",
+    "canonicalName": "Viscaceae",
+    "family": "Viscaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2400,
+    "scientificName": "Eremolepidaceae",
+    "canonicalName": "Eremolepidaceae",
+    "family": "Santalaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2401,
+    "scientificName": "Balanophoraceae",
+    "canonicalName": "Balanophoraceae",
+    "family": "Balanophoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2402,
+    "scientificName": "Saxifragaceae",
+    "canonicalName": "Saxifragaceae",
+    "family": "Saxifragaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2403,
+    "scientificName": "Grossulariaceae",
+    "canonicalName": "Grossulariaceae",
+    "family": "Grossulariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2404,
+    "scientificName": "Eucryphiaceae",
+    "canonicalName": "Eucryphiaceae",
+    "family": "Cunoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2405,
+    "scientificName": "Cunoniaceae",
+    "canonicalName": "Cunoniaceae",
+    "family": "Cunoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2406,
+    "scientificName": "Crassulaceae",
+    "canonicalName": "Crassulaceae",
+    "family": "Crassulaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2407,
+    "scientificName": "Rhamnaceae",
+    "canonicalName": "Rhamnaceae",
+    "family": "Rhamnaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2408,
+    "scientificName": "Elaeagnaceae",
+    "canonicalName": "Elaeagnaceae",
+    "family": "Elaeagnaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2409,
+    "scientificName": "Sabiaceae",
+    "canonicalName": "Sabiaceae",
+    "family": "Sabiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2410,
+    "scientificName": "Ranunculaceae",
+    "canonicalName": "Ranunculaceae",
+    "family": "Ranunculaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2411,
+    "scientificName": "Menispermaceae",
+    "canonicalName": "Menispermaceae",
+    "family": "Menispermaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2412,
+    "scientificName": "Lardizabalaceae",
+    "canonicalName": "Lardizabalaceae",
+    "family": "Lardizabalaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2413,
+    "scientificName": "Rafflesiaceae",
+    "canonicalName": "Rafflesiaceae",
+    "family": "Rafflesiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2414,
+    "scientificName": "Proteaceae",
+    "canonicalName": "Proteaceae",
+    "family": "Proteaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2416,
+    "scientificName": "Polygonaceae",
+    "canonicalName": "Polygonaceae",
+    "family": "Polygonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2417,
+    "scientificName": "Polygalaceae",
+    "canonicalName": "Polygalaceae",
+    "family": "Polygalaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2418,
+    "scientificName": "Podostemaceae",
+    "canonicalName": "Podostemaceae",
+    "family": "Podostemaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2419,
+    "scientificName": "Plumbaginaceae",
+    "canonicalName": "Plumbaginaceae",
+    "family": "Plumbaginaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2420,
+    "scientificName": "Plantaginaceae",
+    "canonicalName": "Plantaginaceae",
+    "family": "Plantaginaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2421,
+    "scientificName": "Saururaceae",
+    "canonicalName": "Saururaceae",
+    "family": "Saururaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2422,
+    "scientificName": "Papaveraceae",
+    "canonicalName": "Papaveraceae",
+    "family": "Papaveraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2423,
+    "scientificName": "Nymphaeaceae",
+    "canonicalName": "Nymphaeaceae",
+    "family": "Nymphaeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2424,
+    "scientificName": "Nelumbonaceae",
+    "canonicalName": "Nelumbonaceae",
+    "family": "Nelumbonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2425,
+    "scientificName": "Ceratophyllaceae",
+    "canonicalName": "Ceratophyllaceae",
+    "family": "Ceratophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2426,
+    "scientificName": "Sarraceniaceae",
+    "canonicalName": "Sarraceniaceae",
+    "family": "Sarraceniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2427,
+    "scientificName": "Trapaceae",
+    "canonicalName": "Trapaceae",
+    "family": "Lythraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2428,
+    "scientificName": "Thymelaeaceae",
+    "canonicalName": "Thymelaeaceae",
+    "family": "Thymelaeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2429,
+    "scientificName": "Punicaceae",
+    "canonicalName": "Punicaceae",
+    "family": "Lythraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2430,
+    "scientificName": "Onagraceae",
+    "canonicalName": "Onagraceae",
+    "family": "Onagraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2431,
+    "scientificName": "Combretaceae",
+    "canonicalName": "Combretaceae",
+    "family": "Combretaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2432,
+    "scientificName": "Myricaceae",
+    "canonicalName": "Myricaceae",
+    "family": "Myricaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2433,
+    "scientificName": "Tiliaceae",
+    "canonicalName": "Tiliaceae",
+    "family": "Tiliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2434,
+    "scientificName": "Sterculiaceae",
+    "canonicalName": "Sterculiaceae",
+    "family": "Sterculiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2435,
+    "scientificName": "Elaeocarpaceae",
+    "canonicalName": "Elaeocarpaceae",
+    "family": "Elaeocarpaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2436,
+    "scientificName": "Bombacaceae",
+    "canonicalName": "Bombacaceae",
+    "family": "Malvaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2437,
+    "scientificName": "Winteraceae",
+    "canonicalName": "Winteraceae",
+    "family": "Winteraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2438,
+    "scientificName": "Sonneratiaceae",
+    "canonicalName": "Sonneratiaceae",
+    "family": "Lythraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2439,
+    "scientificName": "Myristicaceae",
+    "canonicalName": "Myristicaceae",
+    "family": "Myristicaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2440,
+    "scientificName": "Canellaceae",
+    "canonicalName": "Canellaceae",
+    "family": "Canellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2441,
+    "scientificName": "Stellatocharaceae",
+    "canonicalName": "Stellatocharaceae",
+    "family": "Stellatocharaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2442,
+    "scientificName": "Porocharaceae",
+    "canonicalName": "Porocharaceae",
+    "family": "Porocharaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2443,
+    "scientificName": "Clavatoraceae",
+    "canonicalName": "Clavatoraceae",
+    "family": "Clavatoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2444,
+    "scientificName": "Aclistocharaceae",
+    "canonicalName": "Aclistocharaceae",
+    "family": "Aclistocharaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2445,
+    "scientificName": "Phyllogoniaceae",
+    "canonicalName": "Phyllogoniaceae",
+    "family": "Phyllogoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2446,
+    "scientificName": "Orthorrhynchiaceae",
+    "canonicalName": "Orthorrhynchiaceae",
+    "family": "Orthorrhynchiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2493,
+    "scientificName": "Linaceae",
+    "canonicalName": "Linaceae",
+    "family": "Linaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2494,
+    "scientificName": "Monimiaceae",
+    "canonicalName": "Monimiaceae",
+    "family": "Monimiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2495,
+    "scientificName": "Hernandiaceae",
+    "canonicalName": "Hernandiaceae",
+    "family": "Hernandiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2496,
+    "scientificName": "Calycanthaceae",
+    "canonicalName": "Calycanthaceae",
+    "family": "Calycanthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2497,
+    "scientificName": "Lamiaceae",
+    "canonicalName": "Lamiaceae",
+    "family": "Lamiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2498,
+    "scientificName": "Boraginaceae",
+    "canonicalName": "Boraginaceae",
+    "family": "Boraginaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2499,
+    "scientificName": "Juglandaceae",
+    "canonicalName": "Juglandaceae",
+    "family": "Juglandaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2500,
+    "scientificName": "Hamamelidaceae",
+    "canonicalName": "Hamamelidaceae",
+    "family": "Hamamelidaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2501,
+    "scientificName": "Cercidiphyllaceae",
+    "canonicalName": "Cercidiphyllaceae",
+    "family": "Cercidiphyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2502,
+    "scientificName": "Loganiaceae",
+    "canonicalName": "Loganiaceae",
+    "family": "Loganiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2503,
+    "scientificName": "Gentianaceae",
+    "canonicalName": "Gentianaceae",
+    "family": "Gentianaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2504,
+    "scientificName": "Pyrolaceae",
+    "canonicalName": "Pyrolaceae",
+    "family": "Ericaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2505,
+    "scientificName": "Ericaceae",
+    "canonicalName": "Ericaceae",
+    "family": "Ericaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2506,
+    "scientificName": "Empetraceae",
+    "canonicalName": "Empetraceae",
+    "family": "Empetraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2507,
+    "scientificName": "Styracaceae",
+    "canonicalName": "Styracaceae",
+    "family": "Styracaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2508,
+    "scientificName": "Valerianaceae",
+    "canonicalName": "Valerianaceae",
+    "family": "Valerianaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2509,
+    "scientificName": "Dipsacaceae",
+    "canonicalName": "Dipsacaceae",
+    "family": "Dipsacaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2510,
+    "scientificName": "Adoxaceae",
+    "canonicalName": "Adoxaceae",
+    "family": "Adoxaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2511,
+    "scientificName": "Dilleniaceae",
+    "canonicalName": "Dilleniaceae",
+    "family": "Dilleniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2512,
+    "scientificName": "Diapensiaceae",
+    "canonicalName": "Diapensiaceae",
+    "family": "Diapensiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2513,
+    "scientificName": "Icacinaceae",
+    "canonicalName": "Icacinaceae",
+    "family": "Icacinaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2514,
+    "scientificName": "Hippocrateaceae",
+    "canonicalName": "Hippocrateaceae",
+    "family": "Hippocrateaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2515,
+    "scientificName": "Corynocarpaceae",
+    "canonicalName": "Corynocarpaceae",
+    "family": "Corynocarpaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2516,
+    "scientificName": "Phytolaccaceae",
+    "canonicalName": "Phytolaccaceae",
+    "family": "Phytolaccaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2517,
+    "scientificName": "Molluginaceae",
+    "canonicalName": "Molluginaceae",
+    "family": "Molluginaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2518,
+    "scientificName": "Caryophyllaceae",
+    "canonicalName": "Caryophyllaceae",
+    "family": "Caryophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2519,
+    "scientificName": "Cactaceae",
+    "canonicalName": "Cactaceae",
+    "family": "Cactaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 2717,
+    "scientificName": "Gomortegaceae",
+    "canonicalName": "Gomortegaceae",
+    "family": "Gomortegaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3063,
+    "scientificName": "Basellaceae",
+    "canonicalName": "Basellaceae",
+    "family": "Basellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3064,
+    "scientificName": "Amaranthaceae",
+    "canonicalName": "Amaranthaceae",
+    "family": "Amaranthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3065,
+    "scientificName": "Asteraceae",
+    "canonicalName": "Asteraceae",
+    "family": "Asteraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3066,
+    "scientificName": "Aristolochiaceae",
+    "canonicalName": "Aristolochiaceae",
+    "family": "Aristolochiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3067,
+    "scientificName": "Sparganiaceae",
+    "canonicalName": "Sparganiaceae",
+    "family": "Sparganiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3068,
+    "scientificName": "Zannichelliaceae",
+    "canonicalName": "Zannichelliaceae",
+    "family": "Potamogetonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3069,
+    "scientificName": "Taccaceae",
+    "canonicalName": "Taccaceae",
+    "family": "Taccaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3070,
+    "scientificName": "Ginkgoaceae",
+    "canonicalName": "Ginkgoaceae",
+    "family": "Ginkgoaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3071,
+    "scientificName": "Aloeaceae",
+    "canonicalName": "Aloeaceae",
+    "family": "Xanthorrhoeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3072,
+    "scientificName": "Agavaceae",
+    "canonicalName": "Agavaceae",
+    "family": "Asparagaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3073,
+    "scientificName": "Poaceae",
+    "canonicalName": "Poaceae",
+    "family": "Poaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3074,
+    "scientificName": "Isoetaceae",
+    "canonicalName": "Isoetaceae",
+    "family": "Isoetaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3105,
+    "scientificName": "Equisetaceae",
+    "canonicalName": "Equisetaceae",
+    "family": "Equisetaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3106,
+    "scientificName": "Anthocerotaceae",
+    "canonicalName": "Anthocerotaceae",
+    "family": "Anthocerotaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3107,
+    "scientificName": "Dendrocerotaceae",
+    "canonicalName": "Dendrocerotaceae",
+    "family": "Dendrocerotaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3108,
+    "scientificName": "Phymatocerotaceae",
+    "canonicalName": "Phymatocerotaceae",
+    "family": "Phymatocerotaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3109,
+    "scientificName": "Achatocarpaceae",
+    "canonicalName": "Achatocarpaceae",
+    "family": "Achatocarpaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3110,
+    "scientificName": "Resedaceae",
+    "canonicalName": "Resedaceae",
+    "family": "Resedaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3111,
+    "scientificName": "Capparaceae",
+    "canonicalName": "Capparaceae",
+    "family": "Capparaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3112,
+    "scientificName": "Brassicaceae",
+    "canonicalName": "Brassicaceae",
+    "family": "Brassicaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3113,
+    "scientificName": "Goodeniaceae",
+    "canonicalName": "Goodeniaceae",
+    "family": "Goodeniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3114,
+    "scientificName": "Ephedraceae",
+    "canonicalName": "Ephedraceae",
+    "family": "Ephedraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3115,
+    "scientificName": "Hippuridaceae",
+    "canonicalName": "Hippuridaceae",
+    "family": "Plantaginaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3718,
+    "scientificName": "Welwitschiaceae",
+    "canonicalName": "Welwitschiaceae",
+    "family": "Welwitschiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3719,
+    "scientificName": "Acoraceae",
+    "canonicalName": "Acoraceae",
+    "family": "Acoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3720,
+    "scientificName": "Alismataceae",
+    "canonicalName": "Alismataceae",
+    "family": "Alismataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3721,
+    "scientificName": "Hydrocharitaceae",
+    "canonicalName": "Hydrocharitaceae",
+    "family": "Hydrocharitaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3722,
+    "scientificName": "Ruppiaceae",
+    "canonicalName": "Ruppiaceae",
+    "family": "Ruppiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3723,
+    "scientificName": "Scheuchzeriaceae",
+    "canonicalName": "Scheuchzeriaceae",
+    "family": "Scheuchzeriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3724,
+    "scientificName": "Tofieldiaceae",
+    "canonicalName": "Tofieldiaceae",
+    "family": "Tofieldiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3725,
+    "scientificName": "Zosteraceae",
+    "canonicalName": "Zosteraceae",
+    "family": "Zosteraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3726,
+    "scientificName": "Doryanthaceae",
+    "canonicalName": "Doryanthaceae",
+    "family": "Doryanthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3727,
+    "scientificName": "Philesiaceae",
+    "canonicalName": "Philesiaceae",
+    "family": "Philesiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3728,
+    "scientificName": "Tecophilaeaceae",
+    "canonicalName": "Tecophilaeaceae",
+    "family": "Tecophilaeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3729,
+    "scientificName": "Xanthorrhoeaceae",
+    "canonicalName": "Xanthorrhoeaceae",
+    "family": "Xanthorrhoeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3731,
+    "scientificName": "Pontederiaceae",
+    "canonicalName": "Pontederiaceae",
+    "family": "Pontederiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3732,
+    "scientificName": "Dasypogonaceae",
+    "canonicalName": "Dasypogonaceae",
+    "family": "Dasypogonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3733,
+    "scientificName": "Burmanniaceae",
+    "canonicalName": "Burmanniaceae",
+    "family": "Burmanniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3734,
+    "scientificName": "Nartheciaceae",
+    "canonicalName": "Nartheciaceae",
+    "family": "Nartheciaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3735,
+    "scientificName": "Corsiaceae",
+    "canonicalName": "Corsiaceae",
+    "family": "Corsiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3736,
+    "scientificName": "Petermanniaceae",
+    "canonicalName": "Petermanniaceae",
+    "family": "Petermanniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3737,
+    "scientificName": "Pandanaceae",
+    "canonicalName": "Pandanaceae",
+    "family": "Pandanaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3738,
+    "scientificName": "Velloziaceae",
+    "canonicalName": "Velloziaceae",
+    "family": "Velloziaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3739,
+    "scientificName": "Anarthriaceae",
+    "canonicalName": "Anarthriaceae",
+    "family": "Anarthriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3740,
+    "scientificName": "Bromeliaceae",
+    "canonicalName": "Bromeliaceae",
+    "family": "Bromeliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3741,
+    "scientificName": "Eriocaulaceae",
+    "canonicalName": "Eriocaulaceae",
+    "family": "Eriocaulaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3742,
+    "scientificName": "Flagellariaceae",
+    "canonicalName": "Flagellariaceae",
+    "family": "Flagellariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3743,
+    "scientificName": "Joinvilleaceae",
+    "canonicalName": "Joinvilleaceae",
+    "family": "Joinvilleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3744,
+    "scientificName": "Mayacaceae",
+    "canonicalName": "Mayacaceae",
+    "family": "Mayacaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3924,
+    "scientificName": "Araucariaceae",
+    "canonicalName": "Araucariaceae",
+    "family": "Araucariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3925,
+    "scientificName": "Pinaceae",
+    "canonicalName": "Pinaceae",
+    "family": "Pinaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 3990,
+    "scientificName": "Lecythidaceae",
+    "canonicalName": "Lecythidaceae",
+    "family": "Lecythidaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4213,
+    "scientificName": "Restionaceae",
+    "canonicalName": "Restionaceae",
+    "family": "Restionaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4245,
+    "scientificName": "Thurniaceae",
+    "canonicalName": "Thurniaceae",
+    "family": "Thurniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4246,
+    "scientificName": "Typhaceae",
+    "canonicalName": "Typhaceae",
+    "family": "Typhaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4492,
+    "scientificName": "Costaceae",
+    "canonicalName": "Costaceae",
+    "family": "Costaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4625,
+    "scientificName": "Aulacomniaceae",
+    "canonicalName": "Aulacomniaceae",
+    "family": "Aulacomniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4626,
+    "scientificName": "Archidiaceae",
+    "canonicalName": "Archidiaceae",
+    "family": "Archidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4627,
+    "scientificName": "Meesiaceae",
+    "canonicalName": "Meesiaceae",
+    "family": "Meesiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4628,
+    "scientificName": "Racopilaceae",
+    "canonicalName": "Racopilaceae",
+    "family": "Racopilaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4629,
+    "scientificName": "Rhizogoniaceae",
+    "canonicalName": "Rhizogoniaceae",
+    "family": "Rhizogoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4630,
+    "scientificName": "Pseudoditrichaceae",
+    "canonicalName": "Pseudoditrichaceae",
+    "family": "Pseudoditrichaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4631,
+    "scientificName": "Timmiaceae",
+    "canonicalName": "Timmiaceae",
+    "family": "Timmiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4632,
+    "scientificName": "Spiridentaceae",
+    "canonicalName": "Spiridentaceae",
+    "family": "Spiridentaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4633,
+    "scientificName": "Buxbaumiaceae",
+    "canonicalName": "Buxbaumiaceae",
+    "family": "Buxbaumiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4634,
+    "scientificName": "Bruchiaceae",
+    "canonicalName": "Bruchiaceae",
+    "family": "Bruchiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4635,
+    "scientificName": "Dicranaceae",
+    "canonicalName": "Dicranaceae",
+    "family": "Dicranaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4636,
+    "scientificName": "Dicnemonaceae",
+    "canonicalName": "Dicnemonaceae",
+    "family": "Dicranaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4637,
+    "scientificName": "Bryoxiphiaceae",
+    "canonicalName": "Bryoxiphiaceae",
+    "family": "Bryoxiphiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4638,
+    "scientificName": "Phyllodrepaniaceae",
+    "canonicalName": "Phyllodrepaniaceae",
+    "family": "Phyllodrepaniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4639,
+    "scientificName": "Eustichiaceae",
+    "canonicalName": "Eustichiaceae",
+    "family": "Eustichiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4640,
+    "scientificName": "Pleurophascaceae",
+    "canonicalName": "Pleurophascaceae",
+    "family": "Pleurophascaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4641,
+    "scientificName": "Rhabdoweisiaceae",
+    "canonicalName": "Rhabdoweisiaceae",
+    "family": "Rhabdoweisiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4642,
+    "scientificName": "Viridivelleraceae",
+    "canonicalName": "Viridivelleraceae",
+    "family": "Viridivelleraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4643,
+    "scientificName": "Fissidentaceae",
+    "canonicalName": "Fissidentaceae",
+    "family": "Fissidentaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4644,
+    "scientificName": "Disceliaceae",
+    "canonicalName": "Disceliaceae",
+    "family": "Disceliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4645,
+    "scientificName": "Funariaceae",
+    "canonicalName": "Funariaceae",
+    "family": "Funariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4646,
+    "scientificName": "Gigaspermaceae",
+    "canonicalName": "Gigaspermaceae",
+    "family": "Gigaspermaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4648,
+    "scientificName": "Splachnaceae",
+    "canonicalName": "Splachnaceae",
+    "family": "Splachnaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4649,
+    "scientificName": "Daltoniaceae",
+    "canonicalName": "Daltoniaceae",
+    "family": "Daltoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4650,
+    "scientificName": "Amblystegiaceae",
+    "canonicalName": "Amblystegiaceae",
+    "family": "Amblystegiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4651,
+    "scientificName": "Brachytheciaceae",
+    "canonicalName": "Brachytheciaceae",
+    "family": "Brachytheciaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4652,
+    "scientificName": "Hylocomiaceae",
+    "canonicalName": "Hylocomiaceae",
+    "family": "Hylocomiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4653,
+    "scientificName": "Leskeaceae",
+    "canonicalName": "Leskeaceae",
+    "family": "Leskeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4654,
+    "scientificName": "Myriniaceae",
+    "canonicalName": "Myriniaceae",
+    "family": "Myriniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4655,
+    "scientificName": "Pterigynandraceae",
+    "canonicalName": "Pterigynandraceae",
+    "family": "Pterigynandraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4656,
+    "scientificName": "Sematophyllaceae",
+    "canonicalName": "Sematophyllaceae",
+    "family": "Sematophyllaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4657,
+    "scientificName": "Thamnobryaceae",
+    "canonicalName": "Thamnobryaceae",
+    "family": "Neckeraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4658,
+    "scientificName": "Theliaceae",
+    "canonicalName": "Theliaceae",
+    "family": "Theliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4659,
+    "scientificName": "Thuidiaceae",
+    "canonicalName": "Thuidiaceae",
+    "family": "Thuidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4660,
+    "scientificName": "Echinodiaceae",
+    "canonicalName": "Echinodiaceae",
+    "family": "Echinodiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4661,
+    "scientificName": "Rutenbergiaceae",
+    "canonicalName": "Rutenbergiaceae",
+    "family": "Rutenbergiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4662,
+    "scientificName": "Trachypodaceae",
+    "canonicalName": "Trachypodaceae",
+    "family": "Meteoriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4663,
+    "scientificName": "Meteoriaceae",
+    "canonicalName": "Meteoriaceae",
+    "family": "Meteoriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4664,
+    "scientificName": "Leucodontaceae",
+    "canonicalName": "Leucodontaceae",
+    "family": "Leucodontaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4665,
+    "scientificName": "Neckeraceae",
+    "canonicalName": "Neckeraceae",
+    "family": "Neckeraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4666,
+    "scientificName": "Pterobryaceae",
+    "canonicalName": "Pterobryaceae",
+    "family": "Pterobryaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4667,
+    "scientificName": "Erpodiaceae",
+    "canonicalName": "Erpodiaceae",
+    "family": "Erpodiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4668,
+    "scientificName": "Orthotrichaceae",
+    "canonicalName": "Orthotrichaceae",
+    "family": "Orthotrichaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4669,
+    "scientificName": "Polytrichaceae",
+    "canonicalName": "Polytrichaceae",
+    "family": "Polytrichaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4670,
+    "scientificName": "Calymperaceae",
+    "canonicalName": "Calymperaceae",
+    "family": "Calymperaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4671,
+    "scientificName": "Pottiaceae",
+    "canonicalName": "Pottiaceae",
+    "family": "Pottiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4672,
+    "scientificName": "Seligeriaceae",
+    "canonicalName": "Seligeriaceae",
+    "family": "Seligeriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4673,
+    "scientificName": "Sphagnaceae",
+    "canonicalName": "Sphagnaceae",
+    "family": "Sphagnaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4674,
+    "scientificName": "Caulerpaceae",
+    "canonicalName": "Caulerpaceae",
+    "family": "Caulerpaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4675,
+    "scientificName": "Dichtomosiphonaceae",
+    "canonicalName": "Dichtomosiphonaceae",
+    "family": "Dichotomosiphonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4676,
+    "scientificName": "Geraniaceae",
+    "canonicalName": "Geraniaceae",
+    "family": "Geraniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4677,
+    "scientificName": "Heliconiaceae",
+    "canonicalName": "Heliconiaceae",
+    "family": "Heliconiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4678,
+    "scientificName": "Lowiaceae",
+    "canonicalName": "Lowiaceae",
+    "family": "Lowiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4679,
+    "scientificName": "Chaetophoraceae",
+    "canonicalName": "Chaetophoraceae",
+    "family": "Chaetophoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4681,
+    "scientificName": "Characiosiphonaceae",
+    "canonicalName": "Characiosiphonaceae",
+    "family": "Characiosiphonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4682,
+    "scientificName": "Chlorococcaceae",
+    "canonicalName": "Chlorococcaceae",
+    "family": "Chlorococcaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4683,
+    "scientificName": "Hypnomonadaceae",
+    "canonicalName": "Hypnomonadaceae",
+    "family": "Hypnomonadaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4684,
+    "scientificName": "Oocystaceae",
+    "canonicalName": "Oocystaceae",
+    "family": "Oocystaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4685,
+    "scientificName": "Sphaeropleaceae",
+    "canonicalName": "Sphaeropleaceae",
+    "family": "Sphaeropleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4686,
+    "scientificName": "Musaceae",
+    "canonicalName": "Musaceae",
+    "family": "Musaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4687,
+    "scientificName": "Zingiberaceae",
+    "canonicalName": "Zingiberaceae",
+    "family": "Zingiberaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4688,
+    "scientificName": "Betulaceae",
+    "canonicalName": "Betulaceae",
+    "family": "Betulaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4689,
+    "scientificName": "Fagaceae",
+    "canonicalName": "Fagaceae",
+    "family": "Fagaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4690,
+    "scientificName": "Magnoliaceae",
+    "canonicalName": "Magnoliaceae",
+    "family": "Magnoliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4691,
+    "scientificName": "Euphorbiaceae",
+    "canonicalName": "Euphorbiaceae",
+    "family": "Euphorbiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4692,
+    "scientificName": "Pandaceae",
+    "canonicalName": "Pandaceae",
+    "family": "Pandaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4693,
+    "scientificName": "Picrodendraceae",
+    "canonicalName": "Picrodendraceae",
+    "family": "Picrodendraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4694,
+    "scientificName": "Oedogoniaceae",
+    "canonicalName": "Oedogoniaceae",
+    "family": "Oedogoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4695,
+    "scientificName": "Palmellaceae",
+    "canonicalName": "Palmellaceae",
+    "family": "Palmellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4846,
+    "scientificName": "Palmellopsidaceae",
+    "canonicalName": "Palmellopsidaceae",
+    "family": "Palmellopsidaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4847,
+    "scientificName": "Cylindrocapsaceae",
+    "canonicalName": "Cylindrocapsaceae",
+    "family": "Cylindrocapsaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4848,
+    "scientificName": "Haematococcaceae",
+    "canonicalName": "Haematococcaceae",
+    "family": "Haematococcaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4849,
+    "scientificName": "Phacotaceae",
+    "canonicalName": "Phacotaceae",
+    "family": "Phacotaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4850,
+    "scientificName": "Coleochaetaceae",
+    "canonicalName": "Coleochaetaceae",
+    "family": "Coleochaetaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4851,
+    "scientificName": "Klebsormidiaceae",
+    "canonicalName": "Klebsormidiaceae",
+    "family": "Klebsormidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4852,
+    "scientificName": "Chlorellaceae",
+    "canonicalName": "Chlorellaceae",
+    "family": "Chlorellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4853,
+    "scientificName": "Anadyomenaceae",
+    "canonicalName": "Anadyomenaceae",
+    "family": "Anadyomenaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4854,
+    "scientificName": "Cladophoraceae",
+    "canonicalName": "Cladophoraceae",
+    "family": "Cladophoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4855,
+    "scientificName": "Witrockiellaceae",
+    "canonicalName": "Witrockiellaceae",
+    "family": "Witrockiellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4856,
+    "scientificName": "Dasycladaceae",
+    "canonicalName": "Dasycladaceae",
+    "family": "Dasycladaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4857,
+    "scientificName": "Ulotrichaceae",
+    "canonicalName": "Ulotrichaceae",
+    "family": "Ulotrichaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4859,
+    "scientificName": "Polyphysaceae",
+    "canonicalName": "Polyphysaceae",
+    "family": "Polyphysaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4860,
+    "scientificName": "Siphonocladaceae",
+    "canonicalName": "Siphonocladaceae",
+    "family": "Siphonocladaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4861,
+    "scientificName": "Valoniaceae",
+    "canonicalName": "Valoniaceae",
+    "family": "Valoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4862,
+    "scientificName": "Trentepholiaceae",
+    "canonicalName": "Trentepholiaceae",
+    "family": "Trentepohliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4863,
+    "scientificName": "Taxaceae",
+    "canonicalName": "Taxaceae",
+    "family": "Taxaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4879,
+    "scientificName": "Napoleonaceae",
+    "canonicalName": "Napoleonaceae",
+    "family": "Napoleonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4885,
+    "scientificName": "Compsopogonaceae",
+    "canonicalName": "Compsopogonaceae",
+    "family": "Compsopogonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4886,
+    "scientificName": "Erythrotrichiaceae",
+    "canonicalName": "Erythrotrichiaceae",
+    "family": "Erythrotrichiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4887,
+    "scientificName": "Acrochaetiaceae",
+    "canonicalName": "Acrochaetiaceae",
+    "family": "Acrochaetiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4888,
+    "scientificName": "Batrachospermaceae",
+    "canonicalName": "Batrachospermaceae",
+    "family": "Batrachospermaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4889,
+    "scientificName": "Lemaneaceae",
+    "canonicalName": "Lemaneaceae",
+    "family": "Lemaneaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4890,
+    "scientificName": "Psilosiphonaceae",
+    "canonicalName": "Psilosiphonaceae",
+    "family": "Psilosiphonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4891,
+    "scientificName": "Bonnemaisoniaceae",
+    "canonicalName": "Bonnemaisoniaceae",
+    "family": "Bonnemaisoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4892,
+    "scientificName": "Naccariaceae",
+    "canonicalName": "Naccariaceae",
+    "family": "Naccariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4893,
+    "scientificName": "Dasyaceae",
+    "canonicalName": "Dasyaceae",
+    "family": "Dasyaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4894,
+    "scientificName": "Delesseriaceae",
+    "canonicalName": "Delesseriaceae",
+    "family": "Delesseriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4895,
+    "scientificName": "Rhodomelaceae",
+    "canonicalName": "Rhodomelaceae",
+    "family": "Rhodomelaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4918,
+    "scientificName": "Colaconemataceae",
+    "canonicalName": "Colaconemataceae",
+    "family": "Colaconemataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4919,
+    "scientificName": "Corallinaceae",
+    "canonicalName": "Corallinaceae",
+    "family": "Corallinaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4920,
+    "scientificName": "Solenoporaceae",
+    "canonicalName": "Solenoporaceae",
+    "family": "Solenoporaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4921,
+    "scientificName": "Gelidiaceae",
+    "canonicalName": "Gelidiaceae",
+    "family": "Gelidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4922,
+    "scientificName": "Acrosymphytaceae",
+    "canonicalName": "Acrosymphytaceae",
+    "family": "Acrosymphytaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4923,
+    "scientificName": "Acrotylaceae",
+    "canonicalName": "Acrotylaceae",
+    "family": "Acrotylaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4925,
+    "scientificName": "Areschougiaceae",
+    "canonicalName": "Areschougiaceae",
+    "family": "Areschougiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4926,
+    "scientificName": "Calosiphonaceae",
+    "canonicalName": "Calosiphonaceae",
+    "family": "Calosiphonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4927,
+    "scientificName": "Caulacanthaceae",
+    "canonicalName": "Caulacanthaceae",
+    "family": "Caulacanthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4928,
+    "scientificName": "Choreocolacaceae",
+    "canonicalName": "Choreocolacaceae",
+    "family": "Choreocolacaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4929,
+    "scientificName": "Corynocystaceae",
+    "canonicalName": "Corynocystaceae",
+    "family": "Corynocystaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4930,
+    "scientificName": "Corynomorphaceae",
+    "canonicalName": "Corynomorphaceae",
+    "family": "Corynomorphaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4931,
+    "scientificName": "Crossocarpaceae",
+    "canonicalName": "Crossocarpaceae",
+    "family": "Crossocarpaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4932,
+    "scientificName": "Cystocloniaceae",
+    "canonicalName": "Cystocloniaceae",
+    "family": "Cystocloniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4933,
+    "scientificName": "Furcellariaceae",
+    "canonicalName": "Furcellariaceae",
+    "family": "Furcellariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4934,
+    "scientificName": "Gainiaceae",
+    "canonicalName": "Gainiaceae",
+    "family": "Gainiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4935,
+    "scientificName": "Gloiosiphoniaceae",
+    "canonicalName": "Gloiosiphoniaceae",
+    "family": "Gloiosiphoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4936,
+    "scientificName": "Kallymeniaceae",
+    "canonicalName": "Kallymeniaceae",
+    "family": "Kallymeniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4937,
+    "scientificName": "Mychodeaceae",
+    "canonicalName": "Mychodeaceae",
+    "family": "Mychodeaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4939,
+    "scientificName": "Nemastomataceae",
+    "canonicalName": "Nemastomataceae",
+    "family": "Nemastomataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4940,
+    "scientificName": "Peyssonneliaceae",
+    "canonicalName": "Peyssonneliaceae",
+    "family": "Peyssonneliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4941,
+    "scientificName": "Phyllophoraceae",
+    "canonicalName": "Phyllophoraceae",
+    "family": "Phyllophoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4942,
+    "scientificName": "Rissoellaceae",
+    "canonicalName": "Rissoellaceae",
+    "family": "Rissoellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4943,
+    "scientificName": "Wurdemanniaceae",
+    "canonicalName": "Wurdemanniaceae",
+    "family": "Wurdemanniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4944,
+    "scientificName": "Gracilariaceae",
+    "canonicalName": "Gracilariaceae",
+    "family": "Gracilariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4945,
+    "scientificName": "Liagoraceae",
+    "canonicalName": "Liagoraceae",
+    "family": "Liagoraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4946,
+    "scientificName": "Scinaiaceae",
+    "canonicalName": "Scinaiaceae",
+    "family": "Scinaiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4947,
+    "scientificName": "Rhodothamniellaceae",
+    "canonicalName": "Rhodothamniellaceae",
+    "family": "Rhodothamniellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4948,
+    "scientificName": "Rhodogorgonaceae",
+    "canonicalName": "Rhodogorgonaceae",
+    "family": "Rhodogorgonaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4949,
+    "scientificName": "Faucheaceae",
+    "canonicalName": "Faucheaceae",
+    "family": "Faucheaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4950,
+    "scientificName": "Lomentariaceae",
+    "canonicalName": "Lomentariaceae",
+    "family": "Lomentariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4951,
+    "scientificName": "Rhodymeniaceae",
+    "canonicalName": "Rhodymeniaceae",
+    "family": "Rhodymeniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4952,
+    "scientificName": "Thoreaceae",
+    "canonicalName": "Thoreaceae",
+    "family": "Thoreaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4953,
+    "scientificName": "Phragmonemataceae",
+    "canonicalName": "Phragmonemataceae",
+    "family": "Phragmonemataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4954,
+    "scientificName": "Porphyridiaceae",
+    "canonicalName": "Porphyridiaceae",
+    "family": "Porphyridiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 4955,
+    "scientificName": "Stylonemataceae",
+    "canonicalName": "Stylonemataceae",
+    "family": "Stylonemataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5014,
+    "scientificName": "Myrtaceae",
+    "canonicalName": "Myrtaceae",
+    "family": "Myrtaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5015,
+    "scientificName": "Rosaceae",
+    "canonicalName": "Rosaceae",
+    "family": "Rosaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5325,
+    "scientificName": "Gayraliaceae",
+    "canonicalName": "Gayraliaceae",
+    "family": "Gayraliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5350,
+    "scientificName": "Zygnemataceae",
+    "canonicalName": "Zygnemataceae",
+    "family": "Zygnemataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5351,
+    "scientificName": "Cyanidiaceae",
+    "canonicalName": "Cyanidiaceae",
+    "family": "Cyanidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5352,
+    "scientificName": "Casuarinaceae",
+    "canonicalName": "Casuarinaceae",
+    "family": "Casuarinaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5353,
+    "scientificName": "Juncaceae",
+    "canonicalName": "Juncaceae",
+    "family": "Juncaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5375,
+    "scientificName": "Zamiaceae",
+    "canonicalName": "Zamiaceae",
+    "family": "Zamiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5386,
+    "scientificName": "Fabaceae",
+    "canonicalName": "Fabaceae",
+    "family": "Fabaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5397,
+    "scientificName": "Stangeriaceae",
+    "canonicalName": "Stangeriaceae",
+    "family": "Stangeriaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5399,
+    "scientificName": "Droseraceae",
+    "canonicalName": "Droseraceae",
+    "family": "Droseraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5427,
+    "scientificName": "Polyblepharidaceae",
+    "canonicalName": "Polyblepharidaceae",
+    "family": "Polyblepharidaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5428,
+    "scientificName": "Mamiellaceae",
+    "canonicalName": "Mamiellaceae",
+    "family": "Mamiellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5429,
+    "scientificName": "Halosphaeraceae",
+    "canonicalName": "Halosphaeraceae",
+    "family": "Halosphaeraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5430,
+    "scientificName": "Pterospermataceae",
+    "canonicalName": "Pterospermataceae",
+    "family": "Pterospermataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5754,
+    "scientificName": "Sycidiaceae",
+    "canonicalName": "Sycidiaceae",
+    "family": "Sycidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5908,
+    "scientificName": "Peridiscaceae",
+    "canonicalName": "Peridiscaceae",
+    "family": "Peridiscaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5909,
+    "scientificName": "Alzateaceae",
+    "canonicalName": "Alzateaceae",
+    "family": "Alzateaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5910,
+    "scientificName": "Pellicieraceae",
+    "canonicalName": "Pellicieraceae",
+    "family": "Tetrameristaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5911,
+    "scientificName": "Halophytaceae",
+    "canonicalName": "Halophytaceae",
+    "family": "Halophytaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5944,
+    "scientificName": "Tovariaceae",
+    "canonicalName": "Tovariaceae",
+    "family": "Tovariaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 5945,
+    "scientificName": "Setchellanthaceae",
+    "canonicalName": "Setchellanthaceae",
+    "family": "Setchellanthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6104,
+    "scientificName": "Riellaceae",
+    "canonicalName": "Riellaceae",
+    "family": "Riellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6105,
+    "scientificName": "Neohodgsoniaceae",
+    "canonicalName": "Neohodgsoniaceae",
+    "family": "Neohodgsoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6106,
+    "scientificName": "Targioniaceae",
+    "canonicalName": "Targioniaceae",
+    "family": "Targioniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6107,
+    "scientificName": "Oxymitraceae",
+    "canonicalName": "Oxymitraceae",
+    "family": "Ricciaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6108,
+    "scientificName": "Monosoleniaceae",
+    "canonicalName": "Monosoleniaceae",
+    "family": "Monosoleniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6109,
+    "scientificName": "Monocleaceae",
+    "canonicalName": "Monocleaceae",
+    "family": "Monocleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6110,
+    "scientificName": "Marchantiaceae",
+    "canonicalName": "Marchantiaceae",
+    "family": "Marchantiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6111,
+    "scientificName": "Exormothecaceae",
+    "canonicalName": "Exormothecaceae",
+    "family": "Corsiniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6112,
+    "scientificName": "Dumortieraceae",
+    "canonicalName": "Dumortieraceae",
+    "family": "Dumortieraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6113,
+    "scientificName": "Corsiniaceae",
+    "canonicalName": "Corsiniaceae",
+    "family": "Corsiniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6114,
+    "scientificName": "Conocephalaceae",
+    "canonicalName": "Conocephalaceae",
+    "family": "Conocephalaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6115,
+    "scientificName": "Blasiaceae",
+    "canonicalName": "Blasiaceae",
+    "family": "Blasiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6116,
+    "scientificName": "Ptilidiaceae",
+    "canonicalName": "Ptilidiaceae",
+    "family": "Ptilidiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6117,
+    "scientificName": "Herzogianthaceae",
+    "canonicalName": "Herzogianthaceae",
+    "family": "Herzogianthaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6118,
+    "scientificName": "Lejeuneaceae",
+    "canonicalName": "Lejeuneaceae",
+    "family": "Lejeuneaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6119,
+    "scientificName": "Jubulaceae",
+    "canonicalName": "Jubulaceae",
+    "family": "Jubulaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6120,
+    "scientificName": "Goebeliellaceae",
+    "canonicalName": "Goebeliellaceae",
+    "family": "Goebeliellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6121,
+    "scientificName": "Pelliaceae",
+    "canonicalName": "Pelliaceae",
+    "family": "Pelliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6122,
+    "scientificName": "Phyllothalliaceae",
+    "canonicalName": "Phyllothalliaceae",
+    "family": "Phyllothalliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6123,
+    "scientificName": "Moerckiaceae",
+    "canonicalName": "Moerckiaceae",
+    "family": "Moerckiaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6124,
+    "scientificName": "Hymenophytaceae",
+    "canonicalName": "Hymenophytaceae",
+    "family": "Hymenophytaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6125,
+    "scientificName": "Aneuraceae",
+    "canonicalName": "Aneuraceae",
+    "family": "Aneuraceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6126,
+    "scientificName": "Trichotemnomataceae",
+    "canonicalName": "Trichotemnomataceae",
+    "family": "Trichotemnomataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6127,
+    "scientificName": "Trichocoleaceae",
+    "canonicalName": "Trichocoleaceae",
+    "family": "Trichocoleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6128,
+    "scientificName": "Solenostomataceae",
+    "canonicalName": "Solenostomataceae",
+    "family": "Solenostomataceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6129,
+    "scientificName": "Scapaniaceae",
+    "canonicalName": "Scapaniaceae",
+    "family": "Scapaniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6130,
+    "scientificName": "Phycolepidoziaceae",
+    "canonicalName": "Phycolepidoziaceae",
+    "family": "Cephaloziellaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6131,
+    "scientificName": "Perssoniellaceae",
+    "canonicalName": "Perssoniellaceae",
+    "family": "Schistochilaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6132,
+    "scientificName": "Myliaceae",
+    "canonicalName": "Myliaceae",
+    "family": "Myliaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6133,
+    "scientificName": "Allisoniaceae",
+    "canonicalName": "Allisoniaceae",
+    "family": "Allisoniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6134,
+    "scientificName": "Lophocoleaceae",
+    "canonicalName": "Lophocoleaceae",
+    "family": "Lophocoleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6135,
+    "scientificName": "Lepicoleaceae",
+    "canonicalName": "Lepicoleaceae",
+    "family": "Lepicoleaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6136,
+    "scientificName": "Jungermanniaceae",
+    "canonicalName": "Jungermanniaceae",
+    "family": "Jungermanniaceae",
+    "genus": null
+  },
+  {
+    "speciesKey": 6137,
+    "scientificName": "Jackiellaceae",
+    "canonicalName": "Jackiellaceae",
+    "family": "Jackiellaceae",
+    "genus": null
+  }
+]

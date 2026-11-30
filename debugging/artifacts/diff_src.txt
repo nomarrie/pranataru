@@ -1,0 +1,2348 @@
+diff -u -r pranataru-fe/src/App.jsx pranataru-fe-new/src/App.jsx
+--- pranataru-fe/src/App.jsx	2026-06-30 00:07:30.343702633 +0800
++++ pranataru-fe-new/src/App.jsx	2026-07-01 12:55:21.127369320 +0800
+@@ -8,7 +8,11 @@
+ import AiStatus from './components/AiStatus';
+ import AlertsPanel from './components/AlertsPanel';
+ import CompassPanel from './components/CompassPanel';
++import TutorialModal from './components/TutorialModal';
++import ContextualHelp from './components/ContextualHelp';
++import { TbHelp } from "react-icons/tb";
+ import { getLocations, getSummary, getAlerts } from './api';
++import { X, BookOpen } from 'lucide-react';
+ 
+ export default function App() {
+   const [locations, setLocations] = useState([]);
+@@ -19,11 +23,30 @@
+   const [page, setPage] = useState('dashboard');
+   const [toast, setToast] = useState(null);
+   const [autoAssessTarget, setAutoAssessTarget] = useState(null);
++  const [showTutorial, setShowTutorial] = useState(false);
++  const [forceHelp, setForceHelp] = useState(false);
++  const [hideBanner, setHideBanner] = useState(() => localStorage.getItem('pranataru_hide_banner') === 'true');
++
++  useEffect(() => {
++    if (!localStorage.getItem('pranataru_tutorial_seen')) {
++      setShowTutorial(true);
++    }
++  }, []);
++
++  const closeTutorial = () => {
++    localStorage.setItem('pranataru_tutorial_seen', 'true');
++    setShowTutorial(false);
++  };
++
++  const handleDismissBanner = () => {
++    localStorage.setItem('pranataru_hide_banner', 'true');
++    setHideBanner(true);
++  };
+ 
+   const refreshData = () => {
+-    getLocations().then(setLocations).catch(() => {});
+-    getSummary().then(setSummary).catch(() => {});
+-    getAlerts().then(setAlerts).catch(() => {});
++    getLocations().then(setLocations).catch(() => { });
++    getSummary().then(setSummary).catch(() => { });
++    getAlerts().then(setAlerts).catch(() => { });
+   };
+ 
+   useEffect(() => { refreshData(); }, []);
+@@ -57,65 +80,55 @@
+     setTimeout(() => setToast(null), 3000);
+   };
+ 
+-  if (page === 'alerts') {
+-    return (
+-      <div className="flex h-screen overflow-hidden">
+-        <Sidebar view={view} setView={setView} alerts={alerts} page={page} setPage={setPage} />
+-        <AlertsPanel alerts={alerts} refresh={refreshData} onBack={() => setPage('dashboard')} />
+-      </div>
+-    );
+-  }
+-
+   if (page === 'compass') {
+     return (
+-      <div className="flex h-screen overflow-hidden">
+-        <Sidebar view={view} setView={setView} alerts={alerts} page={page} setPage={setPage} />
+-        <CompassPanel locations={locations} onBack={() => setPage('dashboard')} />
++      <div className="flex h-screen overflow-hidden pb-16 md:pb-0">
++        <Sidebar view={view} setView={setView} alerts={alerts} page={page} setPage={setPage} onShowTutorial={() => setShowTutorial(true)} />
++        <div className="flex-1 flex flex-col overflow-hidden relative">
++          <div className="absolute top-4 right-4 z-50">
++            <ContextualHelp page={page} view={view} forceOpen={forceHelp} setForceOpen={setForceHelp} />
++          </div>
++          <CompassPanel locations={locations} onBack={() => setPage('dashboard')} />
++        </div>
++        {showTutorial && <TutorialModal onClose={closeTutorial} />}
+       </div>
+     );
+   }
+ 
+   return (
+-    <div className="flex h-screen overflow-hidden">
+-      <Sidebar view={view} setView={setView} alerts={alerts} page={page} setPage={setPage} />
++    <div className="flex h-screen overflow-hidden pb-16 md:pb-0">
++      <Sidebar view={view} setView={setView} alerts={alerts} page={page} setPage={setPage} onShowTutorial={() => setShowTutorial(true)} />
+       <main className="flex-1 flex flex-col overflow-hidden">
+-        <header className="flex items-center justify-between px-6 py-3 border-b border-dark-700 bg-dark-800/50 backdrop-blur-sm">
++        <header className="relative z-50 flex items-center justify-between px-6 py-3 border-b border-[#1E293B] bg-[#0B1121]">
+           <div>
+-            <h1 className="text-lg font-semibold text-dark-100 font-mono">PranaTaru</h1>
+-            <p className="text-xs text-dark-400">Environmental Intelligence Platform</p>
+-          </div>
+-          <div className="flex items-center gap-4">
+-            <a href="/api/v1/export?format=csv"
+-              className="text-xs text-dark-400 hover:text-dark-200 border border-dark-600 px-3 py-1.5 rounded-lg hover:border-dark-400 transition-all duration-200">
+-              Export CSV
+-            </a>
++            < h1 className="text-lg font-semibold text-dark-100 font-mono">Dashboard</h1>
++            <p className="text-xs text-dark-400">PranaTaru</p>
+           </div>
+         </header>
+ 
+         {toast && (
+-          <div className={`fixed top-4 right-4 z-50 px-4 py-2 rounded-lg text-sm font-medium shadow-lg animate-slide-in ${
+-            toast.type === 'danger' ? 'bg-red-600 text-white' :
+-            toast.type === 'Tinggi' ? 'bg-orange-600 text-white' :
+-            'bg-dark-700 text-dark-100'
+-          }`}>
++          <div className={`fixed top-4 right-4 z-50 px-4 py-2 rounded-lg text-sm font-medium shadow-lg animate-slide-in ${toast.type === 'danger' ? 'bg-red-600 text-white' :
++              toast.type === 'Tinggi' ? 'bg-orange-600 text-white' :
++                'bg-dark-700 text-dark-100'
++            }`}>
+             {toast.message}
+           </div>
+         )}
+ 
+ 
+-        <div className="flex-1 flex overflow-hidden gap-0">
+-          <div className={`flex-1 ${selected ? 'w-3/5' : 'w-full'} transition-all duration-300`}>
++        <div className="flex-1 flex flex-col md:flex-row overflow-hidden gap-0">
++          <div className={`flex-1 ${selected ? 'hidden md:block md:w-3/5' : 'w-full'} transition-all duration-300 relative`}>
+             {view === 'map' ? (
+-              <MapView 
+-                locations={locations} 
+-                selectedId={selectedId} 
++              <MapView
++                locations={locations}
++                selectedId={selectedId}
+                 onSelect={setSelectedId}
+-                autoAssessTarget={autoAssessTarget} 
++                autoAssessTarget={autoAssessTarget}
+               />
+             ) : (
+-              <LocationList 
+-                locations={locations} 
+-                selectedId={selectedId} 
++              <LocationList
++                locations={locations}
++                selectedId={selectedId}
+                 onSelect={(id) => {
+                   const loc = locations.find(l => l.id === id);
+                   if (loc && loc.lat && loc.lon) {
+@@ -123,17 +136,19 @@
+                     setView('map');
+                     setSelectedId(null); // Close detail panel
+                   }
+-                }} 
++                }}
+               />
+             )}
+           </div>
+           {selected && (
+-            <div className="w-2/5 border-l border-dark-700 overflow-y-auto bg-dark-800/30">
++            <div className="w-full md:w-2/5 border-t md:border-t-0 md:border-l border-dark-700 overflow-y-auto bg-dark-800/30 flex-1 md:flex-none">
+               <DetailPanel location={selected} onClose={() => setSelectedId(null)} showToast={showToast} onChanged={refreshData} />
+             </div>
+           )}
+         </div>
+       </main>
++
++      {showTutorial && <TutorialModal onClose={closeTutorial} />}
+     </div>
+   );
+ }
+Only in pranataru-fe-new/src: assets
+diff -u -r pranataru-fe/src/components/AiEvidencePanel.jsx pranataru-fe-new/src/components/AiEvidencePanel.jsx
+--- pranataru-fe/src/components/AiEvidencePanel.jsx	2026-06-29 12:43:44.891041348 +0800
++++ pranataru-fe-new/src/components/AiEvidencePanel.jsx	2026-07-01 12:55:21.128186983 +0800
+@@ -104,7 +104,7 @@
+       <div className="flex items-center justify-between gap-3 mb-2.5">
+         <div className="flex items-center gap-2">
+           <BarChart3 size={15} className="text-primary-light" />
+-          <h4 className="text-xs text-dark-100 font-semibold">AI Evidence</h4>
++          <h4 className="text-xs text-dark-100 font-semibold">Bukti AI</h4>
+         </div>
+         <span className={`text-[10px] px-2 py-1 rounded-full border ${
+           status?.online ? 'bg-accent/10 text-accent border-accent/20' : 'bg-danger/10 text-danger border-danger/20'
+@@ -115,7 +115,7 @@
+ 
+       <EvidenceRow
+         icon={Cpu}
+-        label="Scoring"
++        label="Penilaian"
+         value={scoreSource}
+         tone={sourceTone(scoreSource)}
+         detail={scoreSource === 'formula-fallback'
+@@ -140,14 +140,14 @@
+       />
+       <EvidenceRow
+         icon={ShieldCheck}
+-        label="Fallback guard"
++        label="Pelindung Fallback"
+         value={fallbackEnabled ? 'enabled' : 'disabled'}
+         tone={fallbackEnabled ? 'bg-dark-900/60 border-dark-600 text-dark-300' : 'bg-danger/10 border-danger/20 text-danger'}
+         detail="Scorer/template/formula fallback menjaga demo tetap jalan saat model lokal lambat."
+       />
+       <EvidenceRow
+         icon={latestReadingValid === 0 ? AlertTriangle : Database}
+-        label="Latest sensor"
++        label="Sensor Terkini"
+         value={latestReadingValid === 0 ? 'invalid' : 'valid'}
+         tone={latestReadingValid === 0 ? 'bg-warning/10 border-warning/20 text-warning' : 'bg-accent/10 border-accent/20 text-accent'}
+         detail={latestReadingValid === 0 ? (invalidReason || 'Reading terbaru dikeluarkan dari feature builder.') : 'Reading valid dipakai untuk feature scoring berikutnya.'}
+@@ -155,8 +155,8 @@
+ 
+       <EvidenceRow
+         icon={Database}
+-        label="External data"
+-        value={externalSources.length ? `${externalSources.length} sources` : 'none'}
++        label="Data Eksternal"
++        value={externalSources.length ? `${externalSources.length} sumber` : 'tidak ada'}
+         tone={externalSources.length ? 'bg-accent/10 border-accent/20 text-accent' : 'bg-dark-900/60 border-dark-600 text-dark-300'}
+         detail={externalSources.length
+           ? externalSources.map(s => `${s.provider}:${s.data_type}`).join(' · ')
+diff -u -r pranataru-fe/src/components/AlertsPanel.jsx pranataru-fe-new/src/components/AlertsPanel.jsx
+--- pranataru-fe/src/components/AlertsPanel.jsx	2026-06-26 22:56:48.000000000 +0800
++++ pranataru-fe-new/src/components/AlertsPanel.jsx	2026-07-01 12:55:21.128625435 +0800
+@@ -23,8 +23,8 @@
+           <ArrowLeft size={18} />
+         </button>
+         <div>
+-          <h1 className="text-lg font-semibold text-dark-100 font-mono">Alerts</h1>
+-          <p className="text-xs text-dark-400">{alerts.filter(a => !a.resolved).length} active</p>
++          <h1 className="text-lg font-semibold text-dark-100 font-mono">Peringatan</h1>
++          <p className="text-xs text-dark-400">{alerts.filter(a => !a.resolved).length} aktif</p>
+         </div>
+       </header>
+ 
+@@ -67,7 +67,7 @@
+               {!alert.resolved && (
+                 <button onClick={() => handleResolve(alert.id)} disabled={resolving === alert.id}
+                   className="shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium bg-accent/10 text-accent border border-accent/20 hover:bg-accent/20 transition-all disabled:opacity-50 cursor-pointer">
+-                  {resolving === alert.id ? '...' : 'Resolve'}
++                  {resolving === alert.id ? '...' : 'Selesaikan'}
+                 </button>
+               )}
+             </div>
+diff -u -r pranataru-fe/src/components/AssessResultCard.jsx pranataru-fe-new/src/components/AssessResultCard.jsx
+--- pranataru-fe/src/components/AssessResultCard.jsx	2026-06-29 23:39:31.643708242 +0800
++++ pranataru-fe-new/src/components/AssessResultCard.jsx	2026-07-01 12:55:21.128814552 +0800
+@@ -1,23 +1,21 @@
+ import { useState } from 'react';
++import { X, ChevronDown, Leaf, Wind, Thermometer, Droplets, Mountain, Waves } from 'lucide-react';
++import Tooltip from './Tooltip';
+ 
+ function getScoreColor(score) {
+   if (score >= 70) return '#EF4444';
+   if (score >= 40) return '#F59E0B';
+   return '#10B981';
+ }
++function getBgScoreColor(score) {
++  if (score >= 70) return '#fecdd3';
++  if (score >= 40) return '#bbf7d0';
++  return '#10B981';
++}
+ 
+ const STATUS_LABEL = { Rendah: 'Perlu Penghijauan', Sedang: 'Prioritas Sedang', Tinggi: 'Prioritas Tinggi' };
+ 
+-function ModifierRow({ label, value, plus }) {
+-  return (
+-    <div className="flex justify-between items-center text-xs py-1 border-b border-white/5 last:border-0">
+-      <span className="text-[#94A3B8]">{label}</span>
+-      <span className={plus ? 'text-[#F59E0B]' : 'text-[#CBD5E1]'}>{value}</span>
+-    </div>
+-  );
+-}
+-
+-export default function AssessResultCard({ data }) {
++export default function AssessResultCard({ data, onClose }) {
+   const [showModifiers, setShowModifiers] = useState(false);
+   if (!data) return null;
+ 
+@@ -26,7 +24,6 @@
+     pm25,
+     ndvi,
+     ndvi_adjusted,
+-    ndvi_raw,
+     green_priority_score,
+     status,
+     recommendations,
+@@ -42,152 +39,216 @@
+     water
+   } = data;
+   const color = getScoreColor(green_priority_score);
++  const bgColor = getBgScoreColor(green_priority_score);
+   const ndviValue = ndvi_adjusted ?? ndvi?.value;
++  const pct = Math.min(green_priority_score, 100);
+ 
+   return (
+-    <div className="absolute bottom-6 left-4 right-4 md:left-6 md:right-auto md:w-96 z-[1000] bg-[#0F172A]/95 backdrop-blur-lg border border-white/10 rounded-2xl shadow-2xl p-5 text-sm text-white max-h-[75vh] overflow-y-auto">
+-      {/* Header */}
+-      <div className="flex items-start justify-between mb-4">
+-        <div>
+-          <div className="text-lg font-bold flex items-center gap-2">
+-            <span className="text-[#94A3B8] font-mono">{location.lat.toFixed(4)}, {location.lon.toFixed(4)}</span>
+-          </div>
+-          <span className="inline-block mt-1 px-2 py-0.5 rounded-full text-xs font-medium"
+-            style={{ background: `${color}22`, color }}>
+-            {location.area_type.toUpperCase()} · {STATUS_LABEL[status] || status}
+-          </span>
+-        </div>
+-        <div className="text-right">
+-          <div className="text-3xl font-bold font-mono" style={{ color }}>{green_priority_score}</div>
+-          <div className="text-[10px] text-[#64748B]">GREEN PRIORITY</div>
+-        </div>
+-      </div>
++    <div className="
++      absolute z-[1001] bg-[#111827]
++      text-sm text-[#F1F5F9] rounded-xl overflow-y-auto custom-scrollbar
++
++      inset-x-3 bottom-3 max-h-[80vh]
++      md:inset-x-auto md:bottom-6 md:left-6 md:w-[380px] md:max-h-[82vh] md:rounded-2xl
++      
++      animate-[slideIn_0.3s_ease-out]
++    ">
+ 
+-      {/* Score bar */}
+-      <div className="w-full h-1.5 bg-[#1E293B] rounded-full mb-4 overflow-hidden">
+-        <div className="h-full rounded-full transition-all duration-500"
+-          style={{ width: `${Math.min(green_priority_score, 100)}%`, background: color }} />
+-      </div>
++      <div className="p-5 md:p-6">
+ 
+-      {/* Metrics */}
+-      <div className="grid grid-cols-3 gap-2 mb-4">
+-        <div className="bg-[#1E293B] rounded-lg p-2.5">
+-          <div className="text-[9px] text-[#64748B] uppercase tracking-wider">Polusi (Proxy)</div>
+-          <div className="text-sm font-bold font-mono text-white mt-0.5">{pm25?.value ?? '—'} <span className="text-[9px] text-[#94A3B8] font-sans font-normal">µg/m³</span></div>
+-        </div>
+-        <div className="bg-[#1E293B] rounded-lg p-2.5">
+-          <div className="text-[9px] text-[#64748B] uppercase tracking-wider">NO2 Satelit</div>
+-          <div className="text-sm font-bold font-mono text-white mt-0.5">{no2?.value ?? '—'} <span className="text-[9px] text-[#94A3B8] font-sans font-normal">µmol/m²</span></div>
+-        </div>
+-        <div className="bg-[#1E293B] rounded-lg p-2.5">
+-          <div className="text-[9px] text-[#64748B] uppercase tracking-wider">Suhu (LST)</div>
+-          <div className="text-sm font-bold font-mono text-white mt-0.5">{lst?.value ?? '—'} <span className="text-[9px] text-[#94A3B8] font-sans font-normal">°C</span></div>
+-        </div>
+-        <div className="bg-[#1E293B] rounded-lg p-2.5">
+-          <div className="text-[9px] text-[#64748B] uppercase tracking-wider">Kerindangan</div>
+-          <div className="text-sm font-bold font-mono text-white mt-0.5">{ndviValue ?? '—'} <span className="text-[9px] text-[#94A3B8] font-sans font-normal">NDVI</span></div>
+-        </div>
+-        <div className="bg-[#1E293B] rounded-lg p-2.5">
+-          <div className="text-[9px] text-[#64748B] uppercase tracking-wider">Elevasi</div>
+-          <div className="text-sm font-bold font-mono text-white mt-0.5">{slope?.elevation ?? '—'} <span className="text-[9px] text-[#94A3B8] font-sans font-normal">mdpl</span></div>
+-        </div>
+-        <div className="bg-[#1E293B] rounded-lg p-2.5">
+-          <div className="text-[9px] text-[#64748B] uppercase tracking-wider">Air Permukaan</div>
+-          <div className="text-sm font-bold font-mono text-white mt-0.5">{water?.occurrence ?? '—'} <span className="text-[9px] text-[#94A3B8] font-sans font-normal">%</span></div>
++        <div className="flex justify-end mb-2">
++          <button
++            onClick={onClose}
++            className="w-8 h-8 rounded-lg bg-[#1E293B] hover:bg-[#334155] flex items-center justify-center text-[#94A3B8] hover:text-white transition-colors cursor-pointer"
++          >
++            <X size={16} />
++          </button>
+         </div>
+-      </div>
+ 
+-      <div className="bg-[#052E25]/60 border border-[#10B981]/20 rounded-lg p-3 mb-3">
+-        <div className="text-[10px] text-[#6EE7B7] uppercase tracking-wider mb-1">Provenance</div>
+-        <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-[10px] text-[#A7F3D0]">
+-          <span>Model: {model_version || 'formula-fallback'}</span>
+-          <span>Cache: {cached ? 'yes' : 'no'}</span>
+-          <span>PM2.5: {pm25?.method || 'unknown'}</span>
+-          <span>NDVI: {ndvi?.method || 'unknown'}</span>
+-          <span>Base score: {base_rf_score ?? mb?.base_rf_score ?? '—'}</span>
+-          <span>Area: {location.area_type}</span>
++        <div className="rounded-2xl p-5 mb-5 text-center" style={{ background: `${color}12` }}>
++          <div className="text-5xl rounded-full w-fit p-3 text-center mx-auto font-black font-mono leading-none tracking-tighter mb-2" style={{ color: `${color}`, backgroundColor: `${bgColor}` }}>
++            {green_priority_score}
++          </div>
++          <div className="text-[11px] font-bold mb-3" style={{ color }}>
++            <Tooltip text="Green Priority Score" content="Skor darurat penghijauan berdasarkan kepadatan populasi, suhu, polusi, dan minimnya ruang hijau.">
++              Skor Prioritas Hijau
++            </Tooltip>
++          </div>
++          <div className="w-full h-1.5 bg-black/20 rounded-md overflow-hidden mb-3">
++            <div className="h-full rounded-md transition-all duration-700" style={{ width: `${pct}%`, background: color }} />
++          </div>
++          <div className="flex items-center justify-center gap-2 flex-wrap">
++            <span
++              className="px-3 py-1 rounded-lg text-[11px] font-bold capitalize"
++              style={{ background: `${color}20`, color }}
++            >
++              {location.area_type}
++            </span>
++            <span
++              className="px-3 py-1 rounded-lg text-[11px] font-bold"
++              style={{ background: `${color}20`, color }}
++            >
++              {STATUS_LABEL[status] || status}
++            </span>
++          </div>
++          <div className="text-[11px] text-[#94A3B8] font-mono mt-3">
++            {location.lat.toFixed(4)}, {location.lon.toFixed(4)}
++          </div>
+         </div>
+-      </div>
+ 
+-      {/* Reasoning */}
+-      <div className="bg-[#1E293B] rounded-lg p-3 mb-3 relative min-h-[60px]">
+-        <div className="text-[10px] text-[#64748B] uppercase tracking-wider mb-1">Analisis AI (LLaMA 9B)</div>
+-        {isAnalyzingLLM ? (
+-          <div className="flex items-center gap-2 mt-2">
+-            <div className="w-4 h-4 border-2 border-[#10B981] border-t-transparent rounded-full animate-spin"></div>
+-            <span className="text-xs text-[#10B981] animate-pulse">Sedang merangkai analisis...</span>
++        <div className="grid grid-cols-2 md:grid-cols-3 gap-2.5 mb-5">
++          <StatCell icon={Wind} label="Polusi" value={pm25?.value} unit="µg/m³"
++            tooltip={{ text: 'PM2.5', content: 'Partikel halus. Batas aman WHO: < 15 µg/m³.' }} />
++          <StatCell icon={Wind} label="NO₂" value={no2?.value} unit="µmol"
++            tooltip={{ text: 'NO₂', content: 'Nitrogen Dioksida hasil pembakaran (satelit).' }} />
++          <StatCell icon={Thermometer} label="Suhu" value={lst?.value} unit="°C"
++            tooltip={{ text: 'LST', content: 'Land Surface Temperature rata-rata siang hari.' }} />
++          <StatCell icon={Leaf} label="NDVI" value={ndviValue} unit=""
++            tooltip={{ text: 'NDVI', content: 'Indeks kerapatan vegetasi. 1.0 = sangat rindang.' }} />
++          <StatCell icon={Mountain} label="Elevasi" value={slope?.elevation} tooltip={{ text: 'Elevasi', content: 'Ketinggian lokasi terhadap permukaan laut.' }} unit="mdpl" />
++          <StatCell
++            icon={Waves}
++            label="Air"
++            value={water?.occurrence}
++            unit="%"
++            tooltip={{
++              text: "Kemunculan Air",
++              content:
++                "Menunjukkan persentase kemunculan badan air pada lokasi berdasarkan data satelit",
++            }}
++          />
++        </div>
++
++        <div className="bg-[#0B1121] rounded-xl p-4 mb-5">
++          <div className="text-[10px] font-bold text-[#10B981] uppercase tracking-[0.15em] mb-2.5">
++            <Tooltip text="AI Recommendation" content="Ringkasan cerdas yang dihasilkan AI dari faktor lingkungan lahan.">Analisis AI</Tooltip>
+           </div>
+-        ) : (
+-          <div className="text-xs text-[#CBD5E1] leading-relaxed whitespace-pre-wrap">{reasoning}</div>
+-        )}
+-      </div>
+-
+-      {/* Modifier Breakdown */}
+-      {mb && (
+-        <div className="mb-4">
+-          <button
+-            onClick={() => setShowModifiers(!showModifiers)}
+-            className="w-full flex justify-between items-center text-[10px] text-[#64748B] uppercase tracking-wider pb-1.5 hover:text-white transition cursor-pointer"
+-          >
+-            <span>Faktor Penentu Skor</span>
+-            <svg className={`w-3 h-3 transition-transform ${showModifiers ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+-            </svg>
+-          </button>
+-          {showModifiers && (
+-            <div className="bg-[#1E293B] rounded-lg p-2.5 text-xs">
+-              <ModifierRow label="Base Score" value={mb.base_rf_score ?? base_rf_score ?? '—'} />
+-              <ModifierRow label="× Area Multiplier" value={`${mb.area_multiplier ?? 1}x (${location.area_type})`} />
+-              <ModifierRow label="= Setelah Area" value={mb.after_area} />
+-              <ModifierRow label="× Elevasi" value={`${mb.elevation_factor ?? 1}x`} />
+-              <ModifierRow label="+ Populasi Bonus" value={`+${mb.population_bonus ?? 0}`} plus />
+-              <ModifierRow label="+ Industri Penalty" value={`+${mb.industry_penalty ?? 0}`} plus />
+-              <ModifierRow label="× Confidence" value={`${((mb.distance_confidence ?? 1) * 100).toFixed(0)}% (${mb.closest_station_km ?? '?'} km)`} />
+-              <div className="flex justify-between items-center text-xs pt-1.5 mt-1 border-t border-white/10 font-semibold" style={{ color }}>
+-                <span>Final Score</span>
+-                <span>{green_priority_score}</span>
+-              </div>
++          {isAnalyzingLLM ? (
++            <div className="flex items-center gap-2 py-2">
++              <div className="w-4 h-4 border-2 border-[#10B981] border-t-transparent rounded-full animate-spin" />
++              <span className="text-xs text-[#10B981] animate-pulse">Memuat laporan...</span>
+             </div>
++          ) : (
++            <div className="text-[12px] text-[#CBD5E1] leading-relaxed whitespace-pre-wrap">{reasoning}</div>
+           )}
+         </div>
+-      )}
+ 
+-      {/* Nearest stations */}
+-      {location.nearest_stations?.length > 0 && (
+-        <div className="mb-4">
+-          <div className="text-[10px] text-[#64748B] uppercase tracking-wider mb-1.5">Stasiun Terdekat</div>
+-          {location.nearest_stations.slice(0, 4).map((s, i) => (
+-            <div key={i} className="flex justify-between text-xs text-[#94A3B8] py-1 border-b border-white/5 last:border-0">
+-              <span>{s.kota || '—'}</span>
+-              <span>{s.distance_km ?? '?'} km</span>
+-            </div>
+-          ))}
++        <div className="bg-[#0B1121] rounded-xl p-4 mb-5">
++          <div className="text-[10px] font-bold text-[#64748B] uppercase tracking-[0.15em] mb-2">Sumber Data</div>
++          <div className="grid grid-cols-2 gap-y-1.5 gap-x-4 text-[11px] text-[#94A3B8]">
++            <span>Model: <span className="text-[#CBD5E1]">{model_version || 'fallback'}</span></span>
++            <span>Cache: <span className="text-[#CBD5E1]">{cached ? 'Ya' : 'Tidak'}</span></span>
++            <span>PM2.5: <span className="text-[#CBD5E1]">{pm25?.method || 'N/A'}</span></span>
++            <span>NDVI: <span className="text-[#CBD5E1]">{ndvi?.method || 'N/A'}</span></span>
++          </div>
+         </div>
+-      )}
+ 
+-      {/* Recommendations */}
+-      {recommendations?.length > 0 && (
+-        <div>
+-          <div className="text-[10px] text-[#64748B] uppercase tracking-wider mb-1.5">
+-            Rekomendasi Tanaman ({data.co2_estimation?.total_per_year ?? '—'} kg CO₂/thn)
+-          </div>
+-          {recommendations.map((r, i) => (
+-            <div key={i} className="bg-[#1E293B] rounded-lg p-2.5 mb-1.5 last:mb-0">
+-              <div className="flex justify-between items-center">
+-                <span className="font-semibold text-sm text-white">{r.nama}</span>
+-                <span className="text-[10px] text-[#10B981]">{r.co2KgPerTahun} kg/thn</span>
+-              </div>
+-              <div className="text-[10px] text-[#94A3B8] italic">{r.namaLatin}</div>
+-              <div className="text-[10px] text-[#64748B] mt-0.5">{r.alasan}</div>
+-              <div className="mt-1.5 flex flex-wrap gap-1.5 text-[9px]">
+-                {r.category && <span className="px-1.5 py-0.5 rounded bg-[#0F172A] text-[#CBD5E1] capitalize">{r.category}</span>}
+-                {r.source && <span className="px-1.5 py-0.5 rounded bg-[#10B981]/10 text-[#6EE7B7]">Katalog Bali</span>}
+-                {r.suitability_score && <span className="px-1.5 py-0.5 rounded bg-[#F59E0B]/10 text-[#FCD34D]">{r.suitability_score}% suitability</span>}
++        {mb && (
++          <div className="mb-5">
++            <button
++              onClick={() => setShowModifiers(!showModifiers)}
++              className="w-full flex justify-between items-center bg-[#1E293B] hover:bg-[#334155] rounded-xl px-4 py-3 text-[11px] font-bold text-[#CBD5E1] uppercase tracking-[0.12em] transition-colors cursor-pointer"
++            >
++              Faktor Penentu Skor
++              <ChevronDown size={16} className={`text-[#64748B] transition-transform duration-200 ${showModifiers ? 'rotate-180' : ''}`} />
++            </button>
++            {showModifiers && (
++              <div className="bg-[#0B1121] rounded-b-xl -mt-1 p-4 pt-4 space-y-1">
++                <ModRow label="Skor Dasar" value={mb.base_rf_score ?? base_rf_score ?? '—'} />
++                <ModRow label={`Pengali Area (${location.area_type})`} value={`×${mb.area_multiplier ?? 1}`} />
++                <ModRow label="Setelah Area" value={mb.after_area} />
++                <ModRow label="Faktor Elevasi" value={`×${mb.elevation_factor ?? 1}`} />
++                <ModRow label="Bonus Populasi" value={`+${mb.population_bonus ?? 0}`} highlight />
++                <ModRow label="Penalti Industri" value={`+${mb.industry_penalty ?? 0}`} highlight />
++                <ModRow label="Tingkat Kepercayaan" value={`${((mb.distance_confidence ?? 1) * 100).toFixed(0)}%`} />
++                <div className="h-px bg-[#1E293B] !my-2" />
++                <div className="flex justify-between items-center text-sm font-black pt-1" style={{ color }}>
++                  <span>SKOR AKHIR</span>
++                  <span>{green_priority_score}</span>
++                </div>
+               </div>
++            )}
++          </div>
++        )}
++
++        {/* Nearest Stations */}
++        {location.nearest_stations?.length > 0 && (
++          <div className="mb-5">
++            <div className="text-[10px] font-bold text-[#64748B] uppercase tracking-[0.15em] mb-2.5">Stasiun Pemantau</div>
++            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
++              {location.nearest_stations.slice(0, 4).map((s, i) => (
++                <div key={i} className="bg-[#1E293B] rounded-lg px-3 py-2.5 flex justify-between items-center">
++                  <span className="text-[12px] font-bold text-[#E2E8F0] truncate mr-2">{s.kota || '—'}</span>
++                  <span className="text-[10px] font-mono text-[#64748B] whitespace-nowrap">{s.distance_km ?? '?'} km</span>
++                </div>
++              ))}
+             </div>
+-          ))}
+-        </div>
+-      )}
++          </div>
++        )}
++
++        {/* Plant Recommendations */}
++        {recommendations?.length > 0 && (
++          <div className="pb-2">
++            <div className="flex items-center justify-between mb-2.5">
++              <div className="text-[10px] font-bold text-[#64748B] uppercase tracking-[0.15em]">Rekomendasi Tanaman</div>
++              <div className="text-[10px] font-bold text-[#10B981]">{data.co2_estimation?.total_per_year ?? '—'} kg CO₂/thn</div>
++            </div>
++            <div className="space-y-2.5">
++              {recommendations.map((r, i) => (
++                <div key={i} className="bg-[#0B1121] rounded-xl p-4">
++                  <div className="flex justify-between items-start gap-3 mb-2">
++                    <div className="min-w-0">
++                      <div className="font-bold text-[13px] text-[#E2E8F0] leading-snug">{r.nama}</div>
++                      <div className="text-[10px] text-[#64748B] italic mt-0.5">{r.namaLatin}</div>
++                    </div>
++                    <div className="bg-[#10B981]/15 text-[#10B981] px-2.5 py-1 rounded-lg text-[10px] font-black font-mono shrink-0">
++                      {r.co2KgPerTahun} kg
++                    </div>
++                  </div>
++                  <div className="text-[11px] text-[#94A3B8] leading-relaxed mb-2.5">{r.alasan}</div>
++                  <div className="flex flex-wrap gap-1.5">
++                    {r.category && (
++                      <span className="px-2 py-0.5 rounded-md bg-[#1E293B] text-[#94A3B8] text-[9px] font-bold uppercase tracking-widest">{r.category}</span>
++                    )}
++                    {r.suitability_score && (
++                      <span className="px-2 py-0.5 rounded-md bg-[#F59E0B]/10 text-[#F59E0B] text-[9px] font-bold uppercase tracking-widest">{r.suitability_score}% cocok</span>
++                    )}
++                  </div>
++                </div>
++              ))}
++            </div>
++          </div>
++        )}
++      </div>
++    </div>
++  );
++}
++
++/* ── Sub-components ────────────────────────── */
++
++function StatCell({ icon: Icon, label, value, unit, tooltip }) {
++  const content = (
++    <div className="bg-[#1E293B] rounded-xl p-3">
++      <div className="flex items-center gap-1.5 mb-1.5">
++        <Icon size={12} className="text-[#64748B]" />
++        <span className="text-[10px] font-bold text-[#64748B] uppercase tracking-wider">
++          {tooltip ? <Tooltip text={tooltip.text} content={tooltip.content}>{label}</Tooltip> : label}
++        </span>
++      </div>
++      <div className="text-[15px] font-black font-mono text-[#E2E8F0] leading-none">
++        {value ?? '—'}
++        {unit && <span className="text-[10px] text-[#64748B] font-sans font-medium ml-1">{unit}</span>}
++      </div>
+     </div>
+   );
++  return content;
+ }
++
++function ModRow({ label, value, highlight }) {
++  return (
++    <div className="flex justify-between items-center text-[11px] py-1.5">
++      <span className="text-[#64748B]">{label}</span>
++      <span className={`font-bold ${highlight ? 'text-[#F59E0B]' : 'text-[#CBD5E1]'}`}>{value}</span>
++    </div>
++  );
++}
+\ No newline at end of file
+diff -u -r pranataru-fe/src/components/CompassPanel.jsx pranataru-fe-new/src/components/CompassPanel.jsx
+--- pranataru-fe/src/components/CompassPanel.jsx	2026-06-26 22:56:48.000000000 +0800
++++ pranataru-fe-new/src/components/CompassPanel.jsx	2026-07-01 12:55:21.129058604 +0800
+@@ -1,5 +1,5 @@
+ import { useState, useEffect } from 'react';
+-import { ArrowLeft, Crosshair, Navigation, MapPin, Gauge } from 'lucide-react';
++import { ArrowLeft, Crosshair, Navigation, MapPin, Gauge, PartyPopper } from 'lucide-react';
+ import { getCompassTarget } from '../api';
+ 
+ export default function CompassPanel({ locations, onBack }) {
+@@ -67,10 +67,10 @@
+           </div>
+         ) : !target ? (
+           <div className="text-center">
+-            <div className="w-20 h-20 rounded-full bg-accent/10 flex items-center justify-center mx-auto mb-4">
+-              <span className="text-3xl">🎉</span>
++            <div className="w-20 h-20 rounded-full bg-[#111827] flex items-center justify-center mx-auto mb-4 text-accent">
++              <PartyPopper size={40} />
+             </div>
+-            <h2 className="text-lg font-semibold text-accent mb-2">Tidak ada zona urgent</h2>
++            <h2 className="text-lg font-semibold mb-2">Tidak ada zona urgent</h2>
+             <p className="text-sm text-dark-400">Semua lokasi dalam kondisi baik</p>
+           </div>
+         ) : (
+Only in pranataru-fe-new/src/components: ContextualHelp.jsx
+diff -u -r pranataru-fe/src/components/DetailPanel.jsx pranataru-fe-new/src/components/DetailPanel.jsx
+--- pranataru-fe/src/components/DetailPanel.jsx	2026-06-29 12:43:44.891041348 +0800
++++ pranataru-fe-new/src/components/DetailPanel.jsx	2026-07-01 12:55:21.129392701 +0800
+@@ -2,6 +2,7 @@
+ import { X, Leaf, Wind, TrendingUp, RotateCcw, Upload, ShieldAlert, CheckCircle2, Database } from 'lucide-react';
+ import NdviChart from './NdviChart';
+ import AiEvidencePanel from './AiEvidencePanel';
++import Tooltip from './Tooltip';
+ import { getNdviHistory, getRecommendation, getCo2, classifyLocation, overrideAreaType, invalidateReading, uploadPhoto, getExternalContext } from '../api';
+ 
+ function getScoreColor(s) { return s >= 70 ? 'text-danger' : s >= 40 ? 'text-warning' : 'text-accent'; }
+@@ -88,7 +89,9 @@
+       <div className={`flex items-center justify-center p-6 rounded-xl border ${getScoreBg(score.green_priority_score)}`}>
+         <div className="text-center">
+           <div className={`text-5xl font-bold font-mono ${cls}`}>{score.green_priority_score?.toFixed(0) || '—'}</div>
+-          <div className="text-xs text-dark-400 mt-1">Green Priority Score</div>
++          <div className="text-xs text-dark-400 mt-1">
++            <Tooltip text="Green Priority Score" content="Skor (0-100) yang mengindikasikan tingkat urgensi kebutuhan penghijauan di area ini. Semakin tinggi, semakin mendesak.">Skor Prioritas Hijau</Tooltip>
++          </div>
+           <div className="mt-2 text-xs text-dark-300 max-w-xs leading-relaxed">{score.reasoning}</div>
+           <div className="mt-3 text-[10px] text-dark-400 max-w-xs leading-relaxed">
+             Decision support: skor membantu prioritas awal, bukan keputusan final lapangan.
+@@ -98,11 +101,15 @@
+ 
+       <div className="grid grid-cols-2 gap-3">
+         <div className="p-3 rounded-lg bg-dark-800/50 border border-dark-700">
+-          <div className="flex items-center gap-2 text-xs text-dark-400 mb-1"><Wind size={14} /> PM2.5</div>
++          <div className="flex items-center gap-2 text-xs text-dark-400 mb-1">
++            <Wind size={14} /> <Tooltip text="PM2.5 (Particulate Matter)" content="Partikel udara yang sangat kecil. Batas aman WHO adalah < 15 µg/m³.">PM2.5</Tooltip>
++          </div>
+           <div className="text-lg font-semibold font-mono text-dark-100">{score.pm25_avg?.toFixed(1) || '—'} <span className="text-xs text-dark-400">µg/m³</span></div>
+         </div>
+         <div className="p-3 rounded-lg bg-dark-800/50 border border-dark-700">
+-          <div className="flex items-center gap-2 text-xs text-dark-400 mb-1"><Leaf size={14} /> NDVI</div>
++          <div className="flex items-center gap-2 text-xs text-dark-400 mb-1">
++            <Leaf size={14} /> <Tooltip text="NDVI (Kerapatan Vegetasi)" content="Rentang -1 sampai +1. Angka mendekati +1 berarti vegetasi sangat lebat.">NDVI</Tooltip>
++          </div>
+           <div className="text-lg font-semibold font-mono text-dark-100">{score.ndvi_value?.toFixed(2) || '—'}</div>
+         </div>
+       </div>
+@@ -115,13 +122,13 @@
+         className="w-full py-2 rounded-lg bg-dark-800/50 border border-dark-700 text-dark-200 text-xs hover:bg-dark-700 transition disabled:opacity-50 cursor-pointer flex items-center justify-center gap-2"
+       >
+         <Database size={14} />
+-        {refreshingSources ? 'Refreshing data sources...' : 'Refresh data sources'}
++        {refreshingSources ? 'Memperbarui data...' : 'Perbarui sumber data'}
+       </button>
+ 
+       <div className="p-3 rounded-lg bg-dark-800/50 border border-dark-700 space-y-3">
+         <div className="flex items-center justify-between gap-3">
+           <div>
+-            <div className="text-xs text-dark-400">Human-in-the-loop</div>
++            <div className="text-xs text-dark-400">Intervensi Manual</div>
+             <div className="text-sm text-dark-100">Override tipe area</div>
+           </div>
+           <select
+@@ -154,7 +161,7 @@
+       )}
+ 
+       <div>
+-        <div className="flex items-center gap-2 text-xs text-dark-400 mb-3"><TrendingUp size={14} /> NDVI History</div>
++        <div className="flex items-center gap-2 text-xs text-dark-400 mb-3"><TrendingUp size={14} /> Riwayat NDVI</div>
+         <NdviChart data={ndviData} />
+       </div>
+ 
+diff -u -r pranataru-fe/src/components/LocationList.jsx pranataru-fe-new/src/components/LocationList.jsx
+--- pranataru-fe/src/components/LocationList.jsx	2026-06-29 19:15:57.105763506 +0800
++++ pranataru-fe-new/src/components/LocationList.jsx	2026-07-01 12:55:21.129554517 +0800
+@@ -1,66 +1,92 @@
+ import { MapPin, ArrowRight } from 'lucide-react';
++import { PiCity } from "react-icons/pi";
+ 
+ function getScoreColor(score) {
+-  if (score >= 70) return 'text-danger';
+-  if (score >= 40) return 'text-warning';
+-  return 'text-accent';
++  if (score >= 70) return '#EF4444';
++  if (score >= 40) return '#F59E0B';
++  return '#10B981';
+ }
+ 
+ function getScoreBg(score) {
+-  if (score >= 70) return 'bg-danger/10';
+-  if (score >= 40) return 'bg-warning/10';
+-  return 'bg-accent/10';
++  if (score >= 70) return 'rgba(239, 68, 68, 0.15)';
++  if (score >= 40) return 'rgba(245, 158, 11, 0.15)';
++  return 'rgba(16, 185, 129, 0.15)';
+ }
+ 
+ export default function LocationList({ locations, selectedId, onSelect }) {
+   if (!locations.length) {
+     return (
+-      <div className="flex items-center justify-center h-full text-dark-400">
+-        <p>Belum ada data lokasi</p>
++      <div className="flex flex-col items-center justify-center h-full text-center p-6 bg-[#0B1121]">
++        <div className="w-20 h-20 rounded-full bg-[#111827] flex items-center justify-center mx-auto mb-4 text-[#10B981]">
++          <PiCity size={40} />
++        </div>
++        <h2 className="text-lg font-bold text-[#E2E8F0] mb-2">Belum ada data lokasi</h2>
++        <p className="text-xs text-[#64748B]">Tidak ada lokasi pemantauan yang dapat ditampilkan saat ini.</p>
+       </div>
+     );
+   }
+ 
+   return (
+-    <div className="p-6 overflow-y-auto h-full">
+-      <h2 className="text-sm font-semibold text-dark-300 uppercase tracking-wider mb-4">Semua Lokasi</h2>
+-      <div className="space-y-2">
+-        {locations.map(loc => (
+-          <button key={loc.id}
+-            onClick={() => onSelect(loc.id)}
+-            className={`w-full flex items-center gap-4 p-4 rounded-xl border transition-all duration-200 cursor-pointer text-left ${
+-              selectedId === loc.id
+-                ? 'bg-primary/10 border-primary/40'
+-                : 'bg-dark-800/50 border-dark-700 hover:border-dark-500 hover:bg-dark-800'
+-            }`}>
+-            <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${getScoreBg(loc.green_priority_score)}`}>
+-              <MapPin size={18} className={getScoreColor(loc.green_priority_score)} />
+-            </div>
+-
+-            <div className="flex-1 min-w-0">
+-              <div className="flex items-center gap-2">
+-                <span className="text-sm font-medium text-dark-100 capitalize">
+-                  {loc.kota ? `${loc.kota} (${loc.area_type})` : (loc.area_type || 'Unknown')}
+-                </span>
+-                <span className={`text-[10px] px-1.5 py-0.5 rounded font-mono ${getScoreBg(loc.green_priority_score)} ${getScoreColor(loc.green_priority_score)}`}>
+-                  {loc.status || '—'}
+-                </span>
+-              </div>
+-              <div className="text-xs text-dark-400 font-mono mt-0.5">
+-                {loc.provinsi ? `${loc.provinsi} • ` : ''}{loc.lat?.toFixed(4)}, {loc.lon?.toFixed(4)}
+-              </div>
+-            </div>
+-
+-            <div className="text-right">
+-              <div className={`text-lg font-bold font-mono ${getScoreColor(loc.green_priority_score)}`}>
+-                {loc.green_priority_score?.toFixed(0) || '—'}
+-              </div>
+-              <div className="text-[10px] text-dark-400">Skor</div>
+-            </div>
+-
+-            <ArrowRight size={16} className="text-dark-500" />
+-          </button>
+-        ))}
++    <div className="h-full bg-[#0B1121] flex flex-col">
++      <div className="p-5 border-b border-[#1E293B] shrink-0">
++        <h2 className="text-[11px] font-bold text-[#64748B] uppercase tracking-widest">Semua Lokasi</h2>
++      </div>
++      
++      <div className="flex-1 overflow-y-auto p-4 custom-scrollbar pb-28 md:pb-6">
++        <div className="space-y-3">
++          {locations.map(loc => {
++            const scoreColor = getScoreColor(loc.green_priority_score);
++            const scoreBg = getScoreBg(loc.green_priority_score);
++            
++            return (
++              <button 
++                key={loc.id}
++                onClick={() => onSelect(loc.id)}
++                className={`w-full flex items-center gap-4 p-4 rounded-2xl transition-all cursor-pointer text-left group
++                  ${selectedId === loc.id
++                    ? 'bg-[#1E293B] border-l-4 border-l-[#10B981]'
++                    : 'bg-[#111827] border-l-4 border-l-transparent hover:bg-[#1E293B]'
++                  }`}
++              >
++                <div 
++                  className="w-12 h-12 rounded-xl flex items-center justify-center shrink-0 transition-colors"
++                  style={{ backgroundColor: scoreBg, color: scoreColor }}
++                >
++                  <MapPin size={20} />
++                </div>
++
++                <div className="flex-1 min-w-0 py-1">
++                  <div className="flex items-center gap-2 mb-1">
++                    <span className="text-sm font-bold text-[#E2E8F0] capitalize truncate">
++                      {loc.kota ? `${loc.kota} (${loc.area_type})` : (loc.area_type || 'Unknown')}
++                    </span>
++                    <span 
++                      className="text-[9px] px-2 py-0.5 rounded uppercase tracking-widest font-bold whitespace-nowrap"
++                      style={{ backgroundColor: scoreBg, color: scoreColor }}
++                    >
++                      {loc.status || '—'}
++                    </span>
++                  </div>
++                  <div className="text-[11px] text-[#64748B] font-mono truncate">
++                    {loc.provinsi ? `${loc.provinsi} • ` : ''}{loc.lat?.toFixed(4)}, {loc.lon?.toFixed(4)}
++                  </div>
++                </div>
++
++                <div className="text-right shrink-0">
++                  <div 
++                    className="text-xl font-black font-mono leading-none mb-1"
++                    style={{ color: scoreColor }}
++                  >
++                    {loc.green_priority_score?.toFixed(0) || '—'}
++                  </div>
++                  <div className="text-[9px] font-bold text-[#64748B] uppercase tracking-widest">Skor</div>
++                </div>
++
++                <ArrowRight size={18} className="text-[#64748B] group-hover:text-[#E2E8F0] transition-colors hidden sm:block ml-2 shrink-0" />
++              </button>
++            );
++          })}
++        </div>
+       </div>
+     </div>
+   );
+diff -u -r pranataru-fe/src/components/MapControls.jsx pranataru-fe-new/src/components/MapControls.jsx
+--- pranataru-fe/src/components/MapControls.jsx	2026-06-29 15:15:37.099024104 +0800
++++ pranataru-fe-new/src/components/MapControls.jsx	2026-07-01 12:55:21.129751974 +0800
+@@ -1,18 +1,16 @@
+ import { useEffect, useState } from 'react';
+-import { Map, Satellite, Layers, Thermometer, Wind, TreePine, Mountain, Lightbulb, Droplets, Menu, X, Check, Flame } from 'lucide-react';
++import { Map, Satellite, Layers, Thermometer, Wind, TreePine, Mountain, Lightbulb, Droplets, Settings, X, Check, Flame, ChevronDown } from 'lucide-react';
+ import { getAiStatus } from '../api';
++import Tooltip from './Tooltip';
+ 
+-/**
+- * MapControls — unified layer toggle panel (collapsible sidebar menu).
+- * Allows only one data layer to be active at a time.
+- */
+ export default function MapControls({
+   basemap, setBasemap,
+-  activeLayer, setActiveLayer
++  activeLayer, setActiveLayer,
++  isMenuOpen, setIsMenuOpen,
++  hideOnMobile
+ }) {
+-  const [isMenuOpen, setIsMenuOpen] = useState(true);
+   const [geeSource, setGeeSource] = useState('cached_demo_fallback');
+-  const satelliteSourceLabel = geeSource === 'live_gee' ? 'GEE live' : 'cached fallback';
++  const satelliteSourceLabel = geeSource === 'live_gee' ? 'GEE live' : 'cache lokal';
+ 
+   useEffect(() => {
+     let mounted = true;
+@@ -27,7 +25,7 @@
+   }, []);
+ 
+   const layerSources = {
+-    priority_heatmap: 'Green Priority Score · local',
++    priority_heatmap: 'Skor Prioritas Hijau · lokal',
+     ndvi: `MODIS NDVI · ${satelliteSourceLabel}`,
+     lst: `MODIS LST · ${satelliteSourceLabel}`,
+     no2: `Sentinel-5P NO₂ · ${satelliteSourceLabel}`,
+@@ -40,7 +38,7 @@
+ 
+   const toggleLayer = (layerId) => {
+     if (activeLayer === layerId) {
+-      setActiveLayer(null); // Turn off if clicked again
++      setActiveLayer(null);
+     } else {
+       setActiveLayer(layerId);
+     }
+@@ -50,59 +48,88 @@
+     return (
+       <button 
+         onClick={() => setIsMenuOpen(true)}
+-        className="absolute top-4 right-4 z-[1000] bg-[#1E293B]/90 text-white p-2.5 rounded-xl shadow-lg border border-white/10 hover:bg-[#334155] transition cursor-pointer"
+-        title="Buka Menu Peta"
++        className={`absolute top-4 right-4 z-[1000] group cursor-pointer bg-dark-800/80 backdrop-blur-sm
++          text-white p-3 rounded-2xl
++          hover:from-[#10B981]/30 hover:to-[#1E293B]/90
++          transition-all duration-300 ease-out
++          hover:scale-105 active:scale-95
++          ${hideOnMobile ? 'hidden md:flex' : 'flex'}
++          items-center justify-center`}
++        title="Buka Pengaturan Peta"
+       >
+-        <Menu size={20} />
++        <Settings size={20} className="group-hover:rotate-90 transition-transform duration-500" />
+       </button>
+     );
+   }
+ 
+   return (
+-    <div className="absolute top-4 right-4 z-[1000] w-64 bg-[#1E293B]/95 backdrop-blur-md border border-white/10 rounded-xl shadow-2xl overflow-hidden flex flex-col max-h-[calc(100vh-2rem)]">
+-       {/* Header */}
+-       <div className="flex items-center justify-between px-4 py-3 border-b border-white/10 bg-black/20">
+-         <h3 className="text-white font-semibold text-sm">Pengaturan Peta</h3>
+-         <button onClick={() => setIsMenuOpen(false)} className="text-gray-400 hover:text-white transition cursor-pointer">
++    <div 
++      className="absolute top-3 right-4 z-[1000] w-[calc(100vw-2rem)] md:w-80
++        bg-gradient-to-b from-[#0F172A]/95 to-[#111827]/98 backdrop-blur-2xl
++        rounded-2xl overflow-hidden flex flex-col
++        max-h-[calc(96vh-8rem)] md:max-h-[calc(100vh-2rem)]
++        animate-[slideIn_0.3s_ease-out]"
++    >
++       <div className="flex items-center justify-between px-5 py-4">
++         <div className="flex items-center gap-2.5">
++           <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-[#10B981] to-[#059669] flex items-center justify-center">
++             <Settings size={16} className="text-white" />
++           </div>
++           <div>
++             <h3 className="text-white font-semibold text-sm leading-tight">Pengaturan Peta</h3>
++             <p className="text-[10px] text-[#64748B] leading-tight">Atur layer & tampilan</p>
++           </div>
++         </div>
++         <button 
++           onClick={() => setIsMenuOpen(false)} 
++           className="w-8 h-8 rounded-xl bg-white/5 flex items-center justify-center
++             text-[#64748B] hover:text-white hover:bg-white/10
++             transition-all duration-200 cursor-pointer
++             hover:rotate-90 active:scale-90"
++         >
+            <X size={16} />
+          </button>
+        </div>
+        
+-       <div className="overflow-y-auto p-4 flex flex-col gap-6 custom-scrollbar">
+-         
+-         {/* Basemap */}
++       <div className="overflow-y-auto px-4 pb-4 flex flex-col gap-5">
+          <div>
+-           <div className="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2">Basemap</div>
+-           <div className="grid grid-cols-3 gap-1.5">
+-             <BasemapBtn active={basemap === 'dark'} onClick={() => setBasemap('dark')} icon={Map} label="Dark" />
+-             <BasemapBtn active={basemap === 'satellite'} onClick={() => setBasemap('satellite')} icon={Satellite} label="Sat" />
+-             <BasemapBtn active={basemap === 'streets'} onClick={() => setBasemap('streets')} icon={Layers} label="Street" />
++           <SectionLabel>Jenis Peta</SectionLabel>
++           <div className="grid grid-cols-3 gap-2">
++             <BasemapBtn active={basemap === 'dark'} onClick={() => setBasemap('dark')} icon={Map} label="Gelap" />
++             <BasemapBtn active={basemap === 'satellite'} onClick={() => setBasemap('satellite')} icon={Satellite} label="Satelit" />
++             <BasemapBtn active={basemap === 'streets'} onClick={() => setBasemap('streets')} icon={Layers} label="Jalan" />
+            </div>
+          </div>
+ 
+-         {/* Layers */}
+          <div>
+-           <div className="text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-2 flex justify-between items-center">
+-             <span>Data Layers</span>
++           <div className="flex justify-between items-center mb-3">
++             <SectionLabel className="mb-0">Layer Data</SectionLabel>
+              {activeLayer && (
+-               <button onClick={() => setActiveLayer(null)} className="text-red-400 hover:text-red-300 text-[10px] cursor-pointer font-medium">Bersihkan</button>
++               <button 
++                 onClick={() => setActiveLayer(null)} 
++                 className="text-[10px] text-red-400/80 hover:text-red-300 cursor-pointer
++                   px-2 py-0.5 rounded-full bg-red-500/10 hover:bg-red-500/15
++                   transition-all duration-200 font-medium"
++               >
++                 Reset
++               </button>
+              )}
+            </div>
+-           <div className="flex flex-col gap-2">
+-             <LayerGroup title="Priority (Skor Hijau)">
+-                <LayerItem id="priority_heatmap" active={activeLayer === 'priority_heatmap'} onClick={() => toggleLayer('priority_heatmap')} icon={Flame} label="Green Priority Heatmap" source={layerSources.priority_heatmap} />
++           <div className="flex flex-col gap-3">
++             <LayerGroup title="Prioritas">
++                <LayerItem id="priority_heatmap" active={activeLayer === 'priority_heatmap'} onClick={() => toggleLayer('priority_heatmap')} icon={Flame} label={<Tooltip text="Green Priority Score / Heatmap" content="Menunjukkan area yang paling membutuhkan penghijauan berdasarkan analisis cuaca, vegetasi, dan kepadatan polusi. Merah = Darurat.">Heatmap Prioritas Hijau</Tooltip>} source={layerSources.priority_heatmap} />
+              </LayerGroup>
+ 
+-             <LayerGroup title="Environment (Lingkungan)">
+-                <LayerItem id="ndvi" active={activeLayer === 'ndvi'} onClick={() => toggleLayer('ndvi')} icon={Layers} label="Vegetation (NDVI)" source={layerSources.ndvi} />
+-                <LayerItem id="lst" active={activeLayer === 'lst'} onClick={() => toggleLayer('lst')} icon={Thermometer} label="Surface Temp (LST)" source={layerSources.lst} />
+-                <LayerItem id="no2" active={activeLayer === 'no2'} onClick={() => toggleLayer('no2')} icon={Wind} label="Air Pollution (NO₂)" source={layerSources.no2} />
++             <LayerGroup title="Lingkungan">
++                <LayerItem id="ndvi" active={activeLayer === 'ndvi'} onClick={() => toggleLayer('ndvi')} icon={TreePine} label={<Tooltip text="NDVI (Normalized Difference Vegetation Index)" content="Indeks untuk mengukur tingkat kehijauan atau kerapatan vegetasi di suatu area.">Vegetasi (NDVI)</Tooltip>} source={layerSources.ndvi} />
++                <LayerItem id="lst" active={activeLayer === 'lst'} onClick={() => toggleLayer('lst')} icon={Thermometer} label={<Tooltip text="LST (Land Surface Temperature)" content="Suhu permukaan daratan yang diukur langsung dari satelit. Membantu mendeteksi Heatwave (gelombang panas).">Suhu Permukaan (LST)</Tooltip>} source={layerSources.lst} />
++                <LayerItem id="no2" active={activeLayer === 'no2'} onClick={() => toggleLayer('no2')} icon={Wind} label={<Tooltip text="Polusi NO₂ & PM2.5" content="Mengukur konsentrasi gas polutan yang berbahaya bagi pernapasan.">Polusi Udara (NO₂)</Tooltip>} source={layerSources.no2} />
+              </LayerGroup>
+ 
+-             <LayerGroup title="Spatial Suitability (Geospasial)">
+-                <LayerItem id="slope" active={activeLayer === 'slope'} onClick={() => toggleLayer('slope')} icon={Mountain} label="Slope Risk" source={layerSources.slope} />
+-                <LayerItem id="nightlights" active={activeLayer === 'nightlights'} onClick={() => toggleLayer('nightlights')} icon={Lightbulb} label="Night Lights (Terkini)" source={layerSources.nightlights} />
+-                <LayerItem id="water" active={activeLayer === 'water'} onClick={() => toggleLayer('water')} icon={Droplets} label="Surface Water" source={layerSources.water} />
++             <LayerGroup title="Geospasial">
++                <LayerItem id="slope" active={activeLayer === 'slope'} onClick={() => toggleLayer('slope')} icon={Mountain} label="Risiko Kemiringan" source={layerSources.slope} />
++                <LayerItem id="nightlights" active={activeLayer === 'nightlights'} onClick={() => toggleLayer('nightlights')} icon={Lightbulb} label="Cahaya Malam" source={layerSources.nightlights} />
++                <LayerItem id="water" active={activeLayer === 'water'} onClick={() => toggleLayer('water')} icon={Droplets} label="Air Permukaan" source={layerSources.water} />
+              </LayerGroup>
+            </div>
+          </div>
+@@ -112,26 +139,51 @@
+   );
+ }
+ 
+-// ─── Subcomponents for styling ────────────────────────────────────
++
++const SectionLabel = ({ children, className = '' }) => (
++  <div className={`text-[10px] font-bold text-[#64748B] uppercase tracking-[0.15em] mb-2.5 ${className}`}>
++    {children}
++  </div>
++);
+ 
+ const BasemapBtn = ({ active, onClick, icon: Icon, label }) => (
+   <button onClick={onClick}
+-    className={`flex flex-col items-center justify-center gap-1.5 p-2 rounded-xl text-[10px] font-medium transition cursor-pointer ${
+-      active 
+-        ? 'bg-[#10B981]/20 text-[#10B981] border border-[#10B981]/50 shadow-[0_0_10px_rgba(16,185,129,0.15)]' 
+-        : 'bg-[#0F172A]/50 text-gray-400 border border-white/5 hover:bg-[#334155] hover:text-gray-200'
+-    }`}
++    className={`group flex flex-col items-center justify-center gap-1.5 py-3 px-2 rounded-xl text-[11px] font-medium
++      transition-all duration-300 cursor-pointer
++      ${active 
++        ? 'bg-gradient-to-br from-[#10B981]/25 to-[#059669]/10 text-[#10B981]' 
++        : 'bg-white/[0.03] text-[#64748B] hover:bg-white/[0.07] hover:text-[#94A3B8]'
++      }`}
+   >
+-    <Icon size={16} className={active ? 'text-[#10B981]' : 'text-gray-500'} />
++    <div className={`p-2 rounded-lg transition-all duration-300
++      ${active 
++        ? 'bg-[#10B981]/20 scale-110' 
++        : 'bg-white/[0.05] group-hover:bg-white/[0.08] group-hover:scale-105'
++      }`}>
++      <Icon size={18} className={`transition-colors duration-300 ${active ? 'text-[#10B981]' : 'text-[#64748B] group-hover:text-[#94A3B8]'}`} />
++    </div>
+     {label}
++    {active && <div className="w-4 h-0.5 rounded-full bg-[#10B981] mt-0.5" />}
+   </button>
+ );
+ 
+ const LayerGroup = ({ title, children }) => {
++  const [isOpen, setIsOpen] = useState(true);
+   return (
+-    <div className="mb-1 last:mb-0 bg-black/10 p-1.5 rounded-xl border border-white/5">
+-      <div className="text-[9px] font-semibold text-gray-500 mb-1.5 px-1.5">{title}</div>
+-      <div className="flex flex-col gap-0.5">
++    <div className="rounded-xl bg-white/[0.02] overflow-hidden">
++      <button 
++        onClick={() => setIsOpen(!isOpen)}
++        className="w-full flex items-center justify-between px-3 py-2.5 cursor-pointer
++          hover:bg-white/[0.03] transition-colors duration-200"
++      >
++        <span className="text-[11px] font-semibold text-[#94A3B8]">{title}</span>
++        <ChevronDown 
++          size={14} 
++          className={`text-[#475569] transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} 
++        />
++      </button>
++      <div className={`flex flex-col gap-1 overflow-hidden transition-all duration-300 ease-in-out
++        ${isOpen ? 'max-h-96 opacity-100 px-1.5 pb-2' : 'max-h-0 opacity-0'}`}>
+         {children}
+       </div>
+     </div>
+@@ -140,19 +192,34 @@
+ 
+ const LayerItem = ({ active, onClick, icon: Icon, label, source }) => (
+   <button onClick={onClick}
+-    className={`flex items-start gap-2.5 px-2 py-1.5 rounded-lg text-[11px] font-medium transition cursor-pointer text-left w-full ${
+-      active 
+-        ? 'bg-[#10B981]/15 text-[#10B981] border border-[#10B981]/30 shadow-sm' 
+-        : 'text-gray-300 hover:bg-white/5 border border-transparent'
+-    }`}
++    className={`group flex items-center gap-3 px-2.5 py-2 rounded-xl text-[11px] font-medium
++      transition-all duration-300 cursor-pointer text-left w-full
++      ${active 
++        ? 'bg-gradient-to-r from-[#10B981]/15 to-transparent text-[#10B981]' 
++        : 'text-[#94A3B8] hover:bg-white/[0.04] hover:text-white'
++      }`}
+   >
+-    <div className={`p-1.5 rounded-md ${active ? 'bg-[#10B981]/20' : 'bg-white/5'}`}>
+-      <Icon size={13} className={active ? 'text-[#10B981]' : 'text-gray-400'} />
++    <div className={`p-1.5 rounded-lg flex-shrink-0 transition-all duration-300
++      ${active 
++        ? 'bg-[#10B981]/20 scale-110' 
++        : 'bg-white/[0.05] group-hover:bg-white/[0.08]'
++      }`}>
++      <Icon size={14} className={`transition-colors duration-300 ${active ? 'text-[#10B981]' : 'text-[#64748B] group-hover:text-[#94A3B8]'}`} />
+     </div>
+     <span className="flex-1 min-w-0">
+-      <span className="block">{label}</span>
+-      <span className={`block text-[9px] leading-tight mt-0.5 ${active ? 'text-[#A7F3D0]' : 'text-gray-500'}`}>{source}</span>
++      <span className="block leading-snug">{label}</span>
++      <span className={`block text-[9px] leading-tight mt-0.5 transition-colors duration-300
++        ${active ? 'text-[#6EE7B7]/60' : 'text-[#475569] group-hover:text-[#64748B]'}`}>
++        {source}
++      </span>
+     </span>
+-    {active && <Check size={14} className="text-[#10B981] mt-1" />}
++    <div className={`w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0
++      transition-all duration-300
++      ${active 
++        ? 'bg-[#10B981] scale-100' 
++        : 'bg-white/[0.05] scale-90 opacity-0 group-hover:opacity-50'
++      }`}>
++      {active && <Check size={12} className="text-white" />}
++    </div>
+   </button>
+ );
+diff -u -r pranataru-fe/src/components/MapView.jsx pranataru-fe-new/src/components/MapView.jsx
+--- pranataru-fe/src/components/MapView.jsx	2026-06-30 16:17:34.182756603 +0800
++++ pranataru-fe-new/src/components/MapView.jsx	2026-07-01 12:55:21.129925219 +0800
+@@ -4,6 +4,7 @@
+ import AssessResultCard from './AssessResultCard';
+ import PlantAdvisorCard from './PlantAdvisorCard';
+ import { analyzeLlm } from '../api';
++import { Leaf } from 'lucide-react';
+ 
+ // ═══════════════════════════════════════
+ // Leaflet icon setup
+@@ -11,14 +12,14 @@
+ delete L.Icon.Default.prototype._getIconUrl;
+ L.Icon.Default.mergeOptions({
+   iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
+-  iconUrl:       'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
+-  shadowUrl:     'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
++  iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
++  shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
+ });
+ 
+ const TILE_URLS = {
+-  dark:      'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
++  dark: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
+   satellite: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+-  streets:   'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
++  streets: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+ };
+ 
+ // ─── Score helpers ────────────────────────────────────────────────
+@@ -31,36 +32,22 @@
+   return 10 + (score / 100) * 14;
+ }
+ 
+-
+-
+ // ═══════════════════════════════════════════════════════════════════
+-// Generic GEE tile-layer hook factory
+-//
+-// Returns a useEffect body that:
+-//  1. Cleans up any existing layer immediately on toggle-off.
+-//  2. On toggle-on: sends a bbox-aware fetch to the GEE API endpoint.
+-//  3. Guards against race conditions with an isMounted flag.
+-//  4. Returns a cleanup function that cancels in-flight results and
+-//     removes the layer from the map.
+-//
+-// Usage inside MapView:
+-//   useGeeLayer(show, layerRef, map, `${GEE_BASE}/mapid/slope`, getMapBbox, { opacity: 0.75 });
++// Generic GEE tile-layer hook (backend)
+ // ═══════════════════════════════════════════════════════════════════
+ function useGeeLayer(show, layerRef, mapRef, endpoint, getBbox, tileOptions = {}) {
+   useEffect(() => {
+     const map = mapRef.current;
+     if (!map) return;
+ 
+-    // Always remove the old layer first (handles toggle-off cleanly)
+     if (layerRef.current) {
+       map.removeLayer(layerRef.current);
+       layerRef.current = null;
+     }
+ 
+-    if (!show) return; // toggled off — nothing more to do
+-
+-    let isMounted = true; // prevent stale .then() from adding ghost layers
++    if (!show) return;
+ 
++    let isMounted = true;
+     const bbox = getBbox();
+     const url = bbox
+       ? (endpoint.includes('?') ? `${endpoint}&bbox=${encodeURIComponent(bbox)}` : `${endpoint}?bbox=${encodeURIComponent(bbox)}`)
+@@ -72,11 +59,11 @@
+         return r.json();
+       })
+       .then(data => {
+-        if (!isMounted) return; // user toggled off while request was in-flight
++        if (!isMounted) return;
+         if (!data.url_format) throw new Error('Server returned empty url_format');
+         layerRef.current = L.tileLayer(data.url_format, {
+-          opacity:  0.75,
+-          maxZoom:  16,
++          opacity: 0.75,
++          maxZoom: 16,
+           ...tileOptions,
+         }).addTo(map);
+       })
+@@ -92,58 +79,52 @@
+         layerRef.current = null;
+       }
+     };
+-  // eslint-disable-next-line react-hooks/exhaustive-deps
+-  }, [show, endpoint]); // only re-run when the toggle or endpoint changes
++  }, [show, endpoint, getBbox, tileOptions]);
+ }
+ 
+-
+-// ═══════════════════════════════════════
++// ═══════════════════
+ // Component
+-// ═══════════════════════════════════════
++// ═══════════════════
+ export default function MapView({ locations, selectedId, onSelect, autoAssessTarget }) {
+ 
+   // ── Map refs ─────────────────────────────────────────────────
+-  const mapRef      = useRef(null);
++  const mapRef = useRef(null);
+   const mapInstance = useRef(null);
+-  const tileLayer   = useRef(null);
++  const tileLayer = useRef(null);
+ 
+-  // ── GEE tile-layer refs (one per layer) ──────────────────────
+-  const ndviLayer        = useRef(null);
+-  const lstLayer         = useRef(null);
+-  const no2Layer         = useRef(null);
++  // ── GEE tile-layer refs ──────────────────────────────────────
++  const ndviLayer = useRef(null);
++  const lstLayer = useRef(null);
++  const no2Layer = useRef(null);
+   const priorityHeatmapLayer = useRef(null);
+-  
+-
+-  // Spatial Suitability
+-  const slopeLayer       = useRef(null);
++  const slopeLayer = useRef(null);
+   const nightlightsLayer = useRef(null);
+-  const waterLayer       = useRef(null);
++  const waterLayer = useRef(null);
+ 
+   // ── Marker refs ───────────────────────────────────────────────
+-  const markersRef   = useRef([]);
++  const markersRef = useRef([]);
+   const assessMarker = useRef(null);
+   const assessCircle = useRef(null);
+ 
+   // ── UI state ─────────────────────────────────────────────────
+-  const [basemap,     setBasemap]     = useState('satellite');
+-  
+-  // Single active layer state (null = no layer selected)
++  const [basemap, setBasemap] = useState('satellite');
+   const [activeLayer, setActiveLayer] = useState(null);
+ 
+-  // Assess / advisor
+-  const [assessResult,     setAssessResult]     = useState(null);
+-  const [assessLoading,    setAssessLoading]    = useState(false);
++  const [assessResult, setAssessResult] = useState(null);
++  const [assessLoading, setAssessLoading] = useState(false);
+   const [showPlantAdvisor, setShowPlantAdvisor] = useState(false);
+-  const [clickLatLng,      setClickLatLng]      = useState(null);
+-  const [assessedScores,   setAssessedScores]   = useState({});
++  const [clickLatLng, setClickLatLng] = useState(null);
+ 
+-  // Global Year state (2019 - 2026)
++  const [isMenuOpen, setIsMenuOpen] = useState(() => window.innerWidth >= 768);
+   const [globalYear, setGlobalYear] = useState('2026');
+ 
+-  // Reset assessedScores when year changes
+   useEffect(() => {
+-    setAssessedScores({});
+-  }, [globalYear]);
++    const handleResize = () => {
++      setIsMenuOpen(window.innerWidth >= 768);
++    };
++    window.addEventListener('resize', handleResize);
++    return () => window.removeEventListener('resize', handleResize);
++  }, []);
+ 
+   // ── Constants ────────────────────────────────────────────────
+   const GEE_BASE = 'http://127.0.0.1:8000/api/v1/gee';
+@@ -165,13 +146,12 @@
+     ].join(',');
+   }, []);
+ 
+-
+   // ═══════════════════ Init map ═══════════════════
+   useEffect(() => {
+     if (mapInstance.current) return;
+     const bounds = L.latLngBounds(
+-      L.latLng(-11.0, 94.0), // South-West
+-      L.latLng(6.0, 141.0)   // North-East
++      L.latLng(-11.0, 94.0),
++      L.latLng(6.0, 141.0)
+     );
+     const map = L.map(mapRef.current, {
+       center: [-2.5, 118],
+@@ -179,7 +159,7 @@
+       minZoom: 5,
+       maxBounds: bounds,
+       maxBoundsViscosity: 1.0,
+-      zoomControl: false 
++      zoomControl: false
+     });
+     L.control.zoom({ position: 'bottomright' }).addTo(map);
+     tileLayer.current = L.tileLayer(TILE_URLS.satellite, { maxZoom: 19 }).addTo(map);
+@@ -188,7 +168,6 @@
+     return () => { map.remove(); mapInstance.current = null; };
+   }, []);
+ 
+-
+   // ═══════════════════ Basemap ═══════════════════
+   useEffect(() => {
+     const map = mapInstance.current;
+@@ -197,7 +176,6 @@
+     tileLayer.current = L.tileLayer(TILE_URLS[basemap], { maxZoom: 19 }).addTo(map);
+   }, [basemap]);
+ 
+-
+   // ═══════════════════ NDVI (custom — has fallback circles) ══════════
+   useEffect(() => {
+     const map = mapInstance.current;
+@@ -229,8 +207,8 @@
+       .catch(err => {
+         if (!isMounted) return;
+         console.error('[GEE] Failed to load NDVI layer:', err);
+-        // Lightweight circle fallback when GEE is unreachable
+-        const fallbackLayers = locations.filter(l => l.lat && l.lon).map(l =>
++        // Fallback circles if GEE is unreachable (optional, but we keep it)
++        const fallbackLayers = (locations || []).filter(l => l.lat && l.lon).map(l =>
+           L.circleMarker([l.lat, l.lon], {
+             radius: 30, color: '#10B981', fillColor: '#10B981', fillOpacity: 0.3, weight: 0,
+           }).addTo(map)
+@@ -251,29 +229,60 @@
+         ndviLayer.current = null;
+       }
+     };
+-  }, [activeLayer, globalYear]); // eslint-disable-line react-hooks/exhaustive-deps
++  }, [activeLayer, globalYear, getMapBbox, locations]);
+ 
+-
+-  // ═══════════════════ LST / NO2 current (generic hook) ═══════════════
+-  useGeeLayer(activeLayer === 'lst',  lstLayer,  mapInstance, `${GEE_BASE}/mapid/lst?year=${globalYear}`,  getMapBbox, { opacity: 0.75 });
+-  useGeeLayer(activeLayer === 'no2',  no2Layer,  mapInstance, `${GEE_BASE}/mapid/no2?year=${globalYear}`,  getMapBbox, { opacity: 0.70 });
+-
+-  // ═══════════════════ Spatial Suitability layers ═══════════════════
+-  useGeeLayer(activeLayer === 'slope',       slopeLayer,       mapInstance, `${GEE_BASE}/mapid/slope`,       getMapBbox, { opacity: 0.70 });
++  // ═══════════════════ LST / NO2 / others (generic GEE hook) ══════════
++  useGeeLayer(activeLayer === 'lst', lstLayer, mapInstance, `${GEE_BASE}/mapid/lst?year=${globalYear}`, getMapBbox, { opacity: 0.75 });
++  useGeeLayer(activeLayer === 'no2', no2Layer, mapInstance, `${GEE_BASE}/mapid/no2?year=${globalYear}`, getMapBbox, { opacity: 0.70 });
++  useGeeLayer(activeLayer === 'slope', slopeLayer, mapInstance, `${GEE_BASE}/mapid/slope`, getMapBbox, { opacity: 0.70 });
+   useGeeLayer(activeLayer === 'nightlights', nightlightsLayer, mapInstance, `${GEE_BASE}/mapid/nightlights`, getMapBbox, { opacity: 0.90 });
+-  useGeeLayer(activeLayer === 'water',       waterLayer,       mapInstance, `${GEE_BASE}/mapid/water`,       getMapBbox, { opacity: 0.80 });
+-
+-  // ═══════════════════ Green Priority Heatmap ═══════════════════
++  useGeeLayer(activeLayer === 'water', waterLayer, mapInstance, `${GEE_BASE}/mapid/water`, getMapBbox, { opacity: 0.80 });
+   useGeeLayer(activeLayer === 'priority_heatmap', priorityHeatmapLayer, mapInstance, `${GEE_BASE}/mapid/priority_heatmap?year=${globalYear}`, getMapBbox, { opacity: 0.85 });
+ 
++  // ═══════════════════ Markers ═══════════════════
++  useEffect(() => {
++    const map = mapInstance.current;
++    if (!map) return;
++    markersRef.current.forEach(m => map.removeLayer(m));
++    markersRef.current = [];
++
++    if (!locations) return;
+ 
+-  // ═══════════════════ Assess on map click ═══════════════════
++    locations.forEach(loc => {
++      const score = loc.green_priority_score || 0;
++      const color = getScoreColor(score);
++      const size = getScoreSize(score);
++      const sel = loc.id === selectedId;
++      const icon = L.divIcon({
++        html: `<div style="width:${size}px;height:${size}px;background:${color};border:${sel ? '3px solid #fff' : '2px solid rgba(255,255,255,0.5)'};border-radius:50%;opacity:0.9;box-shadow:0 0 ${sel ? '12px' : '6px'}${color}66;transition:all 0.3s;"></div>`,
++        iconSize: [size, size], iconAnchor: [size / 2, size / 2], className: '',
++      });
++      const marker = L.marker([loc.lat, loc.lon], { icon })
++        .addTo(map)
++        .bindPopup(`
++          <div style="font-family:'Fira Sans';min-width:200px">
++            <div style="font-weight:600;font-size:14px;display:flex;justify-content:space-between">
++              <span>${loc.kota || loc.area_type || 'Unknown'}</span>
++              <span style="color:${color};font-weight:700">${score}</span>
++            </div>
++            <div style="font-size:11px;color:#94A3B8;margin-top:2px">${loc.provinsi || ''} | ${loc.status || '—'}</div>
++            ${loc.green_priority_score ? `<div style="margin-top:6px;font-size:11px;color:#CBD5E1">Prioritas ${loc.status || '—'}</div>` : ''}
++          </div>`);
++      marker.on('click', () => {
++        onSelect?.(loc.id);
++        map.flyTo([loc.lat, loc.lon], 12, { duration: 1.5 });
++      });
++      markersRef.current.push(marker);
++    });
++  }, [locations, selectedId, onSelect]);
++
++  // ═══════════════════ Assess on map click (REAL BACKEND) ═════════════
+   const assessLatLng = useCallback(async (latlng) => {
+     const map = mapInstance.current;
+     if (!map) return;
+-    
++
+     map.flyTo([latlng.lat, latlng.lng], 12, { duration: 1.5 });
+-    
++
+     setAssessLoading(true);
+     setAssessResult(null);
+ 
+@@ -285,7 +294,7 @@
+     }).addTo(map).bindPopup('Menganalisis...').openPopup();
+ 
+     try {
+-      const res  = await fetch(`/api/v1/assess?lat=${latlng.lat}&lon=${latlng.lng}&year=${globalYear}`);
++      const res = await fetch(`/api/v1/assess?lat=${latlng.lat}&lon=${latlng.lng}&year=${globalYear}`);
+       const json = await res.json();
+       if (!json.success) throw new Error(json.error?.message || 'Gagal menganalisis titik');
+ 
+@@ -294,17 +303,10 @@
+         .setPopupContent(`<strong>${json.data.location.area_type}</strong> · Skor ${json.data.green_priority_score}`)
+         .openPopup();
+ 
+-      // Set initial result with loading state for LLM
+       const resultData = { ...json.data, isAnalyzingLLM: true };
+       setAssessResult(resultData);
+ 
+-      // Update local override score so the dot color updates to match real-time
+-      setAssessedScores(prev => ({
+-        ...prev,
+-        [`${latlng.lat},${latlng.lng}`]: json.data.green_priority_score
+-      }));
+-
+-      // Asynchronously call LLM with Streaming!
++      // Panggil LLM streaming
+       analyzeLlm({
+         pm25: json.data.pm25?.value || 0,
+         ndvi: json.data.ndvi_adjusted || 0,
+@@ -316,20 +318,15 @@
+         area: json.data.location.area_type,
+         status: json.data.status
+       }, (chunkText) => {
+-        // onChunk callback
+         setAssessResult(prev => {
+           if (!prev) return prev;
+-          // Gunakan toleransi selisih untuk menghindari bug floating point dari JSON HTTP
+           if (Math.abs(prev.location.lat - latlng.lat) > 0.0001 || Math.abs(prev.location.lon - latlng.lng) > 0.0001) return prev;
+-          
+-          // Strip <think>...</think> from the chunkText so it doesn't show up in UI
+           const cleanText = chunkText.replace(/<think>[\s\S]*?(?:<\/think>|$)/g, '').trimStart();
+-          
+           return {
+             ...prev,
+-            isAnalyzingLLM: cleanText.length === 0, // stop loading spinner once text arrives
++            isAnalyzingLLM: cleanText.length === 0,
+             reasoning: cleanText,
+-            saran_aksi: "" // We merged this into plain text
++            saran_aksi: ""
+           };
+         });
+       }).catch(e => {
+@@ -343,7 +340,7 @@
+           };
+         });
+       });
+-      
++
+     } catch (err) {
+       assessCircle.current.setPopupContent(`❌ ${err.message}`).openPopup();
+     } finally {
+@@ -351,105 +348,15 @@
+     }
+   }, [globalYear]);
+ 
+-  // ═══════════════════ Markers ═══════════════════
+-  useEffect(() => {
+-    const map = mapInstance.current;
+-    if (!map) return;
+-    markersRef.current.forEach(m => map.removeLayer(m));
+-    markersRef.current = [];
+-
+-    locations.forEach(loc => {
+-      const overrideScore = assessedScores[`${loc.lat},${loc.lon}`];
+-      const score = overrideScore !== undefined ? overrideScore : (loc.green_priority_score || 0);
+-      const color = getScoreColor(score);
+-      const size  = getScoreSize(score);
+-      const sel   = loc.id === selectedId;
+-      const icon  = L.divIcon({
+-        html: `<div style="width:${size}px;height:${size}px;background:${color};border:${sel ? '3px solid #fff' : '2px solid rgba(255,255,255,0.5)'};border-radius:50%;opacity:0.9;box-shadow:0 0 ${sel ? '12px' : '6px'}${color}66;transition:all 0.3s;"></div>`,
+-        iconSize: [size, size], iconAnchor: [size / 2, size / 2], className: '',
+-      });
+-      const marker = L.marker([loc.lat, loc.lon], { icon })
+-        .addTo(map)
+-        .bindPopup(`
+-          <div style="font-family:'Fira Sans';min-width:200px">
+-            <div style="font-weight:600;font-size:14px;display:flex;justify-content:space-between">
+-              <span>${loc.kota || loc.area_type || 'Unknown'}</span>
+-              <span style="color:${color};font-weight:700">${score}</span>
+-            </div>
+-            <div style="font-size:11px;color:#94A3B8;margin-top:2px">${loc.provinsi || ''} | ${loc.status || '—'}</div>
+-            ${loc.green_priority_score ? `<div style="margin-top:6px;font-size:11px;color:#CBD5E1">Prioritas ${loc.status || '—'}</div>` : ''}
+-          </div>`);
+-      marker.on('click', () => {
+-        const latlng = { lat: loc.lat, lng: loc.lon };
+-        setClickLatLng(latlng);
+-        if (!showPlantAdvisor) {
+-          assessLatLng(latlng);
+-        } else {
+-          map.flyTo([loc.lat, loc.lon], 12, { duration: 1.5 });
+-        }
+-      });
+-      markersRef.current.push(marker);
+-    });
+-  }, [locations, selectedId, assessLatLng, showPlantAdvisor, assessedScores]);
+-
+-  // ═══════════════════ Background Assessment for True Colors ═══════════════════
+-  useEffect(() => {
+-    let isMounted = true;
+-    
+-    if (locations.length === 0) return;
+-    
+-    // Convert locations to the format expected by the batch endpoint
+-    const payload = locations.map(loc => ({
+-      id: String(loc.id),
+-      lat: parseFloat(loc.lat),
+-      lon: parseFloat(loc.lon)
+-    }));
+-    
+-    const reqBody = { locations: payload };
+-    if (globalYear && globalYear !== '2026') {
+-      reqBody.year = parseInt(globalYear);
+-    }
+-    
+-    fetch(`http://127.0.0.1:8000/api/v1/assess-batch`, {
+-      method: 'POST',
+-      headers: { 'Content-Type': 'application/json' },
+-      body: JSON.stringify(reqBody)
+-    })
+-      .then(r => r.json())
+-      .then(json => {
+-        if (!isMounted) return;
+-        if (json.success && json.data) {
+-          // json.data is a dict { loc_id: { green_priority_score: X, status: Y } }
+-          setAssessedScores(prev => {
+-            const newScores = { ...prev };
+-            locations.forEach(loc => {
+-              if (json.data[loc.id]) {
+-                newScores[`${loc.lat},${loc.lon}`] = json.data[loc.id].green_priority_score;
+-              }
+-            });
+-            return newScores;
+-          });
+-        }
+-      })
+-      .catch((e) => {
+-        console.error("Batch assessment failed", e);
+-      });
+-
+-    return () => {
+-      isMounted = false;
+-    };
+-  }, [locations, globalYear]); // Will re-trigger when year changes because assessedScores is cleared
+-
+-
+-  // ═══════════════════ Auto Assess (from List View) ═══════════════════
++  // ═══════════════════ Auto Assess ═══════════════════
+   useEffect(() => {
+     if (autoAssessTarget && mapInstance.current) {
+-      // fly and assess
+       mapInstance.current.flyTo([autoAssessTarget.lat, autoAssessTarget.lng], 15, { duration: 1.5 });
+       assessLatLng(autoAssessTarget);
+     }
+   }, [autoAssessTarget, assessLatLng]);
+ 
++  // ═══════════════════ Map click handler ═══════════════════
+   useEffect(() => {
+     const map = mapInstance.current;
+     if (!map) return;
+@@ -461,6 +368,14 @@
+     return () => { map.off('click', handler); };
+   }, [assessLatLng, showPlantAdvisor]);
+ 
++  // ═══════════════════ Close assess result ═══════════════════
++  const closeAssess = () => {
++    setAssessResult(null);
++    if (assessCircle.current) {
++      mapInstance.current?.removeLayer(assessCircle.current);
++      assessCircle.current = null;
++    }
++  };
+ 
+   // ═══════════════════ Render ═══════════════════
+   return (
+@@ -472,26 +387,12 @@
+         <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white px-6 py-4 rounded-xl shadow-2xl flex flex-col items-center gap-3 z-50">
+           <div className="w-8 h-8 border-4 border-[#10B981] border-t-transparent rounded-full animate-spin" />
+           <span className="text-[#059669] font-medium text-sm text-center">
+-            Mengecek layer satelit...<br />Live GEE / cached fallback
++            Menganalisis data...
+           </span>
+         </div>
+       )}
+ 
+-      {/* Close assess result button */}
+-      {assessResult && !assessLoading && (
+-        <button
+-          onClick={() => {
+-            setAssessResult(null);
+-            mapInstance.current?.removeLayer(assessCircle.current);
+-            assessCircle.current = null;
+-          }}
+-          className="absolute top-4 left-1/2 -translate-x-1/2 z-[1000] bg-[#1E293B] text-white px-3 py-1 rounded-lg shadow-lg text-xs hover:bg-[#334155] transition cursor-pointer border border-white/10"
+-        >
+-          × Tutup
+-        </button>
+-      )}
+-
+-      {assessResult && <AssessResultCard data={assessResult} />}
++      {assessResult && <AssessResultCard data={assessResult} onClose={closeAssess} />}
+ 
+       {/* Plant Advisor overlay */}
+       {showPlantAdvisor && (
+@@ -502,21 +403,26 @@
+         />
+       )}
+ 
+-      {/* Global Year Dropdown (Top Left) */}
+-      <div className="absolute top-4 left-4 z-[1000] bg-[#1E293B]/95 backdrop-blur-md px-3 py-2 rounded-xl shadow-lg border border-white/10 flex items-center gap-3">
+-        <label className="text-xs font-bold text-gray-300">Tahun Data:</label>
+-        <select 
+-          value={globalYear} 
+-          onChange={(e) => setGlobalYear(e.target.value)}
+-          className="bg-black/50 text-white text-xs font-bold px-3 py-1.5 rounded-lg border border-white/20 outline-none cursor-pointer hover:border-[#10B981] transition-colors"
+-        >
+-          {['2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019'].map(y => (
+-            <option key={y} value={y}>{y}</option>
+-          ))}
+-        </select>
++      {/* Global Year Dropdown */}
++      <div className="absolute top-4 left-4 z-[1000] bg-[#0F172A]/90 backdrop-blur-xl px-3.5 py-2.5 rounded-xl flex items-center gap-2.5 border border-white/5">
++        <label className="text-[10px] font-bold text-[#64748B] uppercase tracking-widest">Data Tahun:</label>
++        <div className="relative">
++          <select
++            value={globalYear}
++            onChange={(e) => setGlobalYear(e.target.value)}
++            className="appearance-none bg-white/[0.03] hover:bg-white/[0.06] text-white text-xs font-semibold pl-3 pr-8 py-1.5 rounded-xl border border-white/5 outline-none cursor-pointer transition-colors focus:border-[#10B981]/50"
++          >
++            {['2026', '2025', '2024', '2023', '2022', '2021', '2020', '2019'].map(y => (
++              <option key={y} value={y} className="bg-[#0F172A]">{y}</option>
++            ))}
++          </select>
++          <div className="absolute right-2.5 top-1/2 -translate-y-1/2 pointer-events-none text-[#64748B] group-hover:text-white transition-colors">
++            <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 9l-7 7-7-7"></path></svg>
++          </div>
++        </div>
+       </div>
+ 
+-      {/* Locate Me Button (Top Left below dropdown) */}
++      {/* Locate Me Button */}
+       <button
+         onClick={() => {
+           if (navigator.geolocation) {
+@@ -534,9 +440,11 @@
+             alert("Browser Anda tidak mendukung deteksi lokasi.");
+           }
+         }}
+-        className="absolute top-[4.5rem] left-4 z-[1000] bg-[#1E293B]/95 backdrop-blur-md px-3 py-2 rounded-xl shadow-lg border border-white/10 flex items-center gap-2 text-xs font-bold text-[#10B981] hover:bg-[#10B981]/20 cursor-pointer transition-colors"
++        className="absolute top-[4.5rem] left-4 z-[1000] bg-[#0F172A]/90 backdrop-blur-xl px-4 py-2.5 rounded-xl border border-white/5 flex items-center gap-2 text-[11px] font-bold text-[#10B981] hover:bg-[#10B981]/20 cursor-pointer transition-all duration-300 hover:scale-105 active:scale-95 group"
+       >
+-        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.242-4.243a8 8 0 1111.314 0z"></path><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
++        <div className="bg-[#10B981]/20 p-1.5 rounded-lg group-hover:bg-[#10B981]/30 transition-colors">
++          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.242-4.243a8 8 0 1111.314 0z"></path><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
++        </div>
+         Lokasi Saya
+       </button>
+ 
+@@ -544,25 +452,39 @@
+       <MapControls
+         basemap={basemap} setBasemap={setBasemap}
+         activeLayer={activeLayer} setActiveLayer={setActiveLayer}
++        isMenuOpen={isMenuOpen} setIsMenuOpen={setIsMenuOpen}
++        hideOnMobile={showPlantAdvisor || !!assessResult}
+       />
+ 
+       {/* Plant Advisor toggle button */}
+-      <button
+-        onClick={() => {
+-          setShowPlantAdvisor(!showPlantAdvisor);
+-          if (!showPlantAdvisor) setAssessResult(null);
+-        }}
+-        className={`absolute bottom-24 right-4 z-[1000] flex items-center gap-1.5 px-3 py-2 rounded-lg text-xs font-medium shadow-lg transition cursor-pointer ${
+-          showPlantAdvisor
+-            ? 'bg-[#10B981] text-white shadow-[#10B981]/30'
+-            : 'bg-[#1E293B]/90 text-[#94A3B8] hover:text-white border border-white/10'
+-        }`}
+-      >
+-        <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+-        </svg>
+-        {showPlantAdvisor ? 'Mode Advisor ON' : '🌱 Plant Advisor'}
+-      </button>
++      {!showPlantAdvisor && (
++        <button
++          onClick={() => {
++            setShowPlantAdvisor(true);
++            setIsMenuOpen(false);
++          }}
++          className={`absolute bottom-20 md:bottom-8 left-4 md:left-[40%] z-[1000] flex items-center gap-2 px-5 py-3.5 rounded-2xl text-[11px] font-bold shadow-2xl transition-all duration-300 cursor-pointer ${isMenuOpen ? 'hidden md:flex' : ''
++            } bg-gradient-to-r from-[#0F172A] to-[#1A2332] text-[#10B981] hover:scale-105 active:scale-95 group`}
++        >
++          <div className="bg-[#10B981]/20 p-1.5 rounded-lg group-hover:bg-[#10B981] group-hover:text-white transition-colors duration-300">
++            <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
++              <path
++                strokeLinecap="round"
++                strokeLinejoin="round"
++                strokeWidth={2}
++                d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"
++              />
++              <path
++                strokeLinecap="round"
++                strokeLinejoin="round"
++                strokeWidth={2}
++                d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"
++              />
++            </svg>
++          </div>
++          <span className="tracking-wide">Identifikasi Tanaman</span>
++        </button>
++      )}
+     </div>
+   );
+-}
++}
+\ No newline at end of file
+diff -u -r pranataru-fe/src/components/PlantAdvisorCard.jsx pranataru-fe-new/src/components/PlantAdvisorCard.jsx
+--- pranataru-fe/src/components/PlantAdvisorCard.jsx	2026-07-01 11:59:30.091946951 +0800
++++ pranataru-fe-new/src/components/PlantAdvisorCard.jsx	2026-07-01 12:55:21.130202039 +0800
+@@ -1,19 +1,21 @@
+ import { useState, useRef } from 'react';
++import { Flower2, Apple, Leaf, TreePine, Recycle, Umbrella, Mountain, Sun, Droplets, Lightbulb, X, Scan, Camera } from 'lucide-react';
++import Tooltip from './Tooltip';
+ 
+ const CAT_NAMES = {
+-  hias: '🌺 Tanaman Hias',
+-  buah: '🍎 Buah',
+-  herbal: '🌿 Herbal / Dapur',
+-  peneduh: '🌳 Peneduh',
+-  konservasi: '♻️ Konservasi',
+-  pantai: '🏖️ Pantai',
++  hias: { label: 'Tanaman Hias', icon: Flower2 },
++  buah: { label: 'Buah', icon: Apple },
++  herbal: { label: 'Herbal / Dapur', icon: Leaf },
++  peneduh: { label: 'Peneduh', icon: TreePine },
++  konservasi: { label: 'Konservasi', icon: Recycle },
++  pantai: { label: 'Pantai', icon: Umbrella },
+ };
+ 
+ function ScoreBar({ score, max }) {
+   const pct = Math.min((score / max) * 100, 100);
+   return (
+-    <div className="w-full bg-[#1E293B] rounded-full h-1 mt-1">
+-      <div className="h-1 rounded-full bg-[#10B981]" style={{ width: `${pct}%` }} />
++    <div className="w-full bg-[#2a2f3a] rounded-full h-1 mt-2 overflow-hidden shadow-inner">
++      <div className="h-full rounded-full bg-gradient-to-r from-[#0f8b6e] to-[#10B981]" style={{ width: `${pct}%` }} />
+     </div>
+   );
+ }
+@@ -22,7 +24,6 @@
+   const [file, setFile] = useState(null);
+   const [preview, setPreview] = useState(null);
+   const [loading, setLoading] = useState(false);
+-  const [loadingLlm, setLoadingLlm] = useState(false);
+   const [result, setResult] = useState(null);
+   const [error, setError] = useState(null);
+   const fileRef = useRef(null);
+@@ -55,32 +56,6 @@
+       const json = await res.json();
+       if (!json.success) throw new Error(json.error?.message || 'Gagal');
+       setResult(json.data);
+-      
+-      // Mulai proses LLM di background jika sukses
+-      setLoadingLlm(true);
+-      try {
+-        const llmPayload = {
+-          area_type: json.data.area_type,
+-          soil_desc: json.data.conditions?.soil || 'unknown',
+-          sun_desc: json.data.conditions?.sunlight || 'unknown',
+-          moist_desc: json.data.conditions?.moisture || 'unknown',
+-          top_plants: json.data.top_plants || []
+-        };
+-        const llmRes = await fetch('/api/v1/plant-advice/llm', {
+-          method: 'POST',
+-          headers: { 'Content-Type': 'application/json' },
+-          body: JSON.stringify(llmPayload)
+-        });
+-        const llmJson = await llmRes.json();
+-        if (llmJson.success && llmJson.data?.saran_umum) {
+-          setResult(prev => ({ ...prev, saran_umum: llmJson.data.saran_umum }));
+-        }
+-      } catch (e) {
+-        console.error('LLM timeout atau error:', e);
+-      } finally {
+-        setLoadingLlm(false);
+-      }
+-
+     } catch (err) {
+       setError(err.message);
+     } finally {
+@@ -92,156 +67,224 @@
+   const displayCats = activeCat ? [activeCat] : allCats;
+ 
+   return (
+-    <div className="absolute bottom-6 left-4 right-4 md:left-6 md:right-auto md:w-[420px] z-[1000] bg-[#0F172A]/95 backdrop-blur-lg border border-white/10 rounded-2xl shadow-2xl p-5 text-sm text-white max-h-[75vh] overflow-y-auto">
++    <div className="absolute left-3 right-3 bottom-6 rounded-xl md:left-6 md:right-auto md:w-[420px] md:rounded-xl md:bottom-6 z-[1001]
++      bg-[#0d1117] border border-[#30363d] shadow-2xl overflow-hidden
++      flex flex-col max-h-[78vh] md:max-h-[80vh] animate-[fadeIn_0.3s_ease-out]">
+ 
+       {/* Header */}
+-      <div className="flex items-center justify-between mb-4">
+-        <div className="flex items-center gap-2">
+-          <svg className="w-5 h-5 text-[#10B981]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+-          </svg>
+-          <span className="font-bold text-base">Plant Advisor</span>
++      <div className="flex items-center justify-between px-5 py-4 bg-[#1c2128] border-b border-[#2d333b]">
++        <div className="flex items-center gap-3">
++          <div className="w-8 h-8 rounded-full bg-[#10B981]/10 flex items-center justify-center">
++            <Scan size={16} className="text-[#10B981]" />
++          </div>
++          <div>
++            <h3 className="text-[#e6edf3] font-bold text-sm leading-tight tracking-tight">Identifikasi Tanaman</h3>
++            <p className="text-[10px] text-[#8b949e] leading-tight mt-0.5">Analisis visual & rekomendasi AI</p>
++          </div>
+         </div>
+-        <button onClick={onClose} className="text-[#64748B] hover:text-white text-lg cursor-pointer">×</button>
++        <button
++          onClick={onClose}
++          className="text-[#8b949e] hover:text-white transition-colors cursor-pointer p-1 rounded-md hover:bg-[#2d333b]"
++        >
++          <X size={16} />
++        </button>
+       </div>
+ 
+-      {/* Upload area */}
+-      {!result && (
+-        <div className="bg-[#1E293B] rounded-xl p-4 mb-3">
+-          {!preview ? (
+-            <label className="flex flex-col items-center gap-2 cursor-pointer py-6">
+-              <svg className="w-8 h-8 text-[#64748B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+-              </svg>
+-              <span className="text-xs text-[#64748B]">Foto lingkungan / tanah / halaman</span>
+-              <span className="text-[10px] text-[#475569]">Klik untuk upload dari HP</span>
+-              <input ref={fileRef} type="file" accept="image/*" capture="environment" className="hidden" onChange={handleFile} />
+-            </label>
+-          ) : (
+-            <div className="relative">
+-              <img src={preview} alt="preview" className="w-full rounded-lg max-h-48 object-cover" />
+-              <button onClick={() => { setFile(null); setPreview(null); }} className="absolute top-2 right-2 bg-black/60 text-white rounded-full w-6 h-6 flex items-center justify-center text-xs cursor-pointer">×</button>
++      <div className="overflow-y-auto p-5 custom-scrollbar">
++        {/* Upload area */}
++        {!result && (
++          <div className="flex flex-col gap-5">
++            <div className="text-sm text-[#8b949e] text-center px-2 leading-relaxed">
++              Ambil atau unggah foto lahan Anda, AI akan menganalisis kondisi dan merekomendasikan tanaman terbaik.
+             </div>
+-          )}
+ 
+-          {gpsEnabled && lat && lon && (
+-            <div className="text-[10px] text-[#64748B] mt-2 flex items-center gap-1">
+-              <svg className="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+-              GPS: {lat.toFixed(4)}, {lon.toFixed(4)}
+-            </div>
+-          )}
++            {!preview ? (
++              <label className="flex flex-col items-center justify-center gap-4 cursor-pointer py-10 px-6 bg-[#1c2128] rounded-xl border border-dashed border-[#30363d] hover:border-[#10B981] hover:bg-[#252d36] transition-all duration-200 group">
++                <div className="w-14 h-14 rounded-full bg-[#10B981]/10 group-hover:bg-[#10B981]/20 flex items-center justify-center transition-colors">
++                  <Camera className="w-6 h-6 text-[#8b949e] group-hover:text-[#10B981] transition-colors" />
++                </div>
++                <div className="text-center">
++                  <span className="block text-sm font-medium text-[#e6edf3] mb-1 group-hover:text-white">Ambil Foto Lahan</span>
++                  <span className="block text-[11px] text-[#8b949e]">Klik untuk membuka kamera atau galeri</span>
++                </div>
++                <input ref={fileRef} type="file" accept="image/*" capture="environment" className="hidden" onChange={handleFile} />
++              </label>
++            ) : (
++              <div className="relative rounded-xl overflow-hidden bg-[#1c2128] border border-[#30363d]">
++                <img src={preview} alt="preview" className="w-full h-48 object-cover" />
++                <button
++                  onClick={() => { setFile(null); setPreview(null); }}
++                  className="absolute top-3 right-3 bg-[#161b22]/80 hover:bg-[#2d333b] text-white rounded-full w-8 h-8 flex items-center justify-center cursor-pointer transition-colors backdrop-blur-sm"
++                >
++                  <X size={14} />
++                </button>
++              </div>
++            )}
+ 
+-          {preview && (
+-            <button
+-              onClick={handleSubmit}
+-              disabled={loading}
+-              className={`w-full mt-3 py-2.5 rounded-lg text-sm font-medium transition cursor-pointer ${loading ? 'bg-[#10B981]/50 text-white/70' : 'bg-[#10B981] text-white hover:bg-[#059669]'
+-                }`}
+-            >
+-              {loading ? (
+-                <span className="flex items-center justify-center gap-2">
+-                  <svg className="animate-spin h-4 w-4" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" /></svg>
+-                  Menganalisis...
+-                </span>
+-              ) : 'Analisis Foto'}
+-            </button>
+-          )}
+-        </div>
+-      )}
++            {gpsEnabled && lat && lon && (
++              <div className="flex items-center justify-center gap-2 text-xs font-medium text-[#10B981] bg-[#1c2128] py-2.5 rounded-xl border border-[#30363d]">
++                <Scan size={12} /> Lokasi: {lat.toFixed(3)}, {lon.toFixed(3)}
++              </div>
++            )}
+ 
+-      {error && <div className="bg-red-900/30 text-red-300 text-xs p-2 rounded-lg mb-3">{error}</div>}
++            {preview && (
++              <button
++                onClick={handleSubmit}
++                disabled={loading}
++                className={`w-full py-3.5 rounded-xl text-sm font-semibold transition-all duration-200 cursor-pointer flex items-center justify-center gap-2 shadow-sm ${loading
++                    ? 'bg-[#10B981]/40 text-white/70 cursor-wait'
++                    : 'bg-[#10B981] text-white hover:bg-[#0d8b6e] hover:shadow-lg active:scale-[0.98]'
++                  }`}
++              >
++                {loading ? (
++                  <>
++                    <svg className="animate-spin h-5 w-5" viewBox="0 0 24 24"><circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4" fill="none" /><path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z" /></svg>
++                    Menganalisis Lahan...
++                  </>
++                ) : (
++                  <>
++                    <Scan size={18} /> Mulai Analisis
++                  </>
++                )}
++              </button>
++            )}
++          </div>
++        )}
+ 
+-      {/* Results */}
+-      {result && (
+-        <>
+-          {/* Conditions detected */}
+-          <div className="flex flex-wrap gap-2 mb-3">
+-            <span className="bg-[#1E293B] text-[#CBD5E1] px-2 py-1 rounded text-[10px] uppercase tracking-wider">{result.area_type}</span>
+-            <span className="bg-[#1E293B] text-[#CBD5E1] px-2 py-1 rounded text-[10px]">🪨 {soils[result.conditions?.soil] || result.conditions?.soil?.split(',')[0]}</span>
+-            <span className="bg-[#1E293B] text-[#CBD5E1] px-2 py-1 rounded text-[10px]">☀️ {suns[result.conditions?.sunlight] || result.conditions?.sunlight?.split(',')[0]}</span>
+-            <span className="bg-[#1E293B] text-[#CBD5E1] px-2 py-1 rounded text-[10px]">💧 {moists[result.conditions?.moisture] || result.conditions?.moisture?.split(',')[0]}</span>
++        {error && (
++          <div className="bg-[#1c2128] border border-red-500/20 text-red-400 text-xs p-3 rounded-xl mb-5 flex items-start gap-2">
++            <X size={14} className="mt-0.5 shrink-0" /> {error}
+           </div>
++        )}
+ 
+-          <div className="bg-[#052E25]/60 border border-[#10B981]/20 rounded-xl p-3 mb-3">
+-            <div className="text-[10px] text-[#6EE7B7] uppercase tracking-wider mb-1">Provenance</div>
+-            <div className="text-xs text-[#A7F3D0] leading-relaxed">
+-              Rekomendasi dicocokkan dari katalog tanaman demo {result.region || 'Bali'} berdasarkan area, cahaya, tanah, kelembaban, dan kebutuhan ruang.
++        {/* Results */}
++        {result && (
++          <div className="animate-[fadeIn_0.4s_ease]">
++            {/* Conditions detected */}
++            <div className="flex gap-2 mb-5 overflow-x-auto pb-1 custom-scrollbar">
++              <div className="flex-shrink-0 bg-[#1c2128] px-3 py-2 rounded-lg flex items-center gap-2 border border-[#30363d]">
++                <Mountain size={13} className="text-[#8b949e]" />
++                <span className="text-xs font-medium text-[#e6edf3]">{soils[result.conditions?.soil] || result.conditions?.soil?.split(',')[0]}</span>
++              </div>
++              <div className="flex-shrink-0 bg-[#1c2128] px-3 py-2 rounded-lg flex items-center gap-2 border border-[#30363d]">
++                <Sun size={13} className="text-[#f0883e]" />
++                <span className="text-xs font-medium text-[#e6edf3]">{suns[result.conditions?.sunlight] || result.conditions?.sunlight?.split(',')[0]}</span>
++              </div>
++              <div className="flex-shrink-0 bg-[#1c2128] px-3 py-2 rounded-lg flex items-center gap-2 border border-[#30363d]">
++                <Droplets size={13} className="text-[#58a6ff]" />
++                <span className="text-xs font-medium text-[#e6edf3]">{moists[result.conditions?.moisture] || result.conditions?.moisture?.split(',')[0]}</span>
++              </div>
+             </div>
+-            <div className="text-[10px] text-[#5EEAD4] mt-1">
+-              Source: {result.data_source || 'clip_analysis'} · Top candidates: {result.top_plants?.length || 0}
++
++            {/* Saran AI */}
++            <div className="bg-[#1c2128] rounded-xl p-4 mb-5 border border-[#30363d]">
++              <div className="flex items-center gap-2 text-[10px] font-semibold text-[#10B981] uppercase tracking-widest mb-2">
++                <Lightbulb size={14} /> <Tooltip text="AI Recommendation" content="Saran perawatan dan tindakan berbasis analisis AI terhadap lingkungan lahan Anda.">Analisis AI</Tooltip>
++              </div>
++              <div className="text-xs text-[#c9d1d9] leading-relaxed whitespace-pre-line">
++                {result.saran_umum}
++              </div>
+             </div>
+-          </div>
+ 
+-          {/* Saran */}
+-          <div className="bg-[#1E293B] rounded-xl p-3 mb-3 relative overflow-hidden">
+-            <div className="text-[10px] text-[#64748B] uppercase tracking-wider mb-1">Analisis & Saran</div>
+-            {loadingLlm ? (
+-              <div className="flex flex-col items-center justify-center py-4 space-y-2">
+-                <div className="animate-spin w-5 h-5 border-2 border-[#10B981] border-t-transparent rounded-full" />
+-                <span className="text-xs text-[#94A3B8] animate-pulse">Sedang menyusun analisis mendalam dengan AI...</span>
++            {/* Provenance */}
++            <div className="bg-[#1c2128] rounded-lg p-3.5 mb-5 border border-[#30363d]">
++              <div className="text-[10px] font-semibold text-[#8b949e] uppercase tracking-wider mb-1">Sumber Data</div>
++              <div className="text-[11px] text-[#8b949e] leading-relaxed">
++                Rekomendasi dicocokkan dari katalog tanaman lokal berdasarkan kondisi yang terdeteksi dari foto.
++                <span className="block mt-1 text-[10px] text-[#6e7681]">
++                  Model: {result.data_source || 'AI Vision'} · Rekomendasi: {result.top_plants?.length || 0} tanaman
++                </span>
+               </div>
+-            ) : (
+-              <div className="text-xs text-[#CBD5E1] whitespace-pre-line leading-relaxed">{result.saran_umum}</div>
+-            )}
+-          </div>
++            </div>
+ 
+-          {/* Category tabs */}
+-          {allCats.length > 0 && (
+-            <div className="flex gap-1 mb-3 overflow-x-auto flex-wrap">
+-              <button
+-                onClick={() => setActiveCat(null)}
+-                className={`text-[10px] px-2 py-1 rounded cursor-pointer ${!activeCat ? 'bg-[#10B981] text-white' : 'bg-[#1E293B] text-[#94A3B8] hover:text-white'}`}
+-              >
+-                Semua
+-              </button>
+-              {allCats.map(cat => (
++            {/* Category tabs */}
++            {allCats.length > 0 && (
++              <div className="flex gap-2 mb-5 overflow-x-auto pb-1 custom-scrollbar">
+                 <button
+-                  key={cat}
+-                  onClick={() => setActiveCat(activeCat === cat ? null : cat)}
+-                  className={`text-[10px] px-2 py-1 rounded whitespace-nowrap cursor-pointer ${activeCat === cat ? 'bg-[#10B981] text-white' : 'bg-[#1E293B] text-[#94A3B8] hover:text-white'}`}
++                  onClick={() => setActiveCat(null)}
++                  className={`text-[11px] font-medium px-3.5 py-1.5 rounded-lg cursor-pointer transition-all shrink-0 border ${!activeCat
++                      ? 'bg-[#10B981] text-white border-[#10B981] shadow-sm'
++                      : 'bg-[#1c2128] text-[#8b949e] border-[#30363d] hover:border-[#8b949e] hover:text-white'
++                    }`}
+                 >
+-                  {CAT_NAMES[cat] || cat}
++                  Semua Kategori
+                 </button>
+-              ))}
+-            </div>
+-          )}
+-
+-          {/* Plants by active category */}
+-          {displayCats.map(cat => (
+-            <div key={cat} className="mb-3">
+-              <div className="text-[10px] text-[#64748B] uppercase tracking-wider mb-1.5">
+-                {CAT_NAMES[cat] || cat}
++                {allCats.map(cat => {
++                  const Icon = CAT_NAMES[cat]?.icon;
++                  return (
++                    <button
++                      key={cat}
++                      onClick={() => setActiveCat(activeCat === cat ? null : cat)}
++                      className={`text-[11px] font-medium px-3.5 py-1.5 rounded-lg cursor-pointer transition-all shrink-0 flex items-center gap-1.5 border ${activeCat === cat
++                          ? 'bg-[#10B981] text-white border-[#10B981] shadow-sm'
++                          : 'bg-[#1c2128] text-[#8b949e] border-[#30363d] hover:border-[#8b949e] hover:text-white'
++                        }`}
++                    >
++                      {Icon && <Icon size={12} />} {CAT_NAMES[cat]?.label || cat}
++                    </button>
++                  );
++                })}
+               </div>
+-              {result.by_category[cat].map((plant, i) => (
+-                <div key={i} className="bg-[#1E293B] rounded-lg p-3 mb-1.5 last:mb-0">
+-                  <div className="flex justify-between items-start">
+-                    <div className="flex-1 min-w-0">
+-                      <div className="font-semibold text-sm text-white">{plant.nama}</div>
+-                      <div className="text-[10px] text-[#94A3B8] italic truncate">{plant.namaLatin}</div>
+-                    </div>
+-                    <div className="text-right ml-2 flex-shrink-0">
+-                      <div className="text-xs font-bold text-[#10B981]">{plant.spaceM2 < 0.5 ? '<0.5' : plant.spaceM2}m²</div>
+-                      <div className="text-[10px] text-[#64748B]">{plant.co2PerYear} kg/thn</div>
+-                      <div className="text-[10px] text-[#F59E0B]">{(plant.match_score * 100).toFixed(0)}% cocok</div>
+-                    </div>
++            )}
++
++            {/* Plants by active category */}
++            {displayCats.map(cat => {
++              const Icon = CAT_NAMES[cat]?.icon;
++              return (
++                <div key={cat} className="mb-6 last:mb-0">
++                  <div className="text-[11px] font-semibold text-[#8b949e] uppercase tracking-wider mb-3 flex items-center gap-2 px-1">
++                    {Icon && <Icon size={14} className="text-[#6e7681]" />} {CAT_NAMES[cat]?.label || cat}
+                   </div>
+-                  <ScoreBar score={plant.match_score} max={1} />
+-                  <div className="text-[10px] text-[#94A3B8] mt-1.5">{plant.manfaat}</div>
+-                  <div className="text-[10px] text-[#64748B] mt-0.5 italic">💡 {plant.tips}</div>
++                  {result.by_category[cat].map((plant, i) => (
++                    <div key={i} className="bg-[#1c2128] rounded-xl p-4 mb-3 border border-[#30363d] hover:border-[#10B981] transition-all duration-200">
++                      <div className="flex justify-between items-start mb-2">
++                        <div className="flex-1 min-w-0 pr-3">
++                          <div className="font-bold text-sm text-[#e6edf3] mb-0.5">{plant.nama}</div>
++                          <div className="text-[11px] text-[#10B981] italic truncate">{plant.namaLatin}</div>
++                        </div>
++                        <div className="text-right flex-shrink-0 bg-[#161b22] rounded-lg px-2.5 py-1.5 border border-[#30363d]">
++                          <div className="text-[9px] font-semibold text-[#8b949e] uppercase tracking-widest mb-0.5">
++                            <Tooltip text="Confidence Score" content="Persentase kecocokan tanaman ini dengan kondisi lingkungan lahan Anda.">Kecocokan</Tooltip>
++                          </div>
++                          <div className="text-sm font-black text-white">{(plant.match_score * 100).toFixed(0)}%</div>
++                        </div>
++                      </div>
++
++                      <div className="grid grid-cols-2 gap-2 mb-3">
++                        <div className="bg-[#161b22] rounded-lg p-2.5 text-center border border-[#30363d]">
++                          <div className="text-[10px] text-[#8b949e] mb-0.5">Ruang Tumbuh</div>
++                          <div className="text-xs font-semibold text-[#e6edf3]">{plant.spaceM2 < 0.5 ? '<0.5' : plant.spaceM2} m²</div>
++                        </div>
++                        <div className="bg-[#161b22] rounded-lg p-2.5 text-center border border-[#30363d]">
++                          <div className="text-[10px] text-[#8b949e] mb-0.5">Serapan CO₂</div>
++                          <div className="text-xs font-semibold text-[#e6edf3]">{plant.co2PerYear} kg/thn</div>
++                        </div>
++                      </div>
++
++                      <div className="text-[11px] text-[#8b949e] leading-relaxed mb-3">
++                        {plant.manfaat}
++                      </div>
++
++                      <div className="bg-[#161b22] text-[#c9d1d9] text-[11px] p-3 rounded-lg font-medium flex items-start gap-2 border border-[#30363d]">
++                        <Lightbulb size={14} className="shrink-0 mt-0.5 text-[#f0883e]" />
++                        <span className="leading-relaxed">{plant.tips}</span>
++                      </div>
++                    </div>
++                  ))}
+                 </div>
+-              ))}
+-            </div>
+-          ))}
++              );
++            })}
+ 
+-          {/* Try again */}
+-          <button
+-            onClick={() => { setResult(null); setFile(null); setPreview(null); setActiveCat(null); }}
+-            className="w-full mt-2 py-2 border border-dashed border-white/10 rounded-lg text-xs text-[#64748B] hover:text-white hover:border-white/20 transition cursor-pointer"
+-          >
+-            + Upload foto lain
+-          </button>
+-        </>
+-      )}
++            {/* Try again */}
++            <button
++              onClick={() => { setResult(null); setFile(null); setPreview(null); setActiveCat(null); }}
++              className="w-full mt-5 py-3 bg-[#1c2128] hover:bg-[#2d333b] text-[#8b949e] hover:text-white rounded-xl text-sm font-medium transition-all duration-200 cursor-pointer flex items-center justify-center gap-2 border border-[#30363d] hover:border-[#8b949e]"
++            >
++              <Camera size={16} /> Analisis Foto Lain
++            </button>
++          </div>
++        )}
++      </div>
+     </div>
+   );
+ }
+@@ -257,15 +300,15 @@
+ };
+ 
+ const suns = {
+-  'direct bright sunlight shining on ground': 'Full sun',
++  'direct bright sunlight shining on ground': 'Cahaya penuh',
+   'partial shade with dappled sunlight through trees': 'Teduh sebagian',
+   'full shade with no direct sunlight, dark area': 'Teduh penuh',
+-  'overcast cloudy lighting conditions': 'Mendung',
++  'overcast cloudy lighting conditions': 'Kondisi mendung',
+ };
+ 
+ const moists = {
+   'dry dusty environment with no water': 'Kering',
+-  'moderate moisture, normal soil moisture': 'Lembab sedang',
++  'moderate moisture, normal soil moisture': 'Lembab normal',
+   'wet damp environment, water visible or recent rain': 'Basah',
+   'irrigated garden soil, clearly watered regularly': 'Terawat',
+-};
++};
+\ No newline at end of file
+diff -u -r pranataru-fe/src/components/Sidebar.jsx pranataru-fe-new/src/components/Sidebar.jsx
+--- pranataru-fe/src/components/Sidebar.jsx	2026-06-26 22:56:48.000000000 +0800
++++ pranataru-fe-new/src/components/Sidebar.jsx	2026-07-01 12:55:21.130403005 +0800
+@@ -1,16 +1,22 @@
+-import { Map, List, AlertTriangle, Crosshair, LayoutDashboard } from 'lucide-react';
++import { Map, List, AlertTriangle, Crosshair, LayoutDashboard, Lightbulb } from 'lucide-react';
++import { FaTreeCity } from "react-icons/fa6";
++import { PiCity } from "react-icons/pi";
++import { TbMapSearch } from "react-icons/tb";
++import { LiaCompass } from "react-icons/lia";
++import logo from '../assets/logo.svg';
+ 
+-export default function Sidebar({ view, setView, alerts, page, setPage }) {
++export default function Sidebar({ view, setView, alerts, page, setPage, onShowTutorial }) {
+   const activeAlerts = alerts.filter(a => !a.resolved).length;
+ 
+   const NavBtn = ({ icon: Icon, active, onClick, title, badge }) => (
+     <div className="relative">
+-      <button onClick={onClick}
+-        className={`w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200 cursor-pointer ${
+-          active ? 'bg-primary/20 text-primary' : 'text-dark-400 hover:text-dark-200 hover:bg-dark-700'
+-        }`} title={title}>
+-        <Icon size={20} />
+-      </button>
++      <div  onClick={onClick} className={`flex items-center p-1 px-3 cursor-pointer ${active ? 'border-l-4 rounded-xl border-accent bg-dark-700/50' : 'rounded-2xl text-dark-400 hover:text-dark-200 hover:bg-dark-700'}`} title={title}>
++        <button
++          className="w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-200">
++          <Icon size={20} />
++        </button>
++        <h1 className="text-white text-sm whitespace-nowrap">{title}</h1>
++      </div>
+       {badge > 0 && (
+         <span className="absolute -top-1 -right-1 w-4.5 h-4.5 rounded-full bg-danger text-white text-[9px] font-bold flex items-center justify-center">
+           {badge}
+@@ -19,20 +25,43 @@
+     </div>
+   );
+ 
++  const MobileNavBtn = ({ icon: Icon, active, onClick, title, badge }) => (
++    <div className="relative flex-1 flex flex-col items-center justify-center h-full cursor-pointer" onClick={onClick}>
++      <Icon size={24} className={active ? 'text-accent' : 'text-dark-400'} />
++      <span className={`text-[10px] mt-1 ${active ? 'text-accent' : 'text-dark-400'}`}>{title}</span>
++      {badge > 0 && (
++        <span className="absolute top-2 right-1/4 w-4 h-4 rounded-full bg-danger text-white text-[9px] font-bold flex items-center justify-center">
++          {badge}
++        </span>
++      )}
++    </div>
++  );
++
+   return (
+-    <aside className="w-16 bg-dark-900 border-r border-dark-700 flex flex-col items-center py-4 gap-4 shrink-0">
+-      <button onClick={() => setPage('dashboard')}
+-        className="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-all cursor-pointer">
+-        <span className="text-primary font-bold font-mono text-sm">EC</span>
+-      </button>
+-
+-      <nav className="flex flex-col gap-2 flex-1">
+-        <NavBtn icon={LayoutDashboard} active={page === 'dashboard' && view === 'map'} onClick={() => { setPage('dashboard'); setView('map'); }} title="Dashboard Map" />
+-        <NavBtn icon={List} active={page === 'dashboard' && view === 'list'} onClick={() => { setPage('dashboard'); setView('list'); }} title="List View" />
+-        <div className="w-full h-px bg-dark-700 my-2" />
+-        <NavBtn icon={AlertTriangle} active={page === 'alerts'} onClick={() => setPage('alerts')} title="Alerts" badge={activeAlerts} />
+-        <NavBtn icon={Crosshair} active={page === 'compass'} onClick={() => setPage('compass')} title="Compass" />
++    <>
++      {/* Desktop Sidebar */}
++      <aside className="hidden md:flex w-56 bg-dark-900 border-r border-dark-700 flex-col items-start p-3 py-4 gap-4 shrink-0 z-40 relative">
++        <div className="pt-3 w-full flex items-center gap-3">
++          <img src={logo} alt="PranaTaru Logo" className="size-8 bg-white rounded-full" />
++          <h1 className="text-white text-lg font-bold">PranaTaru</h1>
++        </div>
++
++        <nav className="flex flex-col pt-5 gap-2 flex-1 w-full">
++          <NavBtn icon={TbMapSearch} active={page === 'dashboard' && view === 'map'} onClick={() => { setPage('dashboard'); setView('map'); }} title="Peta" />
++          <NavBtn icon={PiCity} active={page === 'dashboard' && view === 'list'} onClick={() => { setPage('dashboard'); setView('list'); }} title="Daftar Lokasi" />
++          <div className="w-full h-px bg-dark-700 my-2" />
++          <NavBtn icon={LiaCompass} active={page === 'compass'} onClick={() => setPage('compass')} title="Kompas" />
++          <NavBtn icon={Lightbulb} active={false} onClick={onShowTutorial} title="Panduan" />
++        </nav>
++      </aside>
++
++      {/* Mobile Bottom Navigation */}
++      <nav className="md:hidden fixed bottom-0 left-0 right-0 h-16 bg-dark-900 border-t border-dark-700 flex items-center justify-around z-[9999]">
++        <MobileNavBtn icon={TbMapSearch} active={page === 'dashboard' && view === 'map'} onClick={() => { setPage('dashboard'); setView('map'); }} title="Peta" />
++        <MobileNavBtn icon={PiCity} active={page === 'dashboard' && view === 'list'} onClick={() => { setPage('dashboard'); setView('list'); }} title="Daftar Lokasi" />
++        <MobileNavBtn icon={LiaCompass} active={page === 'compass'} onClick={() => setPage('compass')} title="Kompas" />
++        <MobileNavBtn icon={Lightbulb} active={false} onClick={onShowTutorial} title="Panduan" />
+       </nav>
+-    </aside>
++    </>
+   );
+ }
+diff -u -r pranataru-fe/src/components/SummaryCards.jsx pranataru-fe-new/src/components/SummaryCards.jsx
+--- pranataru-fe/src/components/SummaryCards.jsx	2026-06-26 22:56:48.000000000 +0800
++++ pranataru-fe-new/src/components/SummaryCards.jsx	2026-07-01 12:55:21.130536906 +0800
+@@ -11,9 +11,9 @@
+   ];
+ 
+   return (
+-    <div className="flex gap-3 px-6 py-3 border-b border-dark-700 bg-dark-900/50">
++    <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 px-6 py-3 border-b border-dark-700 bg-dark-900/50">
+       {cards.map(card => (
+-        <div key={card.label} className="flex items-center gap-3 px-4 py-2 rounded-lg bg-dark-800/50 border border-dark-700 flex-1">
++        <div key={card.label} className="flex items-center gap-3 px-4 py-2 rounded-lg bg-dark-800/50 border border-dark-700 w-full">
+           <card.icon size={18} className={card.color} />
+           <div>
+             <div className="text-xs text-dark-400">{card.label}</div>
+Only in pranataru-fe-new/src/components: Tooltip.jsx
+Only in pranataru-fe-new/src/components: TutorialModal.jsx
+diff -u -r pranataru-fe/src/index.css pranataru-fe-new/src/index.css
+--- pranataru-fe/src/index.css	2026-06-26 22:56:48.000000000 +0800
++++ pranataru-fe-new/src/index.css	2026-07-01 12:55:21.131071337 +0800
+@@ -1,8 +1,8 @@
++@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+ @import "tailwindcss";
+-
+ @theme {
+   --font-sans: "Fira Sans", sans-serif;
+-  --font-mono: "Fira Code", monospace;
++  --font-mono: "Google Sans", sans-serif;
+   --color-dark-900: #0B1121;
+   --color-dark-800: #111827;
+   --color-dark-700: #1E293B;
+@@ -19,7 +19,7 @@
+ }
+ 
+ body {
+-  font-family: "Fira Sans", sans-serif;
++  font-family: "Google Sans", sans-serif;
+   background: #0B1121;
+   color: #E2E8F0;
+ }
+@@ -47,3 +47,20 @@
+ ::-webkit-scrollbar-track { background: #111827; }
+ ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+ ::-webkit-scrollbar-thumb:hover { background: #475569; }
++
++/* MapControls slide-in animation */
++@keyframes slideIn {
++  from {
++    opacity: 0;
++    transform: translateY(-12px) scale(0.96);
++  }
++  to {
++    opacity: 1;
++    transform: translateY(0) scale(1);
++  }
++}
++
++@keyframes fadeIn {
++  from { opacity: 0; }
++  to { opacity: 1; }
++}

@@ -1,0 +1,942 @@
+{
+    "region": "Bali, Indonesia",
+    "description": "Tropical database for small-space gardening (min 1m\u00b2)",
+    "categories": {
+        "hias": "Tanaman hias untuk mempercantik pekarangan",
+        "buah": "Tanaman buah cocok untuk pekarangan rumah",
+        "herbal": "Tanaman herbal dan bumbu dapur",
+        "peneduh": "Tanaman peneduh untuk area terbuka",
+        "konservasi": "Tanaman untuk konservasi tanah dan udara",
+        "pantai": "Tanaman tahan kondisi pantai/asin"
+    },
+    "plants": [
+        {
+            "id": "adenium",
+            "nama": "Kamboja Jepang",
+            "namaLatin": "Adenium obesum",
+            "category": "hias",
+            "tinggiCm": 30,
+            "spaceM2": 0.25,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "sandy soil like beach sand",
+                "dry barren soil with no vegetation"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "urban",
+                "pantai"
+            ],
+            "co2PerYear": 2,
+            "manfaat": "Bunga indah, batang unik, cocok pot kecil",
+            "tips": "Minim air, cocok untuk pemula. Letakkan di tempat terkena sinar matahari langsung."
+        },
+        {
+            "id": "bougenville",
+            "nama": "Bougainvillea",
+            "namaLatin": "Bougainvillea spectabilis",
+            "category": "hias",
+            "tinggiCm": 200,
+            "spaceM2": 1,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "dry barren soil with no vegetation",
+                "sandy soil like beach sand",
+                "rocky soil with stones and pebbles"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "urban",
+                "pantai",
+                "desa"
+            ],
+            "co2PerYear": 5,
+            "manfaat": "Bunga warna-warni, tahan kekeringan, tumbuh di tanah tandus",
+            "tips": "Potong rutin agar rapat. Tahan di tanah tandus sekalipun."
+        },
+        {
+            "id": "kamboja",
+            "nama": "Kamboja Bali",
+            "namaLatin": "Plumeria acuminata",
+            "category": "hias",
+            "tinggiCm": 300,
+            "spaceM2": 1,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "sandy soil like beach sand",
+                "dry barren soil with no vegetation",
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "dry dusty environment with no water",
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "pantai",
+                "hotel",
+                "desa"
+            ],
+            "co2PerYear": 10,
+            "manfaat": "Ikon Bali, bunga harum, mudah di-stek, tahan kering",
+            "tips": "Cukup ditanam dari stek batang. Tidak perlu perawatan intensif."
+        },
+        {
+            "id": "frangipani",
+            "nama": "Frangipani Merah",
+            "namaLatin": "Plumeria rubra",
+            "category": "hias",
+            "tinggiCm": 400,
+            "spaceM2": 1.5,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "sandy soil like beach sand",
+                "dry barren soil with no vegetation"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "pantai",
+                "hotel"
+            ],
+            "co2PerYear": 12,
+            "manfaat": "Bunga merah merekah, wangi khas Bali",
+            "tips": "Tahan hembusan angin laut."
+        },
+        {
+            "id": "anggrek_tanah",
+            "nama": "Anggrek Tanah",
+            "namaLatin": "Spathoglottis plicata",
+            "category": "hias",
+            "tinggiCm": 60,
+            "spaceM2": 0.25,
+            "sun": [
+                "partial shade with dappled sunlight through trees",
+                "overcast cloudy lighting conditions"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "wet damp environment, water visible or recent rain"
+            ],
+            "area": [
+                "desa",
+                "hutan"
+            ],
+            "co2PerYear": 1,
+            "manfaat": "Anggrek tanah mudah dirawat, bunga ungu/putih",
+            "tips": "Cocok untuk area teduh di sudut taman."
+        },
+        {
+            "id": "lily_peace",
+            "nama": "Lili Perdamaian",
+            "namaLatin": "Spathiphyllum wallisii",
+            "category": "hias",
+            "tinggiCm": 50,
+            "spaceM2": 0.25,
+            "sun": [
+                "partial shade with dappled sunlight through trees",
+                "full shade with no direct sunlight, dark area"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "wet damp environment, water visible or recent rain"
+            ],
+            "area": [
+                "urban",
+                "desa",
+                "hutan"
+            ],
+            "co2PerYear": 1,
+            "manfaat": "Tanaman indoor/outdoor, pembersih udara alami",
+            "tips": "Tahan di tempat minim cahaya. Siram 2x seminggu."
+        },
+        {
+            "id": "puring",
+            "nama": "Puring",
+            "namaLatin": "Codiaeum variegatum",
+            "category": "hias",
+            "tinggiCm": 100,
+            "spaceM2": 0.5,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter",
+                "red laterite soil common in tropics"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa",
+                "hotel"
+            ],
+            "co2PerYear": 3,
+            "manfaat": "Daun warna-warni, sangat populer di Bali",
+            "tips": "Semakin banyak sinar, semakin cantik warna daunnya."
+        },
+        {
+            "id": "pakis",
+            "nama": "Pakis Hias",
+            "namaLatin": "Nephrolepis exaltata",
+            "category": "hias",
+            "tinggiCm": 40,
+            "spaceM2": 0.25,
+            "sun": [
+                "full shade with no direct sunlight, dark area",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter",
+                "red laterite soil common in tropics"
+            ],
+            "moisture": [
+                "wet damp environment, water visible or recent rain",
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "hutan",
+                "desa"
+            ],
+            "co2PerYear": 2,
+            "manfaat": "Tanaman peneduh, perawatan mudah",
+            "tips": "Jaga kelembaban tanah. Cocok di bawah pohon besar."
+        },
+        {
+            "id": "jasmine",
+            "nama": "Melati",
+            "namaLatin": "Jasminum sambac",
+            "category": "hias",
+            "tinggiCm": 80,
+            "spaceM2": 0.5,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa",
+                "hotel"
+            ],
+            "co2PerYear": 2,
+            "manfaat": "Bunga harum khas Bali, cocok untuk pagan",
+            "tips": "Bisa dirambatkan di pagar atau pot gantung."
+        },
+        {
+            "id": "cabai",
+            "nama": "Cabai Rawit",
+            "namaLatin": "Capsicum frutescens",
+            "category": "herbal",
+            "tinggiCm": 50,
+            "spaceM2": 0.25,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa"
+            ],
+            "co2PerYear": 1,
+            "manfaat": "Bumbu dapur wajib, buah terus menerus",
+            "tips": "Panen 2-3 bulan setelah tanam. Cocok di polybag."
+        },
+        {
+            "id": "kunyit",
+            "nama": "Kunyit",
+            "namaLatin": "Curcuma longa",
+            "category": "herbal",
+            "tinggiCm": 70,
+            "spaceM2": 0.25,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "desa",
+                "hutan"
+            ],
+            "co2PerYear": 1,
+            "manfaat": "Rimpang untuk bumbu, jamu, dan pewarna alami",
+            "tips": "Mudah tumbuh, tidak perlu pupuk khusus."
+        },
+        {
+            "id": "jahe",
+            "nama": "Jahe",
+            "namaLatin": "Zingiber officinale",
+            "category": "herbal",
+            "tinggiCm": 60,
+            "spaceM2": 0.25,
+            "sun": [
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "desa",
+                "hutan"
+            ],
+            "co2PerYear": 1,
+            "manfaat": "Bumbu dapur, minuman jahe hangat",
+            "tips": "Tidak suka genangan air. Panen 8-10 bulan."
+        },
+        {
+            "id": "serai",
+            "nama": "Serai",
+            "namaLatin": "Cymbopogon citratus",
+            "category": "herbal",
+            "tinggiCm": 80,
+            "spaceM2": 0.25,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "sandy soil like beach sand",
+                "dry barren soil with no vegetation",
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "dry dusty environment with no water",
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa",
+                "pantai"
+            ],
+            "co2PerYear": 3,
+            "manfaat": "Bumbu dapur, pengusir nyamuk alami, teh herbal",
+            "tips": "Sangat mudah tumbuh. Cukup ditanam batangnya. Tahan kering."
+        },
+        {
+            "id": "kemangi",
+            "nama": "Kemangi",
+            "namaLatin": "Ocimum basilicum",
+            "category": "herbal",
+            "tinggiCm": 40,
+            "spaceM2": 0.1,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa"
+            ],
+            "co2PerYear": 0.5,
+            "manfaat": "Lalapan dan bumbu dapur",
+            "tips": "Cepat tumbuh dari biji. Petik pucuk agar rimbun."
+        },
+        {
+            "id": "pandan",
+            "nama": "Pandan Wangi",
+            "namaLatin": "Pandanus amaryllifolius",
+            "category": "herbal",
+            "tinggiCm": 100,
+            "spaceM2": 0.5,
+            "sun": [
+                "partial shade with dappled sunlight through trees",
+                "full shade with no direct sunlight, dark area"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter",
+                "red laterite soil common in tropics"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "wet damp environment, water visible or recent rain"
+            ],
+            "area": [
+                "desa",
+                "hutan"
+            ],
+            "co2PerYear": 2,
+            "manfaat": "Pewarna dan pengharum makanan alami",
+            "tips": "Suka tempat lembab. Perbanyak dengan anakan."
+        },
+        {
+            "id": "pepaya",
+            "nama": "Pepaya California",
+            "namaLatin": "Carica papaya",
+            "category": "buah",
+            "tinggiCm": 250,
+            "spaceM2": 1,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "irrigated garden soil, clearly watered regularly"
+            ],
+            "area": [
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 25,
+            "manfaat": "Buah manis, daun untuk sayur, getah untuk obat",
+            "tips": "Berbuah 6-8 bulan. Satu pohon cukup untuk satu keluarga."
+        },
+        {
+            "id": "pisang_kepok",
+            "nama": "Pisang Kepok",
+            "namaLatin": "Musa paradisiaca",
+            "category": "buah",
+            "tinggiCm": 300,
+            "spaceM2": 1.5,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "wet damp environment, water visible or recent rain"
+            ],
+            "area": [
+                "desa",
+                "hutan"
+            ],
+            "co2PerYear": 30,
+            "manfaat": "Buah serbaguna: goreng, rebus, kolak",
+            "tips": "Butuh ruang. Berbuah 12 bulan. Tumbuh subur di Bali."
+        },
+        {
+            "id": "mangga",
+            "nama": "Mangga Arumanis",
+            "namaLatin": "Mangifera indica",
+            "category": "buah",
+            "tinggiCm": 500,
+            "spaceM2": 3,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 72,
+            "manfaat": "Buah favorit, pohon peneduh besar",
+            "tips": "Butuh lahan luas. Minimal 3m dari bangunan."
+        },
+        {
+            "id": "belimbing",
+            "nama": "Belimbing Manis",
+            "namaLatin": "Averrhoa carambola",
+            "category": "buah",
+            "tinggiCm": 400,
+            "spaceM2": 2,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "irrigated garden soil, clearly watered regularly"
+            ],
+            "area": [
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 35,
+            "manfaat": "Buah segar, pohon hias penuh daun",
+            "tips": "Berbuah lebat. Cocok untuk pekarangan sempit."
+        },
+        {
+            "id": "nangka",
+            "nama": "Nangka",
+            "namaLatin": "Artocarpus heterophyllus",
+            "category": "buah",
+            "tinggiCm": 600,
+            "spaceM2": 4,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "desa"
+            ],
+            "co2PerYear": 100,
+            "manfaat": "Buah besar, kayu berkualitas, peneduh",
+            "tips": "Pohon besar, butuh lahan. Buah bisa 20-40 kg."
+        },
+        {
+            "id": "jambu_air",
+            "nama": "Jambu Air",
+            "namaLatin": "Syzygium aqueum",
+            "category": "buah",
+            "tinggiCm": 350,
+            "spaceM2": 2,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "wet damp environment, water visible or recent rain"
+            ],
+            "area": [
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 45,
+            "manfaat": "Buah renyah segar, pohon peneduh",
+            "tips": "Suka air. Buah lebat di musim hujan."
+        },
+        {
+            "id": "srikaya",
+            "nama": "Srikaya",
+            "namaLatin": "Annona squamosa",
+            "category": "buah",
+            "tinggiCm": 300,
+            "spaceM2": 1.5,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "sandy soil like beach sand",
+                "dry barren soil with no vegetation",
+                "rocky soil with stones and pebbles"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "desa",
+                "pantai"
+            ],
+            "co2PerYear": 20,
+            "manfaat": "Buah manis, pohon kecil, tahan kering",
+            "tips": "Cocok untuk lahan kering dan tandus."
+        },
+        {
+            "id": "kelor",
+            "nama": "Kelor / Moringa",
+            "namaLatin": "Moringa oleifera",
+            "category": "konservasi",
+            "tinggiCm": 400,
+            "spaceM2": 1.5,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "dry barren soil with no vegetation",
+                "rocky soil with stones and pebbles",
+                "red laterite soil common in tropics"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "desa",
+                "lahan_kosong",
+                "tegalan"
+            ],
+            "co2PerYear": 50,
+            "manfaat": "Daun superfood, perbaiki tanah kritis, cepat tumbuh",
+            "tips": "Tumbuh di tanah paling tandus. Daun kaya nutrisi."
+        },
+        {
+            "id": "lamtoro",
+            "nama": "Lamtoro",
+            "namaLatin": "Leucaena leucocephala",
+            "category": "konservasi",
+            "tinggiCm": 500,
+            "spaceM2": 1.5,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "dry barren soil with no vegetation",
+                "rocky soil with stones and pebbles",
+                "red laterite soil common in tropics"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "lahan_kosong",
+                "tegalan",
+                "desa"
+            ],
+            "co2PerYear": 60,
+            "manfaat": "Pohon pionir, perbaiki kesuburan tanah melalui nitrogen fixing",
+            "tips": "Tanam pertama di lahan kritis untuk memulihkan tanah."
+        },
+        {
+            "id": "cemara_laut",
+            "nama": "Cemara Laut",
+            "namaLatin": "Casuarina equisetifolia",
+            "category": "pantai",
+            "tinggiCm": 800,
+            "spaceM2": 3,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "sandy soil like beach sand"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "pantai",
+                "hotel"
+            ],
+            "co2PerYear": 48,
+            "manfaat": "Penahan angin laut, peneduh pantai",
+            "tips": "Wajib untuk area pantai. Tahan garam dan angin."
+        },
+        {
+            "id": "ketapang",
+            "nama": "Ketapang",
+            "namaLatin": "Terminalia catappa",
+            "category": "peneduh",
+            "tinggiCm": 800,
+            "spaceM2": 4,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "sandy soil like beach sand",
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "pantai",
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 55,
+            "manfaat": "Peneduh, daun lebar, tahan segala kondisi",
+            "tips": "Pohon besar, butuh lahan. Daun kering sebagai mulsa alami."
+        },
+        {
+            "id": "trembesi",
+            "nama": "Trembesi",
+            "namaLatin": "Samanea saman",
+            "category": "peneduh",
+            "tinggiCm": 1000,
+            "spaceM2": 5,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa"
+            ],
+            "co2PerYear": 80,
+            "manfaat": "Serap CO2 tertinggi, peneduh lebar",
+            "tips": "Butuh lahan luas. Jangan dekat bangunan karena akar kuat."
+        },
+        {
+            "id": "bambu_kuning",
+            "nama": "Bambu Kuning",
+            "namaLatin": "Bambusa vulgaris",
+            "category": "hias",
+            "tinggiCm": 500,
+            "spaceM2": 1,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "desa",
+                "hotel",
+                "urban"
+            ],
+            "co2PerYear": 35,
+            "manfaat": "Estetik, cepat tumbuh, batang serbaguna",
+            "tips": "Pasang pembatas akar agar tidak merambat."
+        },
+        {
+            "id": "bunga_sepatu",
+            "nama": "Bunga Sepatu",
+            "namaLatin": "Hibiscus rosa-sinensis",
+            "category": "hias",
+            "tinggiCm": 120,
+            "spaceM2": 0.5,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter",
+                "red laterite soil common in tropics"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa"
+            ],
+            "co2PerYear": 3,
+            "manfaat": "Bunga besar merah/merah muda, pagar hidup",
+            "tips": "Mekar sepanjang tahun. Pangkas rutin agar rapat."
+        },
+        {
+            "id": "bintang_air",
+            "nama": "Bintang Air",
+            "namaLatin": "Alternanthera dentata",
+            "category": "hias",
+            "tinggiCm": 30,
+            "spaceM2": 0.1,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa",
+                "hotel"
+            ],
+            "co2PerYear": 0.5,
+            "manfaat": "Penutup tanah (ground cover), daun ungu",
+            "tips": "Menyebar cepat. Sangat cocok untuk 1m\u00b2."
+        },
+        {
+            "id": "soka",
+            "nama": "Soka / Ixora",
+            "namaLatin": "Ixora coccinea",
+            "category": "hias",
+            "tinggiCm": 80,
+            "spaceM2": 0.3,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture"
+            ],
+            "area": [
+                "urban",
+                "desa",
+                "hotel"
+            ],
+            "co2PerYear": 2,
+            "manfaat": "Bunga merah/ orange, pagar hidup mini",
+            "tips": "Sangat populer di Bali. Tahan pangkas."
+        },
+        {
+            "id": "kaktus",
+            "nama": "Kaktus Hias Mini",
+            "namaLatin": "Various Cactaceae",
+            "category": "hias",
+            "tinggiCm": 20,
+            "spaceM2": 0.04,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "sandy soil like beach sand",
+                "dry barren soil with no vegetation"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "urban",
+                "pantai"
+            ],
+            "co2PerYear": 0.3,
+            "manfaat": "Hiasan meja/minimalis, hampir tidak perlu air",
+            "tips": "Siram 1-2 minggu sekali. Cocok untuk pot kecil."
+        },
+        {
+            "id": "lidah_mertua",
+            "nama": "Lidah Mertua",
+            "namaLatin": "Sansevieria trifasciata",
+            "category": "hias",
+            "tinggiCm": 60,
+            "spaceM2": 0.1,
+            "sun": [
+                "partial shade with dappled sunlight through trees",
+                "full shade with no direct sunlight, dark area"
+            ],
+            "soil": [
+                "dry barren soil with no vegetation",
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "dry dusty environment with no water"
+            ],
+            "area": [
+                "urban",
+                "desa"
+            ],
+            "co2PerYear": 5,
+            "manfaat": "Pembersih udara indoor, hampir tidak bisa mati",
+            "tips": "Tanaman paling mudah. Cocok untuk pemula. Tahan di mana saja."
+        },
+        {
+            "id": "cabai_besar",
+            "nama": "Cabai Merah Besar",
+            "namaLatin": "Capsicum annuum",
+            "category": "herbal",
+            "tinggiCm": 60,
+            "spaceM2": 0.25,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "irrigated garden soil, clearly watered regularly"
+            ],
+            "area": [
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 1,
+            "manfaat": "Bumbu masak wajib",
+            "tips": "Berbuah 3 bulan. Cocok pot ukuran 30cm."
+        },
+        {
+            "id": "sawi_tanah",
+            "nama": "Sawi Hijau",
+            "namaLatin": "Brassica juncea",
+            "category": "herbal",
+            "tinggiCm": 25,
+            "spaceM2": 0.05,
+            "sun": [
+                "full sun",
+                "partial shade with dappled sunlight through trees"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "irrigated garden soil, clearly watered regularly"
+            ],
+            "area": [
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 0.3,
+            "manfaat": "Sayuran harian, cepat panen 25 hari",
+            "tips": "Paling cocok untuk 1m\u00b2 pertama. Pola tanam berurutan."
+        },
+        {
+            "id": "kangkung",
+            "nama": "Kangkung Darat",
+            "namaLatin": "Ipomoea reptans",
+            "category": "herbal",
+            "tinggiCm": 30,
+            "spaceM2": 0.1,
+            "sun": [
+                "full sun"
+            ],
+            "soil": [
+                "fertile dark soil with rich organic matter"
+            ],
+            "moisture": [
+                "moderate moisture, normal soil moisture",
+                "wet damp environment, water visible or recent rain"
+            ],
+            "area": [
+                "desa",
+                "urban"
+            ],
+            "co2PerYear": 0.5,
+            "manfaat": "Sayur cepat panen 20 hari",
+            "tips": "Tanam biji langsung. Panen dengan potong batang."
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "pranataru-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PranaTaru — Backend server for air quality monitoring & green priority scoring",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test",
+    "demo:sensor": "node scripts/demo-sensor.js",
+    "migrate": "node src/database/migrate.js",
+    "seed": "node src/database/seed.js",
+    "setup": "node src/database/migrate.js",
+    "setup:fresh": "node src/database/migrate.js && node src/database/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.1",
+    "helmet": "^8.0.0",
+    "morgan": "^1.10.0",
+    "multer": "^2.2.0",
+    "node-cron": "^4.5.0",
+    "socket.io": "^4.8.1",
+    "sql.js": "^1.11.0",
+    "uuid": "^11.0.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

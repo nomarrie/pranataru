@@ -1,0 +1,628 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+@import "tailwindcss";
+
+/* ════════════════════════════════════════════════════════════════════
+   THEME TOKENS
+   :root            → Dark Mode (default, palet asli dipertahankan 1:1)
+   [data-theme=light] → Light Mode (dirancang ulang, bukan invert)
+   Semua warna komponen merujuk ke variabel di bawah ini.
+   ════════════════════════════════════════════════════════════════════ */
+:root {
+  color-scheme: dark;
+
+  /* ── Background & surface (urut dari paling dalam → paling atas) ── */
+  --bg-base: #0B1121;          /* latar aplikasi */
+  --bg-deep: #020617;          /* latar halaman chat */
+  --bg-canvas: #0d1117;
+  --bg-surface: #111827;       /* panel / card utama */
+  --bg-surface-alt: #0F172A;
+  --bg-panel: #161b22;
+  --bg-panel-alt: #18181B;
+  --bg-elevated: #1E293B;      /* card di atas card, input, hover */
+  --bg-elevated-alt: #1c2128;
+  --bg-raised: #252d36;
+  --bg-muted: #2d333b;         /* chip, track */
+  --bg-strong: #334155;
+  --bg-accent-bubble: #022C22; /* bubble chat user */
+
+  /* ── Tipografi (fg = paling kontras → fg-5 paling redup) ── */
+  --fg: #FFFFFF;
+  --fg-1: #E2E8F0;
+  --fg-2: #CBD5E1;
+  --fg-3: #94A3B8;
+  --fg-4: #64748B;
+  --fg-5: #475569;
+
+  /* ── Border / garis ── */
+  --line: #1E293B;
+  --line-alt: #30363d;
+  --line-strong: #334155;
+
+  /* ── Glass tint & shade: dipakai dengan opacity (bg-glass/[0.04]) ── */
+  --glass: #FFFFFF;
+  --shade: #000000;
+
+  /* ── Brand & status ── */
+  --primary-color: #10B981;
+  --primary-hover: #059669;
+  --primary-text: #10B981;
+  --primary-soft-bg: rgba(16, 185, 129, 0.2);
+  --primary-border: rgba(16, 185, 129, 0.25);
+
+  --accent: #10B981;
+  --accent-fg: #10B981;        /* aksen untuk TEKS */
+  --accent-300: #34D399;
+  --accent-200: #6EE7B7;
+  --accent-100: #A7F3D0;
+  --primary: #3B82F6;
+  --primary-fg: #3B82F6;
+  --primary-light: #60A5FA;
+  --link: #58a6ff;
+  --warning: #F59E0B;
+  --warning-fg: #F59E0B;
+  --orange-fg: #f0883e;
+  --danger: #EF4444;
+  --danger-fg: #f87171;
+  --danger-fg-soft: #FCA5A5;
+  --info-fg: #818cf8;
+  --info-fg-soft: #a5b4fc;
+
+  /* ── Skala lama `dark-*` (tetap didukung) ── */
+  --dark-900: #0B1121;
+  --dark-800: #111827;
+  --dark-700: #1E293B;
+  --dark-600: #334155;
+  --dark-500: #475569;
+  --dark-400: #64748B;
+  --dark-300: #94A3B8;
+  --dark-200: #CBD5E1;
+  --dark-100: #E2E8F0;
+
+  /* ── Channel RGB untuk inline style glassmorphism: rgb(var(--x) / a) ── */
+  --overlay-rgb: 11 17 33;
+  --overlay-alt-rgb: 15 23 42;
+  --glass-rgb: 255 255 255;
+
+  /* ── Elevasi ── */
+  --shadow-card: none;
+  --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-modal: 0 8px 30px rgba(0, 0, 0, 0.5);
+
+  /* ── Scrollbar ── */
+  --scrollbar-track: #111827;
+  --scrollbar-thumb: #334155;
+  --scrollbar-thumb-hover: #475569;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Palet Putih Organik (Sage-Tinted White) sebagai latar utama, putih bersih untuk card */
+  --bg-base: #F4F7F5;
+  --bg-deep: #EEF3F0;
+  --bg-canvas: #F4F7F5;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #ffffff;
+  --bg-panel: #ffffff;
+  --bg-panel-alt: #ffffff;
+  --bg-elevated: #EAF3EE;
+  --bg-elevated-alt: #EEF4F0;
+  --bg-raised: #E5EFE9;
+  --bg-muted: #DCE7E0;
+  --bg-strong: #DCE7E0;
+  --bg-accent-bubble: #d1fae5;
+
+  /* Deep slate untuk teks utama, muted grey untuk sekunder */
+  --fg: #0f172a;
+  --fg-1: #1e293b;
+  --fg-2: #334155;
+  --fg-3: #475569;
+  --fg-4: #64748b;
+  --fg-5: #94a3b8;
+
+  /* Border halus bernuansa hijau-abu menggantikan border terang */
+  --line: rgba(15, 45, 30, 0.08);
+  --line-alt: rgba(15, 45, 30, 0.10);
+  --line-strong: rgba(15, 45, 30, 0.14);
+
+  --glass: #0f172a;
+  --shade: #0f172a;
+
+  /* Primary Color Tokens (Deep Emerald / Forest Green untuk Light Mode) */
+  --primary-color: #059669;
+  --primary-hover: #047857;
+  --primary-text: #065F46;
+  --primary-soft-bg: #E6F4EA;
+  --primary-border: rgba(5, 150, 105, 0.28);
+
+  /* Aksen digelapkan 1–2 step agar kontras teks ≥ 4.5:1 di atas putih */
+  --accent: var(--primary-color);
+  --accent-fg: var(--primary-text);
+  --accent-300: #059669;
+  --accent-200: #047857;
+  --accent-100: #065f46;
+  --primary: #2563eb;
+  --primary-fg: #1d4ed8;
+  --primary-light: #2563eb;
+  --link: #0969da;
+  --warning: #d97706;
+  --warning-fg: #b45309;
+  --orange-fg: #c2410c;
+  --danger: #dc2626;
+  --danger-fg: #dc2626;
+  --danger-fg-soft: #b91c1c;
+  --info-fg: #4f46e5;
+  --info-fg-soft: #4338ca;
+
+  --dark-900: #F4F7F5;
+  --dark-800: #ffffff;
+  --dark-700: #E2EBE5;
+  --dark-600: #cbd5e1;
+  --dark-500: #94a3b8;
+  --dark-400: #64748b;
+  --dark-300: #475569;
+  --dark-200: #334155;
+  --dark-100: #1e293b;
+
+  --overlay-rgb: 248 251 249;
+  --overlay-alt-rgb: 244 247 245;
+  --glass-rgb: 15 45 30;
+
+  /* Bayangan halus berlapis supaya card tidak menyatu dengan latar */
+  --shadow-card: 0 1px 2px rgba(15, 45, 30, 0.04), 0 4px 14px -4px rgba(15, 45, 30, 0.08);
+  --shadow-pop: 0 10px 28px -6px rgba(15, 45, 30, 0.16), 0 2px 6px rgba(15, 45, 30, 0.06);
+  --shadow-modal: 0 24px 48px -12px rgba(15, 45, 30, 0.22), 0 4px 12px rgba(15, 45, 30, 0.06);
+
+  --scrollbar-track: #EEF3F0;
+  --scrollbar-thumb: #C5D3CB;
+  --scrollbar-thumb-hover: #9EB3A7;
+}
+
+/* Petakan token ke utilitas Tailwind (bg-surface, text-fg-3, border-line, …) */
+@theme inline {
+  --font-sans: "Fira Sans", sans-serif;
+  --font-mono: "Google Sans", sans-serif;
+
+  --color-base: var(--bg-base);
+  --color-deep: var(--bg-deep);
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-alt: var(--bg-surface-alt);
+  --color-panel: var(--bg-panel);
+  --color-panel-alt: var(--bg-panel-alt);
+  --color-elevated: var(--bg-elevated);
+  --color-elevated-alt: var(--bg-elevated-alt);
+  --color-raised: var(--bg-raised);
+  --color-muted: var(--bg-muted);
+  --color-strong: var(--bg-strong);
+  --color-accent-bubble: var(--bg-accent-bubble);
+
+  --color-fg: var(--fg);
+  --color-fg-1: var(--fg-1);
+  --color-fg-2: var(--fg-2);
+  --color-fg-3: var(--fg-3);
+  --color-fg-4: var(--fg-4);
+  --color-fg-5: var(--fg-5);
+
+  --color-line: var(--line);
+  --color-line-alt: var(--line-alt);
+  --color-line-strong: var(--line-strong);
+
+  --color-glass: var(--glass);
+  --color-shade: var(--shade);
+
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-300: var(--accent-300);
+  --color-accent-200: var(--accent-200);
+  --color-accent-100: var(--accent-100);
+  --color-primary: var(--primary);
+  --color-primary-fg: var(--primary-fg);
+  --color-primary-light: var(--primary-light);
+  --color-link: var(--link);
+  --color-warning: var(--warning);
+  --color-warning-fg: var(--warning-fg);
+  --color-orange-fg: var(--orange-fg);
+  --color-danger: var(--danger);
+  --color-danger-fg: var(--danger-fg);
+  --color-danger-fg-soft: var(--danger-fg-soft);
+  --color-info-fg: var(--info-fg);
+  --color-info-fg-soft: var(--info-fg-soft);
+
+  --color-dark-900: var(--dark-900);
+  --color-dark-800: var(--dark-800);
+  --color-dark-700: var(--dark-700);
+  --color-dark-600: var(--dark-600);
+  --color-dark-500: var(--dark-500);
+  --color-dark-400: var(--dark-400);
+  --color-dark-300: var(--dark-300);
+  --color-dark-200: var(--dark-200);
+  --color-dark-100: var(--dark-100);
+}
+
+body {
+  font-family: "Google Sans", sans-serif;
+  background: var(--bg-base);
+  color: var(--fg-1);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* ── Transisi tema ────────────────────────────────────────────────────
+   Hanya aktif ~350ms saat tema diganti (class ditambah oleh JS), sehingga
+   transition/animasi bawaan komponen (transform, opacity, hover) tidak
+   terpengaruh di luar momen pergantian tema. */
+html.theme-transition,
+html.theme-transition *,
+html.theme-transition *::before,
+html.theme-transition *::after {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease,
+    fill 0.3s ease, stroke 0.3s ease, box-shadow 0.3s ease !important;
+  transition-delay: 0s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.theme-transition,
+  html.theme-transition * {
+    transition: none !important;
+  }
+}
+
+/* ── Elevasi card otomatis di Light Mode ──────────────────────────────
+   Card berbasis surface putih diberi bayangan halus. Pakai :where()
+   (specificity 0) di layer components agar utilitas shadow-* tetap menang. */
+@layer components {
+  :where([data-theme="light"]) :where(.bg-surface, .bg-surface-alt, .bg-panel, .bg-panel-alt):where([class*="rounded"]) {
+    box-shadow: var(--shadow-card);
+  }
+}
+
+/* ════════════════════════════════════════════════════════════════════
+   LIGHT MODE REFINEMENTS (Sage-Tinted Organic Aesthetic & Map Integration)
+   ════════════════════════════════════════════════════════════════════ */
+
+/* 1. Palet Putih Organik (Sage-Tinted White) pada Sidebar & Header */
+[data-theme="light"] .app-sidebar,
+[data-theme="light"] .app-mobile-nav {
+  background-color: #F4F7F5;
+  border-color: rgba(15, 45, 30, 0.08);
+}
+
+[data-theme="light"] .app-header {
+  background-color: #E6ECE8;
+  border-color: rgba(15, 45, 30, 0.10);
+}
+
+[data-theme="light"] .sidebar-divider {
+  background-color: rgba(15, 45, 30, 0.08);
+}
+
+/* 4. Tombol Navigasi Sidebar ("Peta", "Daftar Lokasi", "Tara", "Panduan") */
+[data-theme="light"] .sidebar-nav-item {
+  background: transparent;
+  border: 1px solid transparent;
+  color: #475569;
+}
+
+[data-theme="light"] .sidebar-nav-item .sidebar-nav-label {
+  color: #475569;
+}
+
+[data-theme="light"] .sidebar-nav-item .sidebar-nav-icon {
+  color: #64748B;
+}
+
+[data-theme="light"] .sidebar-nav-item:hover {
+  background: #EAF3EE;
+  color: #0F172A;
+}
+
+[data-theme="light"] .sidebar-nav-item:hover .sidebar-nav-label {
+  color: #0F172A;
+}
+
+[data-theme="light"] .sidebar-nav-item:hover .sidebar-nav-icon {
+  color: #059669;
+}
+
+[data-theme="light"] .sidebar-nav-item.sidebar-nav-item-active {
+  background: #DCFCE7;
+  border: 1px solid rgba(5, 150, 105, 0.2);
+  color: #065F46;
+}
+
+[data-theme="light"] .sidebar-nav-item.sidebar-nav-item-active .sidebar-nav-label {
+  color: #065F46;
+  font-weight: 600;
+}
+
+[data-theme="light"] .sidebar-nav-item.sidebar-nav-item-active .sidebar-nav-icon {
+  color: #059669;
+}
+
+[data-theme="light"] .sidebar-info-box {
+  background-color: #EAF3EE;
+  border-color: rgba(15, 45, 30, 0.08);
+  color: var(--primary-text);
+}
+
+[data-theme="light"] .sidebar-info-box .sidebar-info-icon,
+[data-theme="light"] .sidebar-info-box .sidebar-info-title,
+[data-theme="light"] .sidebar-info-box .sidebar-info-text {
+  color: var(--primary-text);
+}
+
+/* 2. Efek Frosted Glass pada Floating UI di Atas Peta */
+[data-theme="light"] .map-floating-ui {
+  background: rgba(248, 251, 249, 0.85);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px rgba(5, 25, 15, 0.15);
+}
+
+/* 1. Floating Action Button Utama ("Identifikasi Lahan") di Light Mode */
+[data-theme="light"] .map-floating-ui.plant-advisor-btn {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  color: #FFFFFF;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 24px rgba(4, 120, 87, 0.35);
+}
+
+[data-theme="light"] .map-floating-ui.plant-advisor-btn:hover {
+  background: linear-gradient(135deg, #10B981 0%, #059669 100%);
+  transform: translateY(-2px);
+}
+
+[data-theme="light"] .plant-advisor-btn .plant-advisor-btn-icon,
+[data-theme="light"] .plant-advisor-btn:hover .plant-advisor-btn-icon {
+  background: rgba(255, 255, 255, 0.2);
+  color: #FFFFFF;
+}
+
+/* 5. Tombol Utility (Dropdown Tahun & Tombol Close "X") */
+[data-theme="light"] .map-year-select {
+  background: #ECFDF5;
+  border: 1px solid rgba(5, 150, 105, 0.3);
+  color: #065F46;
+}
+
+[data-theme="light"] .map-year-select:hover {
+  background: #DCFCE7;
+}
+
+[data-theme="light"] .map-year-chevron {
+  color: #065F46;
+}
+
+[data-theme="light"] .map-controls-close-btn {
+  background: #F1F5F9;
+  color: #475569;
+}
+
+[data-theme="light"] .map-controls-close-btn:hover {
+  background: #FEE2E2;
+  color: #DC2626;
+}
+
+/* Badge Ikon "Pengaturan Peta" & Toggle Switch di Light Mode */
+[data-theme="light"] .map-settings-badge,
+[data-theme="light"] .theme-switch-pill-active {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%);
+  border-color: var(--primary-hover);
+  box-shadow: 0 4px 10px rgba(5, 150, 105, 0.25);
+}
+
+/* Tombol Aksi Utama, Sekunder, & Chat di Light Mode */
+[data-theme="light"] .btn-primary-action,
+[data-theme="light"] .btn-primary-send {
+  background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-hover) 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 6px 18px rgba(5, 150, 105, 0.25) !important;
+}
+
+[data-theme="light"] .btn-primary-action:hover,
+[data-theme="light"] .btn-primary-send:hover {
+  background: linear-gradient(135deg, var(--primary-hover) 0%, var(--primary-text) 100%) !important;
+  box-shadow: 0 8px 22px rgba(5, 150, 105, 0.32) !important;
+}
+
+[data-theme="light"] .btn-secondary-action {
+  background-color: var(--primary-soft-bg);
+  border: 1px solid var(--primary-border);
+  color: var(--primary-text);
+}
+
+[data-theme="light"] .btn-secondary-action:hover {
+  background-color: #D7EDE0;
+  border-color: rgba(5, 150, 105, 0.42);
+  color: var(--primary-text);
+}
+
+[data-theme="light"] .tutorial-modal-backdrop {
+  background-color: rgba(15, 45, 30, 0.24);
+}
+
+[data-theme="light"] .tutorial-modal-card {
+  border-color: rgba(15, 45, 30, 0.08);
+}
+
+[data-theme="light"] .chat-input-bar {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(15, 45, 30, 0.10);
+  box-shadow: 0 8px 24px -4px rgba(15, 45, 30, 0.08);
+}
+
+[data-theme="light"] .chat-prompt-pill {
+  background-color: #FFFFFF;
+  border-color: rgba(15, 45, 30, 0.10);
+  color: var(--fg-2);
+  box-shadow: 0 2px 6px rgba(15, 45, 30, 0.04);
+}
+
+[data-theme="light"] .chat-prompt-pill:hover {
+  background-color: var(--primary-soft-bg);
+  border-color: var(--primary-border);
+  color: var(--primary-text);
+}
+
+/* 2. Tombol Pilihan Jenis Peta ("Gelap", "Satelit", "Jalan") */
+[data-theme="light"] .map-basemap-btn {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  color: #475569;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+[data-theme="light"] .map-basemap-btn .map-basemap-icon {
+  color: #475569;
+}
+
+[data-theme="light"] .map-basemap-btn:hover {
+  background: #F0FDF4;
+  border: 1px solid #6EE7B7;
+  color: #065F46;
+}
+
+[data-theme="light"] .map-basemap-btn:hover .map-basemap-icon {
+  color: #065F46;
+}
+
+[data-theme="light"] .map-basemap-btn.map-basemap-btn-active {
+  background: #DCFCE7;
+  border: 1.5px solid #059669;
+  color: #065F46;
+  font-weight: 600;
+}
+
+[data-theme="light"] .map-basemap-btn.map-basemap-btn-active .map-basemap-icon-wrap {
+  background: rgba(5, 150, 105, 0.14);
+}
+
+[data-theme="light"] .map-basemap-btn.map-basemap-btn-active .map-basemap-icon {
+  color: #065F46;
+}
+
+[data-theme="light"] .map-basemap-btn.map-basemap-btn-active .map-basemap-indicator {
+  background-color: #059669;
+}
+
+/* 3. Tombol Item Layer Data (Heatmap, Vegetasi, Suhu, Polusi, dll.) */
+[data-theme="light"] .map-layer-group {
+  background: rgba(238, 244, 240, 0.7);
+  border: 1px solid rgba(15, 45, 30, 0.06);
+}
+
+[data-theme="light"] .map-layer-item {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+}
+
+[data-theme="light"] .map-layer-item .map-layer-title {
+  color: #1E293B;
+}
+
+[data-theme="light"] .map-layer-item .map-layer-subtext {
+  color: #64748B;
+}
+
+[data-theme="light"] .map-layer-item .map-layer-icon-box {
+  background: #F1F5F9;
+}
+
+[data-theme="light"] .map-layer-item .map-layer-icon {
+  color: #475569;
+}
+
+[data-theme="light"] .map-layer-item:hover {
+  background: #F8FAFC;
+  border: 1px solid rgba(5, 150, 105, 0.35);
+}
+
+[data-theme="light"] .map-layer-item:hover .map-layer-icon-box {
+  background: #ECFDF5;
+}
+
+[data-theme="light"] .map-layer-item:hover .map-layer-icon {
+  color: #059669;
+}
+
+[data-theme="light"] .map-layer-item.map-layer-item-active {
+  background: #ECFDF5;
+  border: 1.5px solid #059669;
+}
+
+[data-theme="light"] .map-layer-item.map-layer-item-active .map-layer-title {
+  color: #065F46;
+}
+
+[data-theme="light"] .map-layer-item.map-layer-item-active .map-layer-icon-box {
+  background: #059669;
+}
+
+[data-theme="light"] .map-layer-item.map-layer-item-active .map-layer-icon {
+  color: #FFFFFF;
+}
+
+/* 4. Framing Kanvas Peta */
+[data-theme="light"] .map-canvas-wrapper {
+  border-top-left-radius: 16px;
+  overflow: hidden;
+  box-shadow: inset 2px 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+[data-theme="light"] .map-canvas-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-top-left-radius: 16px;
+  box-shadow: inset 2px 2px 10px rgba(0, 0, 0, 0.12);
+  pointer-events: none;
+  z-index: 450;
+}
+
+/* Leaflet overrides (theme-aware) */
+.leaflet-container {
+  background: var(--bg-surface) !important;
+}
+.leaflet-control-zoom a {
+  background: var(--bg-elevated) !important;
+  color: var(--fg-1) !important;
+  border-color: var(--line-strong) !important;
+}
+.leaflet-popup-content-wrapper {
+  background: var(--bg-elevated) !important;
+  color: var(--fg-1) !important;
+  border-radius: 12px !important;
+  box-shadow: var(--shadow-pop) !important;
+}
+.leaflet-popup-tip {
+  background: var(--bg-elevated) !important;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--scrollbar-track); }
+::-webkit-scrollbar-thumb { background: var(--scrollbar-thumb); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--scrollbar-thumb-hover); }
+
+.custom-scrollbar::-webkit-scrollbar {
+  height: 3px;
+}
+
+/* MapControls slide-in animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

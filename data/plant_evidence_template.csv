@@ -1,0 +1,2 @@
+plant_id,nama,nama_latin,gbif_taxon_key,category,area,sun,soil,moisture,water_need,root_risk,invasive_risk,co2_min,co2_max,co2_methodology,source_url,evidence_level,validated_by,notes
+alstonia_scholaris,Pulai,Alstonia scholaris,,peneduh,"urban;desa","full sun;partial shade","fertile dark soil with rich organic matter","moderate moisture, normal soil moisture",medium,medium,low,20,80,"estimate range; needs source","https://api.gbif.org/v1/species/match?name=Alstonia%20scholaris",draft,, "Lengkapi dengan sumber agronomi/karbon"

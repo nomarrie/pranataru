@@ -1,0 +1,104 @@
+{
+  "model_type": "HistGradientBoostingRegressor",
+  "profile": "champion-tabular",
+  "features": [
+    "pm25_avg",
+    "pm25_max",
+    "pm25_min",
+    "pm25_std",
+    "ndvi_value",
+    "ndvi_trend",
+    "lst_celsius",
+    "water_occurrence",
+    "karhutla_risk",
+    "hour_of_day",
+    "day_of_week",
+    "reading_count_24h",
+    "area_type_urban",
+    "area_type_pantai",
+    "area_type_desa",
+    "area_type_hotel",
+    "area_type_hutan"
+  ],
+  "trained_at": "2026-11-08T14:09:25.217046",
+  "training_samples": 40000,
+  "test_samples": 10000,
+  "data_sources": [
+    "Synthetic bootstrap data",
+    "BMKG/GEE-ready feature schema"
+  ],
+  "metrics": {
+    "mae": 2.059,
+    "rmse": 2.579,
+    "r2": 0.96,
+    "status_accuracy": 0.964,
+    "high_priority_recall": 0.846
+  },
+  "feature_importance": {
+    "pm25_avg": 0.7221,
+    "lst_celsius": 0.1148,
+    "ndvi_value": 0.0716,
+    "karhutla_risk": 0.0527,
+    "area_type_urban": 0.0231,
+    "hour_of_day": 0.0099,
+    "area_type_hutan": 0.0023,
+    "water_occurrence": 0.0018,
+    "area_type_desa": 0.0008,
+    "pm25_max": 0.0002,
+    "pm25_std": 0.0002,
+    "pm25_min": 0.0002,
+    "day_of_week": 0.0002,
+    "ndvi_trend": 0.0001,
+    "reading_count_24h": 0.0001,
+    "area_type_pantai": 0.0,
+    "area_type_hotel": 0.0
+  },
+  "status_thresholds": {
+    "Rendah": "0-40",
+    "Sedang": "41-70",
+    "Tinggi": "71-100"
+  },
+  "champion_selection": {
+    "criterion": "lowest MAE, then lowest RMSE, then highest R2",
+    "leaderboard_file": "leaderboard.json"
+  },
+  "leaderboard": [
+    {
+      "rank": 1,
+      "model_type": "HistGradientBoostingRegressor",
+      "metrics": {
+        "mae": 2.059,
+        "rmse": 2.579,
+        "r2": 0.96,
+        "status_accuracy": 0.964,
+        "high_priority_recall": 0.846
+      },
+      "train_seconds": 0.46
+    },
+    {
+      "rank": 2,
+      "model_type": "ExtraTreesRegressor",
+      "metrics": {
+        "mae": 2.136,
+        "rmse": 2.679,
+        "r2": 0.957,
+        "status_accuracy": 0.962,
+        "high_priority_recall": 0.756
+      },
+      "train_seconds": 1.34
+    },
+    {
+      "rank": 3,
+      "model_type": "RandomForestRegressor",
+      "metrics": {
+        "mae": 2.146,
+        "rmse": 2.699,
+        "r2": 0.956,
+        "status_accuracy": 0.962,
+        "high_priority_recall": 0.731
+      },
+      "train_seconds": 7.48
+    }
+  ],
+  "notes": "Champion model selected from local scikit-learn candidates. Metrics are internal synthetic/bootstrap evaluation until real sensor/GEE data is collected."
+}

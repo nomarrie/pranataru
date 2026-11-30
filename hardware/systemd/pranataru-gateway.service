@@ -1,0 +1,17 @@
+[Unit]
+Description=PranaTaru PMS7003 Hardware Gateway
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=%i
+WorkingDirectory=/home/%i/pranataru
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /home/%i/pranataru/hardware/pranataru_gateway.py --config /home/%i/pranataru/hardware/.env.local
+Restart=always
+RestartSec=5
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,2 @@
+location_id,name,lat,lon,area_type,priority_label,label_reason,validated_by,validated_at,notes
+l-demo-001,Contoh Lokasi,-8.650000,115.216700,urban,Tinggi,"PM2.5 tinggi, NDVI rendah, dekat area padat","Nama Validator",2026-06-29,"Ganti baris ini dengan data lapangan"

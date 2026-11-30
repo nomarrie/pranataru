@@ -1,0 +1,605 @@
+informasi dari "Jurnal_Hutan_Lestari_2022_Vol10_No1_220-230.pdf" :
+
+| Tanaman         | Nama Latin              | Habitus     | Habitat                            | Adaptasi                                 | Manfaat                  | Data Iklim                |
+| --------------- | ----------------------- | ----------- | ---------------------------------- | ---------------------------------------- | ------------------------ | ------------------------- |
+| Cemara Laut     | Casuarina equisetifolia | Pohon       | Pantai                             | Tahan angin, penahan abrasi              | Agroforestry, konservasi | ❌ Tidak ada angka         |
+| Waru            | Hibiscus tiliaceus      | Pohon       | Pantai, dataran rendah, pegunungan | Pohon peneduh                            | Obat                     | ❌ Tidak ada angka         |
+| Pandan Laut     | Pandanus tectorius      | Pohon       | Pantai                             | Sangat toleran garam                     | Kerajinan, pangan        | ✅ pH 6-10, matahari penuh |
+| Ketapang        | Terminalia catappa      | Pohon       | Pantai hingga daratan              | Adaptasi luas                            | Antibakteri              | ❌ Tidak ada angka iklim   |
+| Wahong Laut     | Premna nauseosa         | Pohon       | Pantai                             | Tahan pasir dan batu                     | Obat                     | ❌                         |
+| Simpur          | Dillenia indica         | Pohon kecil | <1000 mdpl                         | Pioneer                                  | Antioksidan              | ✅ Elevasi                 |
+| Kamboja Laut    | Scaevola taccada        | Perdu       | Pantai berpasir                    | Pencegah erosi                           | Obat                     | ❌                         |
+| Lempuyang Wangi | Zingiber aromaticum     | Herba       | Tidak dijelaskan                   | -                                        | Herbal                   | ❌                         |
+| Katang-katang   | Ipomoea pes-caprae      | Herba       | Pantai                             | Tahan garam, suhu tinggi, nutrisi rendah | Penutup tanah            | ✅ Kondisi ekstrem         |
+| Legundi         | Vitex trifolia          | Herba       | Pantai                             | Mengikat pasir                           | Herbal                   | ❌                         |
+
+
+informasi dari "Jurnal_Penelitian_Hutan_Tanaman_Vol22_No1_2025_59-76.pdf" :
+
+| No | Nama Lokal | Nama Ilmiah | Lingkungan yang Sesuai | Penjelasan |
+|---|---|---|---|---|
+| 1 | Akasia | Acacia auriculiformis | Hindari area angin kencang (ketinggian 0-500 mdpl). | Masuk kategori "cukup sesuai" karena batangnya mudah patah/tumbang dan berpotensi menimbulkan alergi dari serbuk sari. |
+| 2 | Angsana | Pterocarpus indicus | Ketinggian 0-500 mdpl, curah hujan 1.200-2.000 mm/tahun. | Pohon dominan yang berfungsi sebagai pengontrol kelembaban, peneduh bertajuk tebal, penyerap polutan, serta mudah penanaman dan perawatannya. |
+| 3 | Asem jawa | Tamarindus indica | Ketinggian 0-500 mdpl. | Merupakan pohon penghasil buah yang mempercantik RTH serta bernilai ekonomi dan ekologi. |
+| 4 | Belimbing | Averrhoa carambola | Ketinggian 0-500 mdpl. | Merupakan pohon penghasil buah di RTH UMS. |
+| 5 | Beringin | Ficus benjamina | Ketinggian 0-500 mdpl. | Berfungsi sebagai pengontrol kelembaban udara, peneduh, dan penyerap polusi udara. |
+| 6 | Bintaro | Cerbera manghas | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 7 | Biola cantik | Ficus lyrata | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 8 | Bodhi | Ficus religiosa | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 9 | Bunga kupu-kupu | Bauhinia purpurea | Ketinggian 0-500 mdpl. | Berfungsi sebagai penyerap polutan dan memiliki nilai estetika dari bunganya yang cantik. |
+| 10 | Bunut | Ficus virens | Ketinggian 0-500 mdpl. | Berfungsi sebagai pengontrol kelembaban udara dan peneduh. |
+| 11 | Cempaka | Magnolia champaca | Ketinggian 0-500 mdpl. | Memiliki nilai estetika tinggi karena bunga yang mencolok, mekar musiman, dan habitus simetris. |
+| 12 | Dadap merah | Erythrina crista-galli | Ketinggian 0-500 mdpl. | Berfungsi untuk estetika karena memiliki kenampakan bunga yang cantik. |
+| 13 | Durian | Durio zibethinus | Jauh dari area kendaraan atau pejalan kaki. | Pohon buah dengan skor kesesuaian tinggi, namun memiliki buah besar yang berpotensi membahayakan jika jatuh. |
+| 14 | Duwet | Syzygium cumini | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 15 | Flamboyan | Delonix regia | Jauh dari area kendaraan atau pejalan kaki. | Memiliki nilai estetika dari bunganya, namun memiliki buah cukup besar yang berpotensi bahaya jika jatuh. |
+| 16 | Glodokan | Polyalthia longifolia | Toleran terhadap tanah miskin hara. | Peneduh, pengontrol kelembaban, penyerap polutan, tahan hama, dan akarnya tidak merusak infrastruktur. |
+| 17 | Jambu biji | Psidium guajava | Jauh dari jalan akses dan parkiran padat. | Pohon buah yang mampu menyerap timbal tinggi dari polusi kendaraan, sehingga harus dijauhkan dari sumber pencemar. |
+| 18 | Jati | Tectona grandis | Ketinggian 0-500 mdpl. | Kategori "cukup sesuai", memiliki keterbatasan adaptasi pada kondisi RTH tertentu. |
+| 19 | Kamboja | Plumeria rubra | Ketinggian 0-500 mdpl. | Kategori "cukup sesuai" karena daya serap air rendah, bukan penyerap polutan yang baik, tajuk kurang optimal, dan bergetah berbahaya. |
+| 20 | Karet kebo | Ficus elastica | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 21 | Keben | Barringtonia asiatica | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 22 | Kelengkeng | Dimocarpus longan | Ketinggian 0-500 mdpl. | Merupakan pohon penghasil buah dengan skor kesesuaian tinggi. |
+| 23 | Kenanga | Cananga odorata | Ketinggian 0-500 mdpl. | Memiliki fungsi estetika visual karena bunganya yang cantik dan habitus simetris. |
+| 24 | Kepoh | Sterculia foetida | Jauh dari area kendaraan atau pejalan kaki. | Pohon dengan buah besar yang berisiko jatuh dan membahayakan area di bawahnya. |
+| 25 | Kerai payung | Filicium decipiens | Ketinggian 0-500 mdpl. | Pengontrol kelembaban dan peneduh yang baik karena bertajuk tebal serta mudah dirawat. |
+| 26 | Kersen | Muntingia calabura | Penempatan strategis di dalam RTH. | Menghasilkan buah berukuran kecil yang berpotensi menarik datangnya hama. |
+| 27 | Ketapang | Terminalia catappa | Jauh dari polusi pekat; toleran suhu tinggi & kurang air. | Pohon dominan pengontrol kelembaban, peneduh, penyerap polutan, dan penyerap timbal (Pb). |
+| 28 | Ketapang kencana | Terminalia mantaly | Ketinggian 0-500 mdpl. | Jenis pohon dominan di Kampus 2 yang berfungsi sebagai peneduh dan pengontrol kelembaban udara. |
+| 29 | Kiacret | Spathodea campanulata | Ketinggian 0-500 mdpl. | Memberikan nilai estetika pada RTH karena memiliki bunga yang cantik. |
+| 30 | Kluwih | Madhuca longifolia | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 31 | Kordia | Cordia sebestena | Ketinggian 0-500 mdpl. | Tanaman estetika yang menghasilkan bunga-bunga indah. |
+| 32 | Lamtoro | Leucaena leucocephala | Penempatan strategis di dalam RTH. | Pohon berbuah kecil yang berisiko menarik hama. |
+| 33 | Licania | Licania tomentosa | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 34 | Mahoni daun besar | Swietenia macrophylla | Jauh dari area kendaraan atau pejalan kaki. | Peneduh dan penyerap polutan dengan skor kesesuaian tinggi, namun buahnya cukup besar berisiko jatuh. |
+| 35 | Mahoni daun kecil | Swietenia mahagoni | Ketinggian 0-500 mdpl. | Berfungsi baik sebagai peneduh dan penyerap polusi udara dengan skor tinggi. |
+| 36 | Mahua | Madhuca longifolia | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 37 | Mangga | Mangifera indica | Jauh dari sumber pencemar timbal (jalan/parkir). | Pohon buah berskor tinggi dan mampu menyerap timbal, namun buahnya cukup besar berisiko bahaya saat jatuh. |
+| 38 | Matoa | Melia azedarach / Pometia pinnata | Ketinggian 0-500 mdpl. | Merupakan pohon penghasil buah di RTH UMS. |
+| 39 | Mindi | Melia azedarach | Ketinggian 0-500 mdpl. | Pohon yang memiliki kemampuan efektif menyerap polutan udara dengan skor kesesuaian paling tinggi. |
+| 40 | Nangka | Artocarpus heterophyllus | Jauh dari area kendaraan atau pejalan kaki. | Pohon buah berskor tinggi; harus disesuaikan penempatannya agar buah besarnya tidak jatuh menimpa kendaraan. |
+| 41 | Nyamplung | Calophyllum inophyllum | Ketinggian 0-500 mdpl. | Masuk dalam kategori "cukup sesuai", dengan fungsi ekologis yang mungkin tidak seoptimal pohon lainnya. |
+| 42 | Pinus / Tusam | Pinus merkusii | Hindari kekurangan air ekstrem dan angin kencang. | Kategori "cukup sesuai" karena batangnya mudah patah/tumbang dan tajuknya tidak terlalu tebal; berfungsi penyerap polutan. |
+| 43 | Pronojiwo | Kopsia arborea | Ketinggian 0-500 mdpl. | Memberikan fungsi estetika berkat keunikan visual dari warna buahnya. |
+| 44 | Pucuk merah | Syzygium myrtifolium | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 45 | Randu | Salmalia malabarica | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 46 | Sapu tangan | Cynometra browneoides | Ketinggian 0-500 mdpl. | Memberikan nilai estetika tinggi berkat keunikan bentuk dan warna daun mudanya. |
+| 47 | Sawo | Manilkara zapota | Ketinggian 0-500 mdpl. | Merupakan pohon penghasil buah; masuk kategori "cukup sesuai" di Kampus 2. |
+| 48 | Sawo kecik | Chrysophyllum cainito | Ketinggian 0-500 mdpl. | Merupakan pohon berbuah; tergolong "cukup sesuai". |
+| 49 | Sirsak | Annona muricata | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 50 | Sosis | Kigelia africana | Jauh dari area kendaraan atau pejalan kaki. | Tergolong "cukup sesuai"; memiliki buah berukuran besar yang sangat berpotensi membahayakan bila jatuh. |
+| 51 | Srikaya | Annona squamosa | Ketinggian 0-500 mdpl. | Merupakan pohon penghasil buah di lingkungan RTH UMS. |
+| 52 | Sukun | Artocarpus altilis | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH. |
+| 53 | Tabebuya | Tabebuia rosea & Tabebuia aurea | Ketinggian 0-500 mdpl. | Pohon dengan estetika visual luar biasa karena bunga mekar musiman yang mencolok serta habitus simetris. |
+| 54 | Tanjung | Mimusops elengi | Ketinggian 0-500 mdpl. | Pohon dominan, peneduh, pengatur kelembaban, dan penyerap polutan; memperoleh skor kesesuaian paling tinggi. |
+| 55 | Trembesi | Samanea saman | Ketinggian 0-500 mdpl. | Berfungsi dengan baik sebagai pengontrol kelembaban udara dan peneduh. |
+| 56 | Wijaya kusuma | Ceodes grandis | Ketinggian 0-500 mdpl. | Masuk dalam kategori sesuai sebagai penyusun RTH (Berdasarkan Tabel 6, terdapat juga Polyscias guilfoylei / Walisongo di wilayah RTH). |
+
+
+informasi dari "Jurnal_Biologi_Indonesia_Vol10_No2_2014_149-158.pdf" :
+
+| No | Nama Lokal | Nama Ilmiah | Lingkungan yang Sesuai | Penjelasan |
+|---|---|---|---|---|
+| 1 | Angsana | Pterocarpus indicus | Pinggir jalan raya atau taman kota. | Perawakan tinggi dan rindang; daya serap $CO_{2}$ tingkat sedang ($12,79~\mu mol/m^2/detik$). |
+| 2 | Bintaro | Cerbera manghas | Area yang jauh dari lalu lintas kendaraan/pejalan kaki. | Daya serap $CO_{2}$ tinggi ($16,42~\mu mol/m^2/detik$). Buah sebesar bola tenis yang berbahaya jika jatuh dan mengandung racun Cardiac glycoside. |
+| 3 | Biola cantik | Ficus lyrata | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ tingkat sedang; memiliki daun yang cukup tebal (0,42 mm). |
+| 4 | Bisbul | Diospyros discolor | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ tingkat rendah ($\le9,9~\mu mol/m^2/detik$); memiliki tebal daun 0,37 mm. |
+| 5 | Bunga Sapu Tangan | Maniltoa grandiflora | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ sangat rendah ($7,89~\mu mol/m^2/detik$), namun kandungan klorofilnya tinggi. |
+| 6 | Burahol | Stelechocarpus burahol | Taman kota dan pinggir jalan. | Memiliki tingkat laju penyerapan $CO_{2}$ paling rendah dibandingkan seluruh jenis lainnya ($7,16~\mu mol/m^2/detik$). |
+| 7 | Cempaka | Magnolia champaca | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ tingkat sedang; memiliki kandungan klorofil yang tinggi. |
+| 8 | Dadap | Erythrina crista-galli | Area yang terlindung dari terpaan angin kencang. | Daya serap $CO_{2}$ tinggi ($16,38~\mu mol/m^2/detik$). Batang medium yang lunak dan mudah patah, berduri, keawetan rendah, serta rentan jamur dan rayap. |
+| 9 | Damar | Agathis alba | Taman kota dan pinggir jalan. | Serapan $CO_{2}$ sangat rendah, namun memiliki daun paling tebal (0,46 mm) dan klorofil tertinggi (55,68 SPAD). |
+| 10 | Daun kupu kupu | Bauhinia purpurea | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ masuk dalam kategori tingkat sedang ($14,57~\mu mol/m^2/detik$). |
+| 11 | Glodogan tiang | Polyalthia longifolia | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ masuk dalam kategori tingkat sedang. |
+| 12 | Kayu Manis | Cinnamomum burmanni | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ masuk dalam kategori tingkat rendah. |
+| 13 | Kecrutan | Spathodea campanulata | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ masuk dalam kategori tingkat sedang. |
+| 14 | Kenari | Canarium indicum | Pinggir jalan raya atau taman kota. | Perawakan tinggi dan rindang; daya serap $CO_{2}$ tingkat rendah ($9,39~\mu mol/m^2/detik$). |
+| 15 | Kenitu | Chrysophyllum cainito | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ tingkat sedang; memiliki daun tebal (0,37 mm) dan klorofil tinggi (51,53 SPAD). |
+| 16 | Kersen | Muntingia calabura | Hindari jalan raya dengan arus kendaraan tinggi/besar (truk dan bus). | Serapan $CO_{2}$ tertinggi ($23,92~\mu mol/m^2/detik$). Kanopi seperti payung, buah kecil disukai burung; batangnya rendah (3-6 m) dan banyak cabang yang bisa menghalangi jalan. |
+| 17 | Ketapang | Terminalia catappa | Taman kota dan pinggir jalan. | Daya serap $CO_{2}$ masuk dalam kategori tingkat sedang. |
+| 18 | Mahoni | Swietenia macrophylla | Pinggir jalan raya atau taman kota. | Perawakan tinggi dan rindang; daya serap $CO_{2}$ tingkat rendah ($8,30~\mu mol/m^2/detik$). |
+| 19 | Sawo Kecik | Manilkara kauki | Taman kota dan pinggir jalan. | Serapan $CO_{2}$ rendah, namun memiliki daun tebal (0,40 mm) dan kandungan klorofil yang tinggi. |
+| 20 | Tanjung | Mimusops elengi | Pinggir jalan raya atau taman kota. | Umum ditanam karena perawakannya yang tinggi dan rindang; memiliki daya serap $CO_{2}$ rendah ($8,72~\mu mol/m^2/detik$). |
+| 21 | Trembesi | Albizia saman | Jauh dari aspal atau struktur jalan yang mudah rusak. | Daya serap $CO_{2}$ tinggi ($15,87~\mu mol/m^2/detik$); tajuk payung rimbun, batang kuat dan tahan rayap, tetapi perakarannya dapat merusak jalan raya. |
+
+
+informasi dari "Jurnal_Al-Azhar_Indonesia_Sains_Teknologi_Vol2_No4_2014.pdf" :
+
+| No | Nama Lokal | Nama Ilmiah | Lingkungan yang Sesuai | Penjelasan |
+|---|---|---|---|---|
+| 1 | Majegau | Dysoxylum caulostachyum | Pinggir danau (1.150 mdpl) hingga pekarangan rumah (320 mdpl). | Tanaman target dengan status Genting. Di habitat hutan Buyan, pohon ini tumbuh bersama pohon Peji dan Cemara Geseng. |
+| 2 | Kaliasem | Eugenia polycephala | Pinggir kali dan jalan desa di ketinggian 600 mdpl dengan kelerengan 25°. | Tanaman target dengan status Jarang. Ditemukan di area yang dikeramatkan. |
+| 3 | Rijasa | Elaeocarpus grandiflorus | Pinggir danau di ketinggian 1.110 mdpl dengan kelerengan 15°. | Tanaman target dengan status Jarang. Berhasil didapatkan berdasarkan informasi wawancara penduduk lokal. |
+| 4 | Kemoning | Murraya paniculata | Tepi areal persawahan di ketinggian 320 mdpl dengan kelerengan 10°. | Tanaman target dengan status Langka. |
+| 5 | Tulak | Schefflera elliptica | Area tepian danau di ketinggian 1.150 mdpl dengan kelerengan 10°. | Tanaman target dengan status Jarang. Ditemukan hidup berdekatan dengan pohon Rauvolfia, Laportea, serta Mescereh midtia. |
+| 6- | Hibiscus sp.Pinggir danau Buyan (1.190 mdpl, kelerengan 10°) | - | -. | Dikoleksi dari hutan TWA Buyan-Tamblingan. |
+| 7 | Damar | Agathis dammara | Pinggir hutan (1.200 mdpl, kelerengan 10°). | Dikoleksi berupa 5 material stek. |
+| 8- | Rauvolfia javanica | Pinggir hutan (1.150 mdpl) | -. | Dikoleksi berupa 5 material stek. |
+| 9- | Toona sureni | Dalam interior hutan (1.150 mdpl, kelerengan 20°) | -. | Tumbuh sebagai pohon di kawasan TWA Buyan-Tamblingan. |
+| 10- | Malaxis sp.Lantai hutan (1.220 mdpl) | - | -. | Merupakan jenis anggrek terestrial. |
+| 11- | Wrightia riligiosa | Pinggir sawah (320 mdpl, kelerengan 10°) | -. | Ditemukan dan dikoleksi di Desa Sudaji. |
+| 12- | Garcinia dulcis | Pekarangan rumah (320 mdpl) | -. | Ditemukan dan dikoleksi di Desa Sudaji. |
+| 13- | Bulbophyllum angustifolium | Dalam hutan (1.150 mdpl, kelerengan 20°) | -. | Merupakan jenis anggrek epifit. |
+| 14- | Pholydota carnea | Dalam hutan Danau Tamblingan (1.150 mdpl, kelerengan 20°) | -. | Merupakan jenis anggrek epifit. |
+| 15- | Alpinia galanga | Area tegalan (100 mdpl, kelerengan 10°) | -. | Memiliki habitus rumpun; dikoleksi menggunakan material umbi. |
+| 16- | Vanda limbatta | Area tegalan (100 mdpl, kelerengan 10°) | -. | Merupakan jenis anggrek epifit yang dikoleksi dari Desa Sari Mekar. |
+| 17- | Dendrobium virardii | Area tegalan (100 mdpl, kelerengan 10°) | -. | Merupakan jenis anggrek epifit yang dikoleksi dari Desa Sari Mekar. |
+| 18 | Sengon | Albizia falcataria | Dalam hutan Danau Buyan (1.150 mdpl, kelerengan 20°). | Jenis ini sangat diminati penduduk lokal untuk kegiatan reboisasi karena dapat dipanen dalam waktu 8-10 tahun dan mampu memfiksasi nitrogen di tanah. |
+
+
+informasi dari "Jurnal_Strategi_Pelestarian_Tanaman_Obat_Perspektif_Budaya_Unud.pdf":
+
+| No | Nama Lokal (Bali) | Nama Ilmiah (Latin) | Lingkungan yang Sesuai | Penjelasan |
+|---|---|---|---|---|
+| 1 | Adas | Foeniculum vulgare Mill.Area rumah tangga / pekarangan | -. | Tanaman obat yang sudah langka di perkotaan, dimanfaatkan sebagai tanaman hias. |
+| 2 | Andong / Honjuang | Cordyline fruticosa A.Chev.Sangat populer di pekarangan rumah tangga | -. | Ditanam sebagai tanaman hias yang juga berfungsi sebagai tanaman obat. |
+| 3 | Anggur laut | Coccoloba uvifera L.Area taman hotel berbintang | -. | Termasuk tanaman langka yang sengaja ditanam sebagai penghias hotel. |
+| 4 | Alamanda | Allamanda cathartica L.Taman hotel berbintang | -. | Merupakan tanaman hias yang sangat populer ditanam di lingkungan perhotelan. |
+| 5 | Badung(Tidak disebutkan spesifik) | Taman hotel berbintang | -. | Tanaman obat langka yang berhasil diselamatkan melalui penanaman di hotel. |
+| 6 | Bergu | Rhapis excelsa | Taman hotel berbintang. | Memiliki aura magis protektif; sangat ditakuti oleh kekuatan negatif / ilmu hitam. |
+| 7 | Cemara | Casuarina equisetifolia | Area perkantoran pemerintah. | Populer digunakan sebagai tanaman hias dan peneduh di lingkungan kantor. |
+| 8 | Dapdap (Dedap) | Erythrina hypaphorus BOERL.Pekarangan rumah (penempatan khusus) | -. | Dikenal sebagai "kayu sakti" bernilai magis protektif untuk menangkal ilmu hitam. |
+| 9 | Ikuh lutung bang | Acalypha hispida (Ekor kera) | Median jalan raya. | Tanaman berpenampilan menarik (bernilai ekonomis) yang langka, dipakai sebagai penghias jalan. |
+| 10 | Jahe / Jahe bang | Zingiber officinale Rosc.Area rumah tangga / pekarangan | -. | Bumbu masak; memiliki aura magis anti-ilmu hitam yang dapat melindungi pekarangan. |
+| 11 | Jaum-jaum (Siantan) | Ixora stricta Roxb.Median jalan raya | -. | Sangat populer ditanam sebagai tanaman hias fungsional di tengah jalan raya. |
+| 12 | Jepun (Kamboja) | Plumeria acutifolia Poir.Rumah tangga, area kantor, dan median jalan | -. | Tanaman hias paling populer yang mendominasi berbagai lokasi penempatan. |
+| 13 | Kayu saputangan | Maniltoa grandiflora | Area perkantoran pemerintah. | Tanaman langka yang ditanam sebagai peneduh, ditemukan di kantor Gubernur dan kampus. |
+| 14 | Keladi (Talas) | Colocasia esculenthum Schott.Pekarangan rumah tangga | -. | Tanaman obat yang juga dimanfaatkan sebagai bahan makanan pengganti atau sayur. |
+| 15 | Kelor | Moringa oleifera Lamk.Pekarangan rumah tangga | -. | Sayur dan obat; dahan/kayunya diyakini sebagai alat pembunuh ular yang paling ampuh. |
+| 16 | Nangka | Artocarpus heterophyllus Lmk.Pekarangan rumah (hindari area tertentu) | -. | Sayur/buah; dipercaya mengundang ilmu hitam jika ditanam di posisi yang salah (sebagai tempat rapat gaib). |
+| 17 | Nyuh (Kelapa Gading) | Cocos nucifera L.Pekarangan rumah tangga | -. | Seluruh bagiannya (daun, buah, bunga) bermakna suci; lidi daunnya berfungsi sebagai senjata melawan ilmu hitam. |
+| 18 | Padma (Teratai) | Nelumbio nelumbum L.Area perairan/kolam di berbagai lokasi | -. | Sangat populer sebagai tanaman air bernilai ekonomi dan estetika tinggi. |
+| 19 | Pisang | Musa paradisiaca L.Pekarangan rumah (area luar) | -. | Tanaman merugikan jika ditanam terlalu dekat; dipercaya mengundang energi negatif/jadi-jadian. |
+| 20 | Puring | Codiacum variegatum | Area telajakan (depan pekarangan rumah). | Tanaman hias yang sangat populer untuk ditanam di luar batas tembok rumah. |
+| 21 | Rijasa | Elaeocarpus grandiflorus Smith.Area telajakan rumah dan hotel berbintang | -. | Merupakan tanaman langka yang berhasil diselamatkan lewat fungsinya sebagai tanaman hias. |
+| 22 | Tingulun(Tidak disebutkan spesifik) | Area rumah tangga / pekarangan.  Tanaman obat langka; juga sering dimanfaatkan sebagai penyedap makanan. 23Ilalang | Imperata cylindricaKawasan perkotaan. | Tanaman obat yang dialihfungsikan sebagai tanaman hias. |
+| 24 | Bodi | Ficus rumphii | Kawasan perkotaan. | Tanaman obat yang dimanfaatkan untuk penghijauan. |
+| 25 | Angsana | Pterocarpus indicus | Kawasan perkotaan. | Ditanam sebagai tanaman hias dan peneduh. |
+| 26 | Anggrek | Dendrobium/Vanda | Kawasan perkotaan. | Tanaman hias populer di pekarangan. |
+| 27 | Anggur | Vitis vinifera | Kawasan perkotaan. | Tanaman buah dan hias. |
+| 28 | Asam | Tamarinda indica | Kawasan perkotaan. | Ditanam sebagai peneduh fungsional. |
+| 29 | Bagu (Meninjo) | Gnetum gnemon | Kawasan perkotaan. | Tanaman fungsional bahan pangan dan obat. |
+| 30 | Bakung | Crinum asiaticum | Kawasan perkotaan. | Dimanfaatkan sebagai tanaman hias lanskap. |
+| 31 | Bama (Daun encok) | Plumbago zeylanica | Kawasan perkotaan. | Tanaman obat yang dijadikan penghias. |
+| 32 | Bawang-bawangan | Zephyranthus candida | Kawasan perkotaan. | Ditanam untuk keasrian area sekitar. |
+| 33 | Bayem | Amaranthus retroflexus | Kawasan perkotaan. | Tanaman obat yang berakar dari pemanfaatannya sebagai bahan sayuran. |
+| 34 | Bayem dui | Amaranthus spinosus | Kawasan perkotaan. | Dimanfaatkan sebagai bahan sayuran dan obat. |
+| 35 | Bekul (Bidara laut) | Zizyphus jujube | Kawasan perkotaan. | Tanaman obat pelengkap taman hias. |
+| 36 | Biah-biah (Genjer) | Monochoria vaginalis | Kawasan perkotaan. | Tanaman hias air. |
+| 37 | Bingin (Beringin) | Ficus benjamina | Kawasan perkotaan. | Tanaman peneduh dengan nilai pelestarian tinggi. |
+| 38 | Braksok | Dracaena | Kawasan perkotaan. | Tanaman hias fungsional obat. |
+| 39 | Brojo-lintang | Belamcanda chinensis | Kawasan perkotaan. | Tanaman hias pekarangan. |
+| 40 | Buah (Pinang) | Areca catechu | Kawasan perkotaan. | Ditanam di area luar sebagai tanaman obat dan hias. |
+| 41 | Bunga desember | Haemanthus multiflorus | Kawasan perkotaan. | Tanaman hias musiman. |
+| 42 | Bunut | Ficus pilosa | Kawasan perkotaan. | Tanaman peneduh fungsional. |
+| 43 | Bunga racun | Euphorbia pulcherrima | Kawasan perkotaan. | Digunakan sebagai ornamen taman. |
+| 44 | Bunut bulu | Ficus drupacea | Kawasan perkotaan. | Tanaman hias peneduh. |
+| 45 | Dukut (Kadaka) | Asplenium nidus | Kawasan perkotaan. | Tanaman paku yang digunakan sebagai hiasan taman. |
+| 46 | Duren (Durian) | Durio zibathinus | Kawasan perkotaan. | Ditanam untuk buah dan peneduh. |
+| 47 | Canging | Erythrina ovalifolia | Kawasan perkotaan. | Tanaman fungsional di area pekarangan. |
+| 48 | Camplung | Callophylum inophyllum | Kawasan perkotaan. | Tanaman peneduh jalan/taman. |
+| 49 | Cepaka (Cempaka) | Michelia champaca | Kawasan perkotaan. | Tanaman bunga untuk sarana upacara dan estetika. |
+| 50 | Crème (Ceremai) | Phylanthus acides | Kawasan perkotaan. | Dimanfaatkan buah dan khasiatnya sebagai obat. |
+| 51 | Cemcem (Kecemcem) | Spondias piñata | Kawasan perkotaan. | Tanaman hias berkhasiat obat. |
+| 52 | Coblong-coblongan | Pisonia alba | Kawasan perkotaan. | Penamaan didasari bentuk bunganya; dijadikan tanaman hias. |
+| 53 | Dagdag-se | Nothopanax cutellarium | Kawasan perkotaan. | Tanaman daun mangkok untuk hiasan. |
+| 54 | Gandarusa | Justicia gendarussa | Kawasan perkotaan. | Tanaman obat pekarangan. |
+| 55 | Gedang (Pepaya) | Carica papaya | Kawasan perkotaan. | Sayur/buah; diyakini mengundang ilmu hitam jika salah peletakan. |
+| 56 | Gempinis | Melia azedarach | Kawasan perkotaan. | Tanaman hias dan peneduh. |
+| 57 | Bunga kotok | Tagetes erecta | Kawasan perkotaan. | Bunga hiasan untuk upacara dan taman. |
+| 58 | Gebang | Corupha utan | Kawasan perkotaan. | Tanaman palem pelengkap lanskap. |
+| 59 | Isen (Lengkuas) | Alpina galanga | Kawasan perkotaan. | Berfungsi sebagai penyedap masakan pokok dan obat. |
+| 60 | Enau | Arenga pinnata | Kawasan perkotaan. | Tanaman fungsional obat dan hias. |
+| 61 | Jampi-jampi | Jatropha curcas | Kawasan perkotaan. | Tanaman jarak pagar. |
+| 62 | Jarak ubad | Ricinus communis | Kawasan perkotaan. | Tanaman obat utama yang dijadikan elemen taman. |
+| 63 | Juwuk (Jeruk) | Citrus bystrix | Kawasan perkotaan. | Penyedap dan tanaman berkhasiat medis. |
+| 64 | Kacret-kacretan | Spathodea campanulata | Kawasan perkotaan. | Tanaman berbunga penghias. |
+| 65 | Kapu-kapu | Pistia stratiotes | Kawasan perkotaan. | Tanaman hias media air. |
+| 66 | Kapuk (Randu) | Ceiba petandra | Kawasan perkotaan. | Ditanam sebagai ornamen peneduh. |
+| 67 | Kayu adeng | Lennea sp.Kawasan perkotaan | -. | Elemen estetika taman. |
+| 68 | Kayu jati | Guazuma ulmifolia | Kawasan perkotaan. | Tanaman hias fungsional. |
+| 69 | Kayu kesuna | Pseudocalymna alliaceum | Kawasan perkotaan. | Dinamai berdasarkan aroma/bentuk fungsionalnya. |
+| 70 | Kayu manis | Saurapus androgynus | Kawasan perkotaan. | Daun katu sebagai bahan sayuran dan obat. |
+| 71 | Kayu putih | Melaleuca leucadendron | Kawasan perkotaan. | Ditanam untuk diambil khasiat dan keindahannya. |
+| 72 | Kayu santen | Lannea grandis | Kawasan perkotaan. | Bagian dari pelestarian lanskap. |
+| 73 | Kayu sisih | Phyllanthus buxifolius | Kawasan perkotaan. | Elemen taman fungsional. |
+| 74 | Kayu sugih | Pleomeles | Kawasan perkotaan. | Tanaman obat pekarangan. |
+| 75 | Kayu tulak | Schefflera eliptica | Kawasan perkotaan. | Tanaman hias berkhasiat medis. |
+| 76 | Kayu urip | Euphorbia tirucali | Kawasan perkotaan. | Tanaman pembatas atau elemen lanskap. |
+| 77 | Kedondong | Spondias pinnata | Kawasan perkotaan. | Ditanam untuk diambil buah dan khasiatnya. |
+| 78 | Kedukduk | Melastoma efina | Kawasan perkotaan. | Tumbuhan berbunga yang memiliki nilai ekonomi tinggi sebagai hiasan. |
+| 79 | Kem (Rukam) | Flacourtia rukam | Kawasan perkotaan. | Ditanam di area luar rumah/kantor. |
+| 80 | Kembang kuning | Cassia glauca | Kawasan perkotaan. | Dinamakan langsung berdasarkan ciri fisik warna bunganya. |
+| 81 | Kembang kertas | Bougainvillea spectabilis | Kawasan perkotaan. | Tanaman hias berbunga yang sangat umum di perumahan. |
+| 82 | Kembang pagi | Portulaka grandiflora | Kawasan perkotaan. | Tanaman hamparan bunga. |
+| 83 | Kemoning | Murraya panicullata | Kawasan perkotaan. | Tanaman berbau wangi untuk ornamen. |
+| 84 | Jure | Nerium indicum | Kawasan perkotaan. | Pelengkap taman hias luar. |
+| 85 | Benalu | Scurrula atropurpurea | Kawasan perkotaan. | Dipertahankan karena memiliki fungsi obat. |
+| 86 | Kepohpoh | Buchanania arborescens | Kawasan perkotaan. | Bagian dari keragaman tanaman hias. |
+| 87 | Tembelekan | Lamtana camara | Kawasan perkotaan. | Tanaman obat dengan bunga cerah pelengkap taman. |
+| 88 | Ketela pohon | Manihot esculenta | Kawasan perkotaan. | Tanaman pangan/obat pokok keluarga. |
+| 89 | Daun kentut | Paedoria foetida | Kawasan perkotaan. | Tanaman obat berbau khas yang dilestarikan. |
+| 90 | Kesisat | Pouzolzia petandra | Kawasan perkotaan. | Tanaman hias ruangan luar. |
+| 91 | Ketapang | Terminalia catappa | Kawasan perkotaan. | Peneduh yang cocok untuk ruang luas. |
+| 92 | Kuang | Ficus superba | Kawasan perkotaan. | Ditanam untuk lanskap penghijauan. |
+| 93 | Kumis kucing | Orthosiphon spicatus | Kawasan perkotaan. | Tanaman obat ginjal yang banyak menghias taman. |
+| 94 | Kuping gajah | Anthurium crystallinum | Kawasan perkotaan. | Tanaman hias pot fungsional. |
+| 95 | Lempeni | Ardisia humillis | Kawasan perkotaan. | Tanaman hias berkhasiat obat. |
+| 96 | Limau | Citrus maxima | Kawasan perkotaan. | Ditanam untuk dikonsumsi buah dan daunnya. |
+| 97 | Ligundi | Vitex trifolia | Kawasan perkotaan. | Tanaman obat pengusir nyamuk fungsional. |
+| 98 | Lidah buaya | Aloe vera | Kawasan perkotaan. | Ditanam luas dalam pot atau area kebun rumah. |
+| 99 | Lili paris | Chlorophytum comosum | Kawasan perkotaan. | Tanaman hias dekorasi. |
+| 100 | Lontar | Borassus flabelliter | Kawasan perkotaan. | Peneduh serta bahan budaya dan sarana lontar medis. |
+| 101 | Majagau | Dysoxylum caulostachyum | Kawasan perkotaan. | Tumbuhan upacara yang dilestarikan. |
+| 102 | Manas (Nenas) | Ananas comusus | Kawasan perkotaan. | Dimanfaatkan buah manisnya serta perasan obat. |
+| 103 | Melati jepang | Pseuderantheum diversifolium | Kawasan perkotaan. | Tanaman estetika berbunga. |
+| 104 | Menuh (Melati) | Jasminum sambae | Kawasan perkotaan. | Bunga untuk keperluan upacara Bali dan parfum taman. |
+| 105 | Merak | Caesalpinia pulcherrima | Kawasan perkotaan. | Ditanam karena bunganya yang sangat mencolok. |
+| 106 | Miana | Coleus atropurpureus | Kawasan perkotaan. | Tanaman hias obat. |
+| 107 | Nenas kerang | Rhoeo discolor | Kawasan perkotaan. | Tanaman hamparan warna ungu sebagai batas taman. |
+| 108 | Nyambu | Eugenia aquea | Kawasan perkotaan. | Pohon jambu air; sangat merugikan/mengundang mahluk gaib jika salah tanam. |
+| 109 | Oho (Burahol) | Stelechocarpus burahol | Kawasan perkotaan. | Pohon penghijauan obat. |
+| 110 | Padang belulang | Eleusine indica | Kawasan perkotaan. | Rumput hias dan penutup tanah yang berfungsi medis. |
+| 111 | Padang teki | Cyperus rotundus | Kawasan perkotaan. | Dimanfaatkan sebagai penutup tanah dan obat urolitiasis. |
+| 112 | Pakis | Cycas rumphii | Kawasan perkotaan. | Ornamen bernilai tinggi pada lanskap hotel/kantor. |
+| 113 | Palem kuning | Chrysalidocarpus lutescens | Kawasan perkotaan. | Tanaman populer penghias jalan dan taman. |
+| 114 | Palm ekor tupai | Wodyetia bifurcata | Kawasan perkotaan. | Tanaman estetika penambah kesan mewah/asri. |
+| 115 | Palm kipas | Livistone chinensis | Kawasan perkotaan. | Elemen dekoratif utama di area luar. |
+| 116 | Palm bambu | Chamaedorea sp.Kawasan perkotaan | -. | Tanaman peneduh hias. |
+| 117 | Pandan | Pandanus tectorius | Kawasan perkotaan. | Tanaman bahan anyaman/upacara yang dijadikan hiasan. |
+| 118 | Pandan arum | Pandanus amaryllifolia | Kawasan perkotaan. | Penambah aroma makanan dan bahan pewarna alami. |
+| 119 | Parigata | Bougainville sp.Kawasan perkotaan | -. | Bunga pot / merambat fungsional pelindung. |
+| 120 | Peji | Caryota plumosa | Kawasan perkotaan. | Palem ekor ikan sebagai bagian dari lanskap tropis. |
+| 121 | Pidpid | Pteris tremula | Kawasan perkotaan. | Pakis keriting hias. |
+| 122 | Pis-pisan | Polypodium nummulari golius | Kawasan perkotaan. | Tanaman langka dengan penampilan menarik yang tinggi nilai ekonomisnya. |
+| 123 | Lidah mertua | Sansevieria trifasciata | Kawasan perkotaan. | Tanaman hias daun tangguh filter udara. |
+| 124 | Flamboyan | Delonix regia | Kawasan perkotaan. | Peneduh lanskap berbunga musiman. |
+| 125 | Mangga | Mangifera indica | Kawasan perkotaan. | Ditanam luas sebagai buah meja, sayur muda, dan peneduh. |
+| 126 | Kembang sepatu | Hibiscus rosa sinensis | Kawasan perkotaan. | Ornamen pagar dan upacara. |
+| 127 | Pulai | Alstonia scholaris | Kawasan perkotaan. | Peneduh yang kulit kayunya memiliki khasiat farmakologis. |
+| 128 | Pule pandak | Rauwolfia serfintina | Kawasan perkotaan. | Obat herbal yang ditanam secara konvensional. |
+| 129 | Pungut | Streblus asper | Kawasan perkotaan. | Bagian dari pelestarian flora lokal. |
+| 130 | Pronojiwo | Euchresta horsfildii | Kawasan perkotaan. | Tanaman obat keluarga (TOGA) pekarangan. |
+| 131 | Rambutan | Nephelium sp.Kawasan perkotaan | -. | Penghasil buah fungsional kebun. |
+| 132 | Bunga kenop | Camphrena globosa | Kawasan perkotaan. | Penambah aksen taman berbunga ungu/merah. |
+| 133 | Sabo (Sawo) | Achras sapota | Kawasan perkotaan. | Ditanam karena naungan dan buahnya. |
+| 134 | Sambang barak | Exoecaria bicolor | Kawasan perkotaan. | Elemen pewarna taman berkhasiat medis. |
+| 135 | Samblung | Scindapsus aureus | Kawasan perkotaan. | Sirih belanda untuk hiasan merambat. |
+| 136 | Sambung tulang | Euphorbia turicalli | Kawasan perkotaan. | Obat urut/patah tulang yang ditanam vertikal. |
+| 137 | Sandat | Cananga odorayum | Kawasan perkotaan. | Bunga hiasan dan prasarana sembahyang. |
+| 138 | Sarggalangitracemosus Willd.Kawasan perkotaan | - | -. | Tanaman lanskap pekarangan pelestari botani. |
+| 139 | Sedap malam | Cestrum nocturnum | Kawasan perkotaan. | Dikenal dari aroma bunganya saat malam; diyakini obat penenang alami. |
+| 140 | Semanggi | Hydrocotyle sibthorpiolia | Kawasan perkotaan. | Penutup tanah fungsional daun medis. |
+| 141 | Sembung | Blumea balsamifera | Kawasan perkotaan. | Memiliki penampilan indah yang jadi incaran perias taman ekonomis. |
+| 142 | Sente | Alocasia marorrhiza | Kawasan perkotaan. | Tanaman aroid besar untuk estetika eksotis. |
+| 143 | Silik (Srikaya) | Annona squamosa | Kawasan perkotaan. | Obat pencernaan dan buah konsumsi. |
+| 144 | Simbar menjangan | Platycerium bifurcatum | Kawasan perkotaan. | Dinamai karena bentuk daunnya mirip tanduk rusa; tinggi nilai ekonominya. |
+| 145 | Singapor (Talok) | Muntingia calabura | Kawasan perkotaan. | Tumbuh baik sebagai peneduh rindang berbuah ceri lokal. |
+| 146 | Siulan (Pacar cina) | Aglaia odorata | Kawasan perkotaan. | Bunga wangi untuk teh/obat hias. |
+| 147 | Sotong | Psidium guajava | Kawasan perkotaan. | Tanaman jambu biji; dihindari ditanam asal-asalan karena mengundang kekuatan magis/rapat roh halus. |
+| 148 | Srigading | Nyctanthes arbortristis | Kawasan perkotaan. | Obat herbal yang berbunga indah. |
+| 149 | Star (Sirsak) | Annona muricata | Kawasan perkotaan. | Daunnya sebagai komoditi obat populer pekarangan. |
+| 150 | Sri rejeki | Aglaonema commulatum | Kawasan perkotaan. | Tanaman pot ruang/balkon perumahan. |
+| 151 | Suga (Cabai) | Capsicum annuum | Kawasan perkotaan. | Tanaman fungsional kuliner. |
+| 152 | Tasbih | Canna indica | Kawasan perkotaan. | Ditanam dalam rumpun sebagai hiasan taman. |
+| 153 | Sukun | Artocarpus altilis | Kawasan perkotaan. | Ditanam luas sebagai penyedia karbohidrat & peneduh. |
+| 154 | Suplir | Adiantum capillus veneris | Kawasan perkotaan. | Tumbuhan paku estetika pot lanskap. |
+| 155 | Tabia bun | Pseudocalymna alliaceum | Kawasan perkotaan. | Tanaman cabai jawa yang dirambat sebagai penyedap. |
+| 156 | Tapak bela | Mussaenda pubescens | Kawasan perkotaan. | Bunga ornamen nusa indah pagar rumah. |
+| 157 | Tapak dara | Selaginella plana | Kawasan perkotaan. | Tanaman TOGA berbunga medis di pekarangan. |
+| 158 | Tapak liman | Elephantopus scaber | Kawasan perkotaan. | Tanaman herba menempel tanah pengobat luka. |
+| 159 | Tebel-tebel | Hoya macrophylla | Kawasan perkotaan. | Dinamai murni dari sifat morfologis daunnya yang tebal pelengkap lanskap. |
+| 160 | Temen (Daun ungu) | Graptophyllum pictum | Kawasan perkotaan. | Penghias batas warna-warni yang mengobati wasir. |
+| 161 | Temu | Curcuma | Kawasan perkotaan. | Obat rimpang hias untuk persediaan keluarga. |
+| 162 | Terong | Solanum melongena | Kawasan perkotaan. | Dimanfaatkan estetikanya sekaligus diolah daun/buahnya sbg sayur pelumat makanan. |
+| 163 | Tibah (Mengkudu) | Morinda citrifolia | Kawasan perkotaan. | Dikenal obat mujarab yang rimbun dedaunannya. |
+| 164 | Timbul | Artocarpus altilis | Kawasan perkotaan. | Sejenis sukun berkhasiat serat/makanan keluarga. |
+| 165 | Tiing (Bambu) | Bambusa sp.Kawasan perkotaan | -. | Bahan material arsitektur/taman berunsur religius Bali. |
+| 166 | Tui (Bunga pagoda) | Rafflesia fatma | Kawasan perkotaan. | Dinamakan "tui bang" dari warna merah bunganya. |
+| 167 | Waluh (Labu merah) | Cucurbita moschata | Kawasan perkotaan. | Tanaman pangan/sayuran rambat pagar. |
+| 168 | Waru | Hibiscus tiliaceus | Kawasan perkotaan. | Ditanam luas di area teduh pelindung pinggiran. |
+| 169 | Wijayakusuma | Epiphyllum oxypetalum | Kawasan perkotaan. | Mekar harum di malam hari bernilai spiritual tinggi. |
+| 170 | Cekuh (Kencur)(Tidak ditulis spesifik) | Kawasan perkotaan | -. | Bumbu makanan pokok pelumat pencernaan. |
+| 171 | Kunyit (Kunir)(Tidak ditulis spesifik) | Kawasan perkotaan | -. | Penyedap dan pewarna kuning alami sakral. |
+| 172 | Paya (Pare)(Tidak ditulis spesifik) | Kawasan perkotaan | -. | Bahan masakan pahit sayuran medis. |
+| 173 | Kesela (Ketela)(Tidak ditulis spesifik) | Kawasan perkotaan | -. | Pengganti makanan pokok penyambung hidup. |
+| 174 | Turi(Tidak ditulis spesifik) | Pekarangan rumah | -. | Pohon rimbun, namun sering mengundang / menjadi tempat rapat bagi kekuatan negatif ilmu hitam. |
+| 175 | Bawang(Tidak ditulis spesifik) | Kawasan perkotaan | -. | Pemanasan/bumbu dasar untuk ramuan. |
+| 176 | Kesuna (Dasun)(Tidak ditulis spesifik) | Kawasan perkotaan | -. | Elemen bawang putih/bumbu dalam ritual maupun kuliner pelengkap TH/TOGA. |
+
+
+
+seluruh tanaman yang ada di list:
+
+1. Cemara Laut(Casuarina equisetifolia)
+2. Waru(Hibiscus tiliaceus)
+3. Pandan Laut(Pandanus tectorius)
+4. Ketapang(Terminalia catappa)
+5. Wahong Laut(Premna nauseosa)
+6. Simpur(Dillenia indica)
+7. Kamboja Laut(Scaevola taccada)
+8. Lempuyang Wangi(Zingiber aromaticum)
+9. Katang-katang(Ipomoea pes-caprae)
+10. Legundi(Vitex trifolia)
+11. Akasia(Acacia auriculiformis)
+12. Angsana(Pterocarpus indicus)
+13. Asem jawa(Tamarindus indica)
+14. Belimbing(Averrhoa carambola)
+15. Beringin(Ficus benjamina)
+16. Bintaro(Cerbera manghas)
+17. Biola cantik(Ficus lyrata)
+18. Bodhi(Ficus religiosa)
+19. Bunga kupu-kupu(Bauhinia purpurea)
+20. Bunut(Ficus virens)
+21. Cempaka(Magnolia champaca)
+22. Dadap merah(Erythrina crista-galli)
+23. Durian(Durio zibethinus)
+24. Duwet(Syzygium cumini)
+25. Flamboyan(Delonix regia)
+26. Glodokan(Polyalthia longifolia)
+27. Jambu biji(Psidium guajava)
+28. Jati(Tectona grandis)
+29. Kamboja(Plumeria rubra)
+30. Karet kebo(Ficus elastica)
+31. Keben(Barringtonia asiatica)
+32. Kelengkeng(Dimocarpus longan)
+33. Kenanga(Cananga odorata)
+34. Kepoh(Sterculia foetida)
+35. Kerai payung(Filicium decipiens)
+36. Kersen(Muntingia calabura)
+37. Ketapang(Terminalia catappa)
+38. Ketapang kencana(Terminalia mantaly)
+39. Kiacret(Spathodea campanulata)
+40. Kluwih(Madhuca longifolia)
+41. Kordia(Cordia sebestena)
+42. Lamtoro(Leucaena leucocephala)
+43. Licania(Licania tomentosa)
+44. Mahoni daun besar(Swietenia macrophylla)
+45. Mahoni daun kecil(Swietenia mahagoni)
+46. Mahua(Madhuca longifolia)
+47. Mangga(Mangifera indica)
+48. Matoa(Melia azedarach / Pometia pinnata)
+49. Mindi(Melia azedarach)
+50. Nangka(Artocarpus heterophyllus)
+51. Nyamplung(Calophyllum inophyllum)
+52. Pinus / Tusam(Pinus merkusii)
+53. Pronojiwo(Kopsia arborea)
+54. Pucuk merah(Syzygium myrtifolium)
+55. Randu(Salmalia malabarica)
+56. Sapu tangan(Cynometra browneoides)
+57. Sawo(Manilkara zapota)
+58. Sawo kecik(Chrysophyllum cainito)
+59. Sirsak(Annona muricata)
+60. Sosis(Kigelia africana)
+61. Srikaya(Annona squamosa)
+62. Sukun(Artocarpus altilis)
+63. Tabebuya(Tabebuia rosea & Tabebuia aurea)
+64. Tanjung(Mimusops elengi)
+65. Trembesi(Samanea saman)
+66. Wijaya kusuma(Ceodes grandis)
+67. Angsana(Pterocarpus indicus)
+68. Bintaro(Cerbera manghas)
+69. Biola cantik(Ficus lyrata)
+70. Bisbul(Diospyros discolor)
+71. Bunga Sapu Tangan(Maniltoa grandiflora)
+72. Burahol(Stelechocarpus burahol)
+73. Cempaka(Magnolia champaca)
+74. Dadap(Erythrina crista-galli)
+75. Damar(Agathis alba)
+76. Daun kupu kupu(Bauhinia purpurea)
+77. Glodogan tiang(Polyalthia longifolia)
+78. Kayu Manis(Cinnamomum burmanni)
+79. Kecrutan(Spathodea campanulata)
+80. Kenari(Canarium indicum)
+81. Kenitu(Chrysophyllum cainito)
+82. Kersen(Muntingia calabura)
+83. Ketapang(Terminalia catappa)
+84. Mahoni(Swietenia macrophylla)
+85. Sawo Kecik(Manilkara kauki)
+86. Tanjung(Mimusops elengi)
+87. Trembesi(Albizia saman)
+88. Majegau(Dysoxylum caulostachyum)
+89. Kaliasem(Eugenia polycephala)
+90. Rijasa(Elaeocarpus grandiflorus)
+91. Kemoning(Murraya paniculata)
+92. Tulak(Schefflera elliptica)
+93. Hibiscus sp.(Hibiscus sp.)
+94. Damar(Agathis dammara)
+95. Rauvolfia javanica(Rauvolfia javanica)
+96. Toona sureni(Toona sureni)
+97. Malaxis sp.(Malaxis sp.)
+98. Wrightia riligiosa(Wrightia riligiosa)
+99. Garcinia dulcis(Garcinia dulcis)
+100. Bulbophyllum angustifolium(Bulbophyllum angustifolium)
+101. Pholydota carnea(Pholydota carnea)
+102. Alpinia galanga(Alpinia galanga)
+103. Vanda limbatta(Vanda limbatta)
+104. Dendrobium virardii(Dendrobium virardii)
+105. Sengon(Albizia falcataria)
+106. Adas(Foeniculum vulgare Mill.)
+107. Andong / Honjuang(Cordyline fruticosa A.Chev.)
+108. Anggur laut(Coccoloba uvifera L.)
+109. Alamanda(Allamanda cathartica L.)
+110. Badung(-)
+111. Bergu(Rhapis excelsa)
+112. Cemara(Casuarina equisetifolia)
+113. Dapdap (Dedap)(Erythrina hypaphorus BOERL.)
+114. Ikuh lutung bang(Acalypha hispida)
+115. Jahe / Jahe bang(Zingiber officinale Rosc.)
+116. Jaum-jaum (Siantan)(Ixora stricta Roxb.)
+117. Jepun (Kamboja)(Plumeria acutifolia Poir.)
+118. Kayu saputangan(Maniltoa grandiflora)
+119. Keladi (Talas)(Colocasia esculenthum Schott.)
+120. Kelor(Moringa oleifera Lamk.)
+121. Nangka(Artocarpus heterophyllus Lmk.)
+122. Nyuh (Kelapa Gading)(Cocos nucifera L.)
+123. Padma (Teratai)(Nelumbio nelumbum L.)
+124. Pisang(Musa paradisiaca L.)
+125. Puring(Codiacum variegatum)
+126. Rijasa(Elaeocarpus grandiflorus Smith.)
+127. Tingulun(-)
+128. Ilalang(Imperata cylindrica)
+129. Bodi(Ficus rumphii)
+130. Angsana(Pterocarpus indicus)
+131. Anggrek(Dendrobium/Vanda)
+132. Anggur(Vitis vinifera)
+133. Asam(Tamarinda indica)
+134. Bagu (Meninjo)(Gnetum gnemon)
+135. Bakung(Crinum asiaticum)
+136. Bama (Daun encok)(Plumbago zeylanica)
+137. Bawang-bawangan(Zephyranthus candida)
+138. Bayem(Amaranthus retroflexus)
+139. Bayem dui(Amaranthus spinosus)
+140. Bekul (Bidara laut)(Zizyphus jujube)
+141. Biah-biah (Genjer)(Monochoria vaginalis)
+142. Bingin (Beringin)(Ficus benjamina)
+143. Braksok(Dracaena)
+144. Brojo-lintang(Belamcanda chinensis)
+145. Buah (Pinang)(Areca catechu)
+146. Bunga desember(Haemanthus multiflorus)
+147. Bunut(Ficus pilosa)
+148. Bunga racun(Euphorbia pulcherrima)
+149. Bunut bulu(Ficus drupacea)
+150. Dukut (Kadaka)(Asplenium nidus)
+151. Duren (Durian)(Durio zibathinus)
+152. Canging(Erythrina ovalifolia)
+153. Camplung(Callophylum inophyllum)
+154. Cepaka (Cempaka)(Michelia champaca)
+155. Crème (Ceremai)(Phylanthus acides)
+156. Cemcem (Kecemcem)(Spondias piñata)
+157. Coblong-coblongan(Pisonia alba)
+158. Dagdag-se(Nothopanax cutellarium)
+159. Gandarusa(Justicia gendarussa)
+160. Gedang (Pepaya)(Carica papaya)
+161. Gempinis(Melia azedarach)
+162. Bunga kotok(Tagetes erecta)
+163. Gebang(Corupha utan)
+164. Isen (Lengkuas)(Alpina galanga)
+165. Enau(Arenga pinnata)
+166. Jampi-jampi(Jatropha curcas)
+167. Jarak ubad(Ricinus communis)
+168. Juwuk (Jeruk)(Citrus bystrix)
+169. Kacret-kacretan(Spathodea campanulata)
+170. Kapu-kapu(Pistia stratiotes)
+171. Kapuk (Randu)(Ceiba petandra)
+172. Kayu adeng(Lennea sp.)
+173. Kayu jati(Guazuma ulmifolia)
+174. Kayu kesuna(Pseudocalymna alliaceum)
+175. Kayu manis(Saurapus androgynus)
+176. Kayu putih(Melaleuca leucadendron)
+177. Kayu santen(Lannea grandis)
+178. Kayu sisih(Phyllanthus buxifolius)
+179. Kayu sugih(Pleomeles)
+180. Kayu tulak(Schefflera eliptica)
+181. Kayu urip(Euphorbia tirucali)
+182. Kedondong(Spondias pinnata)
+183. Kedukduk(Melastoma efina)
+184. Kem (Rukam)(Flacourtia rukam)
+185. Kembang kuning(Cassia glauca)
+186. Kembang kertas(Bougainvillea spectabilis)
+187. Kembang pagi(Portulaka grandiflora)
+188. Kemoning(Murraya panicullata)
+189. Jure(Nerium indicum)
+190. Benalu(Scurrula atropurpurea)
+191. Kepohpoh(Buchanania arborescens)
+192. Tembelekan(Lamtana camara)
+193. Ketela pohon(Manihot esculenta)
+194. Daun kentut(Paedoria foetida)
+195. Kesisat(Pouzolzia petandra)
+196. Ketapang(Terminalia catappa)
+197. Kuang(Ficus superba)
+198. Kumis kucing(Orthosiphon spicatus)
+199. Kuping gajah(Anthurium crystallinum)
+200. Lempeni(Ardisia humillis)
+201. Limau(Citrus maxima)
+202. Ligundi(Vitex trifolia)
+203. Lidah buaya(Aloe vera)
+204. Lili paris(Chlorophytum comosum)
+205. Lontar(Borassus flabelliter)
+206. Majagau(Dysoxylum caulostachyum)
+207. Manas (Nenas)(Ananas comusus)
+208. Melati jepang(Pseuderantheum diversifolium)
+209. Menuh (Melati)(Jasminum sambae)
+210. Merak(Caesalpinia pulcherrima)
+211. Miana(Coleus atropurpureus)
+212. Nenas kerang(Rhoeo discolor)
+213. Nyambu(Eugenia aquea)
+214. Oho (Burahol)(Stelechocarpus burahol)
+215. Padang belulang(Eleusine indica)
+216. Padang teki(Cyperus rotundus)
+217. Pakis(Cycas rumphii)
+218. Palem kuning(Chrysalidocarpus lutescens)
+219. Palm ekor tupai(Wodyetia bifurcata)
+220. Palm kipas(Livistone chinensis)
+221. Palm bambu(Chamaedorea sp.)
+222. Pandan(Pandanus tectorius)
+223. Pandan arum(Pandanus amaryllifolia)
+224. Parigata(Bougainville sp.)
+225. Peji(Caryota plumosa)
+226. Pidpid(Pteris tremula)
+227. Pis-pisan(Polypodium nummulari golius)
+228. Lidah mertua(Sansevieria trifasciata)
+229. Flamboyan(Delonix regia)
+230. Mangga(Mangifera indica)
+231. Kembang sepatu(Hibiscus rosa sinensis)
+232. Pulai(Alstonia scholaris)
+233. Pule pandak(Rauwolfia serfintina)
+234. Pungut(Streblus asper)
+235. Pronojiwo(Euchresta horsfildii)
+236. Rambutan(Nephelium sp.)
+237. Bunga kenop(Camphrena globosa)
+238. Sabo (Sawo)(Achras sapota)
+239. Sambang barak(Exoecaria bicolor)
+240. Samblung(Scindapsus aureus)
+241. Sambung tulang(Euphorbia turicalli)
+242. Sandat(Cananga odorayum)
+243. Sarggalangit(racemosus Willd.)
+244. Sedap malam(Cestrum nocturnum)
+245. Semanggi(Hydrocotyle sibthorpiolia)
+246. Sembung(Blumea balsamifera)
+247. Sente(Alocasia marorrhiza)
+248. Silik (Srikaya)(Annona squamosa)
+249. Simbar menjangan(Platycerium bifurcatum)
+250. Singapor (Talok)(Muntingia calabura)
+251. Siulan (Pacar cina)(Aglaia odorata)
+252. Sotong(Psidium guajava)
+253. Srigading(Nyctanthes arbortristis)
+254. Star (Sirsak)(Annona muricata)
+255. Sri rejeki(Aglaonema commulatum)
+256. Suga (Cabai)(Capsicum annuum)
+257. Tasbih(Canna indica)
+258. Sukun(Artocarpus altilis)
+259. Suplir(Adiantum capillus veneris)
+260. Tabia bun(Pseudocalymna alliaceum)
+261. Tapak bela(Mussaenda pubescens)
+262. Tapak dara(Selaginella plana)
+263. Tapak liman(Elephantopus scaber)
+264. Tebel-tebel(Hoya macrophylla)
+265. Temen (Daun ungu)(Graptophyllum pictum)
+266. Temu(Curcuma)
+267. Terong(Solanum melongena)
+268. Tibah (Mengkudu)(Morinda citrifolia)
+269. Timbul(Artocarpus altilis)
+270. Tiing (Bambu)(Bambusa sp.)
+271. Tui (Bunga pagoda)(Rafflesia fatma)
+272. Waluh (Labu merah)(Cucurbita moschata)
+273. Waru(Hibiscus tiliaceus)
+274. Wijayakusuma(Epiphyllum oxypetalum)
+275. Cekuh (Kencur)(-)
+276. Kunyit (Kunir)(-)
+277. Paya (Pare)(-)
+278. Kesela (Ketela)(-)
+279. Turi(-)
+280. Bawang(-)
+281. Kesuna (Dasun)(-)
+
+
+informasi dari "JURNAL RESTORASI GAMBUT & PENCEGAHAN KARHUTLA BRGM & LHK (2021-2023)" :
+
+| No | Nama Lokal | Nama Ilmiah | Lingkungan yang Sesuai | Penjelasan |
+|---|---|---|---|---|
+| 1 | Jelutung Rawa | Dyera polyphylla | Rawa gambut, dataran rendah terdegradasi, lahan rawan karhutla. | Pohon endemik rawa gambut dengan perakaran mengikat air tinggi. Efektif menjaga kelembapan gambut (rewetting) guna mencegah kebakaran bawah tanah (ground fire). |
+| 2 | Belangeran | Shorea balangeran | Lahan gambut kritis, area bekas kebakaran hutan, tanah masam. | Spesies pionir utama restorasi lahan pasca-karhutla. Sangat adaptif pada tanah masam dan genangan fluktuatif, mempercepat pemulihan tutupan tajuk hijau. |
+| 3 | Sukun | Artocarpus altilis | Batas perimeter hutan, kebun penyangga, area sekat bakar. | Sekat bakar hijau (green firebreak). Memiliki daun lebar bergetah tebal dengan kadar air tinggi dan tajuk rapat yang menghambat laju penjalaran lidah api. |
+| 4 | Geronggang | Cratoxylum arborescens | Hutan sekunder rawa gambut, tepian hutan bekas terbakar. | Pohon penyerap polutan partikulat dengan kemampuan regenerasi trubusan (sprouting) yang sangat cepat pasca-terpapar panas dan api karhutla. |
+| 5 | Nanas Hutan | Ananas comosus var. | Lapis bawah perimeter hutan, sekat bakar bawah tanah. | Tanaman sukulen penahan rambatan api bawah (understory barrier). Efektif memutus kesinambungan bahan bakar serasah kering di lantai hutan. |

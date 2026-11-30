@@ -1,0 +1,2 @@
+photo_id,location_id,file_path,area_type,soil,sunlight,moisture,ground,labeler,confidence,notes
+p-demo-001,l-demo-001,photos/example.jpg,urban,dry barren soil with no vegetation,direct bright sunlight shining on ground,moderate moisture,mostly bare ground,Nama Labeler,0.90,"Ganti baris ini dengan label foto lapangan"

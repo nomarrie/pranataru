@@ -1,0 +1,2 @@
+# Replaced with the installation user by hardware/install_pi.sh.
+__PRANATARU_USER__ ALL=(root) NOPASSWD: /usr/sbin/shutdown -h now
