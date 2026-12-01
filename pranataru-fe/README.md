@@ -1,10 +1,10 @@
 # PranaTaru Frontend
 
-Frontend PranaTaru adalah dashboard web untuk menampilkan hasil monitoring lingkungan, prioritas penghijauan, peta interaktif, rekomendasi tanaman, dan integrasi IoT. Modul ini adalah layar utama yang dilihat juri/user saat demo.
+Frontend PranaTaru adalah dashboard web untuk menampilkan hasil monitoring lingkungan, prioritas penghijauan, peta interaktif, rekomendasi tanaman, dan integrasi IoT.
 
 ## Peran dalam Sistem
 
-`pranataru-fe` berada di lapisan presentasi. Frontend tidak melakukan scoring utama sendiri; frontend membaca data dari backend dan AI server melalui proxy Vite:
+`pranataru-fe` berada di lapisan antarmuka (UI). Frontend tidak melakukan scoring utama sendiri; frontend membaca data dari backend dan AI server melalui proxy Vite:
 
 ```text
 Browser
@@ -90,7 +90,7 @@ pranataru-fe/
 │       ├── MapControls.jsx        # Kontrol layer/mode peta
 │       ├── MapSearchBox.jsx       # Search lokasi
 │       ├── Sidebar.jsx            # Navigasi utama
-│       ├── TutorialModal.jsx      # Onboarding demo
+│       ├── TutorialModal.jsx      # Panduan awal pengguna
 │       └── ContextualHelp.jsx     # Bantuan per halaman
 ├── vite.config.js
 ├── package.json
@@ -101,7 +101,7 @@ pranataru-fe/
 
 ### Dashboard Map
 
-Halaman utama untuk juri:
+Alur kerja halaman peta utama:
 
 1. Frontend mengambil list lokasi dari `GET /api/v1/locations`.
 2. Frontend melakukan batch live assessment ke `/ai-api/v1/assess-batch`.
@@ -194,19 +194,6 @@ Untuk ngrok, host `*.ngrok-free.app` sudah diizinkan lewat `server.allowedHosts`
 ## Environment
 
 Saat ini frontend memakai proxy relatif, jadi tidak wajib `.env` khusus untuk development lokal. Jika deployment dipisah, konfigurasi base URL dapat ditambahkan di layer Vite/env.
-
-## Peran Saat Demo Lomba
-
-Urutan demo yang disarankan:
-
-1. Buka Dashboard Map.
-2. Tunjukkan marker prioritas dan heatmap/layer.
-3. Klik lokasi dengan status tinggi/sedang.
-4. Jelaskan detail skor: PM2.5, NDVI, reasoning, dan rekomendasi tanaman.
-5. Upload foto area untuk memperlihatkan vision classifier.
-6. Buka Ai Evidence Panel untuk menunjukkan transparansi sumber/model.
-7. Buka Kompas untuk menunjukkan alur aksi lapangan.
-8. Buka IoT Pairing jika hardware dibawa.
 
 ## Troubleshooting
 

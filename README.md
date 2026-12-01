@@ -45,7 +45,7 @@ Pada pemakaian pertama, skrip starter otomatis akan:
 | AI Server API | http://localhost:8000/api/v1 |
 | Local LLM Server (`llama.cpp`) | http://localhost:8080/v1/chat/completions |
 
-> **Catatan Performa:** Kecepatan analisis LLM dan pemrosesan gambar bergantung pada spesifikasi perangkat. Jika perangkat terbatas, jalankan dengan `PRANATARU_SKIP_LLM=1` atau hubungi tim melalui bagian [Kontak Teknis](#kontak-teknis) untuk akses demo yang di-hosting.
+> **Catatan Performa:** Kecepatan analisis LLM dan pemrosesan gambar bergantung pada spesifikasi perangkat. Jika perangkat terbatas, jalankan dengan `PRANATARU_SKIP_LLM=1` agar layanan memakai *template fallback*.
 
 ---
 
@@ -60,7 +60,7 @@ Pada pemakaian pertama, skrip starter otomatis akan:
 | `jurnal/` | Korpus **8 PDF jurnal ilmiah** & basis data terstruktur **259 tanaman** (`plants_structured.json`) | PDF + JSON |
 | `images/` | Aset gambar tanaman untuk kartu rekomendasi | Static images |
 | `data/` | Template dataset & registri sumber data (`source_registry.json`) | CSV + JSON |
-| `docs/` | Dokumen arsitektur, skenario demo, sumber data, dan integrasi hardware | Markdown |
+| `docs/` | Dokumen arsitektur, sumber data, dan integrasi hardware | Markdown |
 | `models/` | Lokasi default model GGUF LLM lokal (di-ignore Git, auto-download) | GGUF |
 | `pranataru.py` | Starter lintas platform (*cross-platform*, disarankan untuk Windows) | Python stdlib |
 | `pranataru.sh` | Starter all-in-one untuk Linux / macOS | Bash |
@@ -184,13 +184,12 @@ PRANATARU_SKIP_SEED=1 bash pranataru.sh
 | [`pranataru-ai/README.md`](pranataru-ai/README.md) | Model AI, endpoint FastAPI, GEE, dan LLM |
 | [`hardware/README.md`](hardware/README.md) | Wiring sensor, gateway Raspberry Pi, LCD, pairing |
 | [`hardware/RUNBOOK.md`](hardware/RUNBOOK.md) | Panduan operasional lapangan Raspberry Pi |
-| [`docs/DEMO_SCENARIOS.md`](docs/DEMO_SCENARIOS.md) | Skenario demo presentasi |
 
 ---
 
 ## Kontak Teknis
 
-Jika mengalami kendala teknis saat instalasi atau memerlukan tautan *hosting* demo, silakan hubungi tim melalui Instagram:
+Jika mengalami kendala teknis saat instalasi, silakan hubungi tim melalui Instagram:
 
 | No | Nama | Instagram |
 |---|---|---|

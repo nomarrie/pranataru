@@ -38,6 +38,6 @@ Audit ini memakai:
 - verifikasi backend syntax: `node --check`
 
 Hasil reachability bersifat kandidat. File yang dipanggil secara dinamis,
-dijalankan manual, atau dipakai dalam demo/training tetap perlu keputusan
+dijalankan manual, atau dipakai dalam pengujian/training tetap perlu keputusan
 produk sebelum dihapus.
 

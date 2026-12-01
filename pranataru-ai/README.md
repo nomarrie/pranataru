@@ -177,7 +177,7 @@ Kandidat model yang dibandingkan:
 | 2 | `ExtraTreesRegressor` | Alternatif ensemble |
 | 3 | `RandomForestRegressor` | Baseline ensemble |
 
-Catatan: model dilatih/evaluasi pada synthetic bootstrap data dengan skema fitur yang siap menerima BMKG/GEE. Untuk klaim produksi, data sensor lapangan perlu terus dikumpulkan.
+Catatan: model dilatih/evaluasi pada synthetic bootstrap data dengan skema fitur yang siap menerima BMKG/GEE. Untuk penggunaan produksi, data sensor lapangan perlu terus dikumpulkan.
 
 ### 2. Vision Classifier
 
@@ -200,7 +200,7 @@ Provider yang didukung:
 | `qwen_vl` | Vision language model via Ollama-compatible API | heuristic |
 | `heuristic` | Analisis warna dominan | selalu tersedia |
 
-Fallback sengaja dibuat agar demo tetap berjalan walau model vision besar belum tersedia.
+Fallback disediakan agar layanan tetap berjalan saat model vision besar belum tersedia.
 
 ### 3. LLM Orchestrator
 
@@ -238,7 +238,7 @@ Earth Engine memberi konteks satelit:
 | Slope/elevation | SRTM |
 | Surface water | JRC Global Surface Water |
 | Night lights | VIIRS |
-| Time machine forest/NO2 | Layer historis untuk demo perubahan |
+| Time machine forest/NO2 | Layer historis perubahan tutupan hutan dan NO2 |
 
 Service account:
 
@@ -253,7 +253,7 @@ GOOGLE_APPLICATION_CREDENTIALS=./service-account.json
 AI_GEE_PROJECT=pranataru
 ```
 
-Jika GEE tidak tersedia, server tetap hidup dan memakai fallback/cached demo context.
+Jika GEE tidak tersedia, server tetap berjalan dengan fallback/cached context.
 
 ## Endpoint
 
@@ -328,7 +328,7 @@ curl http://localhost:8000/api/v1/health
 curl -X POST http://localhost:8000/api/v1/predict \
   -H "content-type: application/json" \
   -d '{
-    "location_id": "demo-location",
+    "location_id": "sample-location",
     "features": {
       "pm25_avg": 72.5,
       "pm25_max": 92.0,
@@ -401,17 +401,17 @@ app/models/metadata.json
 app/models/leaderboard.json
 ```
 
-## Fallback dan Ketahanan Demo
+## Mekanisme Fallback
 
-PranaTaru didesain supaya tetap demo-able:
+Jika komponen eksternal atau model berat tidak tersedia, layanan tetap beroperasi menggunakan fallback berikut:
 
-| Komponen gagal | Perilaku |
+| Komponen tidak tersedia | Perilaku |
 |---|---|
-| GEE offline/kredensial tidak valid | Pakai fallback/cached demo context |
-| LLM lokal tidak hidup | Pakai template reasoning |
-| Vision model besar tidak tersedia | Pakai heuristic RGB |
-| Model scorer tidak ada | Bootstrap artifact lokal |
-| Data eksternal gagal | Endpoint tetap mengembalikan error terstruktur |
+| GEE offline/kredensial tidak valid | Memakai fallback/cached context |
+| LLM lokal tidak aktif | Memakai template reasoning |
+| Vision model besar tidak tersedia | Memakai heuristic RGB |
+| Model scorer belum ada | Melakukan bootstrap artifact lokal |
+| Data eksternal gagal diakses | Endpoint mengembalikan respons error terstruktur |
 
 ## Catatan Keamanan
 

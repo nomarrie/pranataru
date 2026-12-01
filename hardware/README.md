@@ -2,7 +2,7 @@
 
 `hardware/` adalah modul sensor lapangan PranaTaru. Modul ini dirancang untuk Raspberry Pi 4 yang membaca sensor PM2.5, menampilkan data ke LCD TFT, menyimpan data lokal, lalu mengirim data ke backend PranaTaru.
 
-Modul hardware bukan syarat wajib untuk menjalankan dashboard, tetapi menjadi pembuktian bahwa sistem dapat menerima data lapangan nyata.
+Modul hardware bersifat opsional untuk menjalankan dashboard dan berfungsi mengirim data pengukuran lapangan ke backend.
 
 ## Peran dalam Sistem
 
@@ -28,7 +28,7 @@ Raspberry Pi Gateway
 - Heartbeat gateway ke backend.
 - IoT pairing dengan HP/dashboard.
 - Safe shutdown dari web setelah perangkat dipasangkan.
-- Mode mock untuk demo tanpa sensor fisik.
+- Mode mock untuk pengujian tanpa sensor fisik.
 
 ## File Penting
 
@@ -47,7 +47,7 @@ hardware/
 ├── sudoers/
 │   └── pranataru-shutdown               # Izin terbatas untuk poweroff
 ├── data/
-│   └── readings.csv                      # Data lokal demo/runtime
+│   └── readings.csv                      # Log pembacaan lokal
 └── logs/
     └── gateway.log                       # Log runtime gateway
 ```
@@ -201,7 +201,7 @@ PRANATARU_DISABLE_GPS_WEB=1
 
 ## Menjalankan Gateway
 
-Demo tanpa sensor dan tanpa LCD:
+Pengujian tanpa sensor dan tanpa LCD (mode mock):
 
 ```bash
 python3 hardware/pranataru_gateway.py --mock --no-lcd
@@ -270,13 +270,13 @@ Payload utama:
 | `sensor_source` | `pms7003`, `arduino`, atau mock |
 | `quality_flag` | Status kualitas data |
 
-Mode Arduino secara default tidak mengirim soil/lux/weather ke `/readings` jika tidak ada PM2.5. Untuk demo scoring tetap bisa berjalan dengan fallback PM:
+Mode Arduino secara default tidak mengirim soil/lux/weather ke `/readings` jika tidak ada PM2.5. Untuk pengujian pipeline scoring tanpa sensor PM, tersedia opsi fallback PM:
 
 ```env
 PRANATARU_ARDUINO_BACKEND_PM25=12
 ```
 
-Gunakan fallback ini hanya untuk demo, bukan klaim pengukuran PM lapangan.
+Gunakan fallback ini hanya untuk pengujian, bukan sebagai pengukuran PM lapangan.
 
 ## LCD Pages
 
@@ -344,23 +344,6 @@ Test backend dengan mode mock:
 python3 hardware/pranataru_gateway.py --mock --no-lcd --config hardware/.env.local
 ```
 
-## Alur Demo Lomba dengan Hardware
-
-1. Jalankan backend/frontend/AI dari laptop:
-
-```bash
-bash pranataru.sh
-```
-
-2. Pastikan laptop dan Raspberry Pi satu jaringan.
-3. Set `PRANATARU_API_BASE` ke IP laptop.
-4. Jalankan gateway di Pi.
-5. Buka dashboard.
-6. Tunjukkan reading sensor masuk realtime.
-7. Tunjukkan skor berubah setelah backend memanggil AI.
-8. Buka IoT pairing untuk memperlihatkan integrasi HP-Pi.
-9. Cabut jaringan sebentar untuk menunjukkan buffer/retry, jika aman untuk demo.
-
 ## Troubleshooting
 
 | Masalah | Penyebab umum | Solusi |
@@ -377,7 +360,7 @@ bash pranataru.sh
 - Gunakan powerbank 5V minimal 3A.
 - Jangan cabut daya saat gateway menulis DB.
 - Simpan API key di `.env.local`, bukan di source code.
-- Kalibrasi sensor diperlukan jika dipakai untuk klaim pengukuran resmi.
+- Kalibrasi sensor diperlukan jika dipakai untuk pengukuran resmi.
 - Gunakan casing/airflow yang baik agar pembacaan PM tidak terganggu panas perangkat.
 
 Runbook operasional lebih detail ada di:

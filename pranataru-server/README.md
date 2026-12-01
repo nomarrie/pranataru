@@ -44,7 +44,7 @@ npm run setup
 npm start
 ```
 
-Reset seed demo secara eksplisit:
+Reset seed data awal secara eksplisit:
 
 ```bash
 npm run setup:fresh
@@ -226,7 +226,7 @@ Migration penting:
 npm run seed
 ```
 
-Seed akan reset data demo. Untuk startup normal, gunakan `bash pranataru.sh` karena script hanya seed saat DB kosong.
+Seed akan mereset data awal database. Untuk startup normal, gunakan `bash pranataru.sh` karena script hanya menjalankan seed saat DB kosong.
 
 ## API Endpoints
 
@@ -408,14 +408,14 @@ Scenario:
 | `urban_spike` | PM tinggi kota |
 | `pantai_demo` | Area pantai |
 | `desa_demo` | Area desa/agroforestry |
-| `hotel_demo` | Demo override area hotel/resort |
+| `hotel_demo` | Simulasi override area hotel/resort |
 | `hutan_demo` | Baseline hijau/hutan |
 
 ## Catatan Produksi
 
 - `alerts` lama sudah dihapus karena tidak lagi digunakan oleh workflow UI/runtime.
 - DB runtime tidak sebaiknya di-commit.
-- Seed bersifat demo, bukan data final produksi.
+- Seed berisi data contoh untuk pengembangan, bukan data final produksi.
 - API key device di seed hanya untuk testing.
 - Untuk deploy publik, tempatkan backend di balik reverse proxy dan batasi CORS.
 - Jangan expose AI server langsung ke publik jika tidak perlu; biarkan backend menjadi gateway.

@@ -82,9 +82,9 @@ Body:
 }
 ```
 
-## API Key Demo
+## API Key Bawaan (Seed)
 
-Seed database saat ini menyediakan banyak device. Contoh yang enak untuk demo:
+Seed database menyediakan beberapa device awal untuk pengujian lokal:
 
 | Kota | API Key |
 |---|---|
@@ -118,10 +118,10 @@ Rekomendasi awal:
 
 ## Reliability
 
-- Kirim reading tiap 30-60 detik untuk demo.
-- Kalau internet/WiFi putus, buffer reading lokal dan retry. Gateway Python production pilot memakai SQLite lokal untuk outbox.
+- Kirim reading secara berkala tiap 30-60 detik.
+- Kalau internet/WiFi putus, buffer reading lokal dan retry. Gateway Python memakai SQLite lokal untuk outbox.
 - Jangan kirim data terlalu cepat; backend punya rate limit per device.
-- Untuk demo lomba, siapkan simulator `npm run demo:sensor` sebagai fallback kalau hardware bermasalah.
+- Untuk pengujian tanpa hardware fisik, tersedia simulator `npm run demo:sensor`.
 
 ## Sample Clients
 
